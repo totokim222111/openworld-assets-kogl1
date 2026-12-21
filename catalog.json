@@ -1,0 +1,918 @@
+{
+  "repository": "totokim222111/openworld-assets-kogl1",
+  "license_bucket": "kogl1",
+  "license_summary": "대한민국 공공누리 제1유형 (KOGL Type 1: 출처표시). 출처표시·변형 사실 고지·비보증 준수 조건으로 상업적 이용, 가공, 웹·게임·VR 배포 및 재배포 가능.",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "generated_at": "2026-12-21T13:27:27Z",
+  "total_assets": 6,
+  "assets": [
+    {
+      "asset_id": "khs_gyeongbokgung_chwihyang_bridge",
+      "name": "Gyeongbokgung Hyangwonjeong Chwihyanggyo Wooden Bridge",
+      "name_ko": "경복궁 향원정 취향교",
+      "description": "Measured 3D wooden arch bridge Chwihyanggyo connecting the royal garden to Hyangwonjeong Pavilion at Gyeongbokgung Palace (Korea Heritage Service, KOGL Type 1).",
+      "description_ko": "경복궁 향원정으로 이어지는 목조 아치 교량 취향교 실측 3D 모델 (국가유산청, 공공누리 제1유형).",
+      "category": "heritage",
+      "subcategory": "korean_palace",
+      "asset_tier": "S",
+      "country": "KR",
+      "region": "Asia",
+      "location": "Gyeongbokgung Palace, Seoul, South Korea",
+      "provider": "대한민국 국가유산청 (Korea Heritage Service)",
+      "author": "국가유산청 (Korea Heritage Service)",
+      "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207325984058733",
+      "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207325984058733",
+      "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+      "license_bucket": "kogl1",
+      "license_grade": "GREEN",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "copyright_notice": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Hyangwonjeong Chwihyanggyo Wooden Bridge'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207325984058733 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+      "attribution": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Hyangwonjeong Chwihyanggyo Wooden Bridge'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207325984058733 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "FBX/GLB",
+        "vertices": 30223,
+        "triangles": 15576,
+        "materials": 4,
+        "texture_resolution": 1536,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -2.4454,
+            0,
+            -14.7073
+          ],
+          "max": [
+            2.4454,
+            9.4841,
+            14.7073
+          ],
+          "size": [
+            4.8908,
+            9.4841,
+            29.4146
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 97.0,
+        "game_ready_score": 100.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 109,968,056 B (15,576 tris) -> WEB 1,190,328 B (15,576 tris, meshopt) / VR 741,548 B (15,576 tris, 3 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "d687aa6bae72fdb2b5a56fbb038b5a9279973a29a94358d09d2aae58eafbf875",
+      "downloaded_at": "2026-12-21T12:49:57Z",
+      "verified_at": "2026-12-21T12:49:57Z",
+      "tags": [
+        "korea",
+        "gyeongbokgung",
+        "chwihyanggyo",
+        "bridge",
+        "wood",
+        "hyangwonjeong",
+        "kogl1",
+        "경복궁",
+        "향원정",
+        "취향교",
+        "전통건축"
+      ],
+      "preview_image": "assets/heritage/khs_gyeongbokgung_chwihyang_bridge/preview.png",
+      "turntable_image": "assets/heritage/khs_gyeongbokgung_chwihyang_bridge/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 746944,
+          "vertices": 27505,
+          "triangles": 14255,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "0a8841aca5097fb1cff4ac56e2ea3dd60a30a4b341d542efa06b514eeb096991",
+          "repo_file": "assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 1898100,
+          "vertices": 30223,
+          "triangles": 15576,
+          "draw_calls": 4,
+          "texture_max_res": 1536,
+          "compression": "none",
+          "checksum": "06fd30018ca4ba9c61230520f63052f2550e3187d47f10e22a907569c9bb639c"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 2025340,
+          "vertices": 30223,
+          "triangles": 15576,
+          "draw_calls": 4,
+          "texture_max_res": 1536,
+          "compression": "none",
+          "checksum": "db8d95ea052c5479a6eeca26336d70cf37e3dbd4ac2ab88dcfe0d2877d629ddc"
+        },
+        "SOURCE": {
+          "format": "ZIP",
+          "file_size": 109968056,
+          "vertices": 30223,
+          "triangles": 15576,
+          "draw_calls": 4,
+          "texture_max_res": 1536,
+          "compression": "original",
+          "checksum": "d687aa6bae72fdb2b5a56fbb038b5a9279973a29a94358d09d2aae58eafbf875"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 741548,
+          "vertices": 30223,
+          "triangles": 15576,
+          "draw_calls": 3,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "4db2a460fa7f1b7cffa2aca6697b535ab78985fe3edcd98891e51195cae87931",
+          "repo_file": "assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 1190328,
+          "vertices": 30223,
+          "triangles": 15576,
+          "draw_calls": 4,
+          "texture_max_res": 1536,
+          "compression": "meshopt",
+          "checksum": "14ec5e36c1d9cc133989166fb4c9dae4c2a17bacfd1ee93c3822cbb145f8e954",
+          "repo_file": "assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "khs_gyeongbokgung_gwanghwamun",
+      "name": "Gyeongbokgung Palace Gwanghwamun Gate",
+      "name_ko": "경복궁 광화문",
+      "description": "Measured 3D architectural model of Gwanghwamun, the main south gate of Gyeongbokgung Palace, Seoul, South Korea (Korea Heritage Service, KOGL Type 1).",
+      "description_ko": "대한민국 사적 경복궁의 정문 광화문 실측 3D 건축 모델 (국가유산청 국가유산 디지털서비스, 공공누리 제1유형).",
+      "category": "heritage",
+      "subcategory": "korean_palace",
+      "asset_tier": "S",
+      "country": "KR",
+      "region": "Asia",
+      "location": "Gyeongbokgung Palace, Seoul, South Korea",
+      "provider": "대한민국 국가유산청 (Korea Heritage Service)",
+      "author": "국가유산청 (Korea Heritage Service)",
+      "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084127100040",
+      "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084127100040",
+      "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+      "license_bucket": "kogl1",
+      "license_grade": "GREEN",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "copyright_notice": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Palace Gwanghwamun Gate'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084127100040 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+      "attribution": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Palace Gwanghwamun Gate'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084127100040 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "FBX/GLB",
+        "vertices": 1567336,
+        "triangles": 821776,
+        "materials": 30,
+        "texture_resolution": 1536,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -79.2554,
+            0,
+            -8.1736
+          ],
+          "max": [
+            79.2554,
+            21.4201,
+            8.1736
+          ],
+          "size": [
+            158.5109,
+            21.4201,
+            16.3472
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 97.0,
+        "game_ready_score": 60.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 403,045,671 B (821,776 tris) -> WEB 32,275,260 B (782,370 tris, meshopt) / VR 25,662,988 B (782,370 tris, 30 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "3bf35883cf3cad63f446c800b6ae3168e7bfcc350d5f24996838b6109cc27e3c",
+      "downloaded_at": "2026-12-21T12:46:50Z",
+      "verified_at": "2026-12-21T12:46:50Z",
+      "tags": [
+        "korea",
+        "gyeongbokgung",
+        "gwanghwamun",
+        "palace",
+        "gate",
+        "hanok",
+        "joseon",
+        "kogl1",
+        "경복궁",
+        "광화문",
+        "전통건축",
+        "궁궐"
+      ],
+      "preview_image": "assets/heritage/khs_gyeongbokgung_gwanghwamun/preview.png",
+      "turntable_image": "assets/heritage/khs_gyeongbokgung_gwanghwamun/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 44005224,
+          "vertices": 1446905,
+          "triangles": 773182,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "e3bfdae1029fb7eea21a9e5b43900666e0d7144ffa3ea025c19a26d33a75acdc"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 69297140,
+          "vertices": 1509964,
+          "triangles": 782382,
+          "draw_calls": 30,
+          "texture_max_res": 1536,
+          "compression": "none",
+          "checksum": "588d2d5e2e5ca98870331338e90eba757726ba2fc4595e362e8388d40271d0dc"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 71384444,
+          "vertices": 1567336,
+          "triangles": 821776,
+          "draw_calls": 30,
+          "texture_max_res": 1536,
+          "compression": "none",
+          "checksum": "7c19a31fa45436ec630864ca84f05394e137bc30af51bc781c5919a7305748e8"
+        },
+        "SOURCE": {
+          "format": "ZIP",
+          "file_size": 403045671,
+          "vertices": 1567336,
+          "triangles": 821776,
+          "draw_calls": 30,
+          "texture_max_res": 1536,
+          "compression": "original",
+          "checksum": "3bf35883cf3cad63f446c800b6ae3168e7bfcc350d5f24996838b6109cc27e3c"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 25662988,
+          "vertices": 1509953,
+          "triangles": 782370,
+          "draw_calls": 30,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "3072a17b6584ca3532e2c2a940ae0e54d6336d18ccee8694747c5b75aca43afe",
+          "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_gyeongbokgung_gwanghwamun_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 32275260,
+          "vertices": 1509953,
+          "triangles": 782370,
+          "draw_calls": 30,
+          "texture_max_res": 1536,
+          "compression": "meshopt",
+          "checksum": "82f037e509be4f9645ccd42009ba80d49ffdad18fb0724c12c9d01a619166060",
+          "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_gyeongbokgung_gwanghwamun_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "khs_gyeongbokgung_gwanghwamun_woldae",
+      "name": "Gyeongbokgung Gwanghwamun Woldae Terrace Complex",
+      "name_ko": "경복궁 광화문 월대 일원",
+      "description": "Measured 3D architectural complex of Gwanghwamun Woldae royal stone terrace and balustrades at Gyeongbokgung Palace (Korea Heritage Service, KOGL Type 1).",
+      "description_ko": "경복궁 광화문 앞 어도·월대·석난간 일원 실측 3D 건축 모델 (국가유산청, 공공누리 제1유형).",
+      "category": "heritage",
+      "subcategory": "korean_palace",
+      "asset_tier": "S",
+      "country": "KR",
+      "region": "Asia",
+      "location": "Gyeongbokgung Palace, Seoul, South Korea",
+      "provider": "대한민국 국가유산청 (Korea Heritage Service)",
+      "author": "국가유산청 (Korea Heritage Service)",
+      "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084136100041",
+      "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084136100041",
+      "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+      "license_bucket": "kogl1",
+      "license_grade": "GREEN",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "copyright_notice": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Gwanghwamun Woldae Terrace Complex'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084136100041 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+      "attribution": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Gwanghwamun Woldae Terrace Complex'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084136100041 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "FBX/GLB",
+        "vertices": 1919620,
+        "triangles": 1179009,
+        "materials": 45,
+        "texture_resolution": 1536,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -86.6019,
+            0,
+            -37.9206
+          ],
+          "max": [
+            86.6019,
+            22.5955,
+            37.9206
+          ],
+          "size": [
+            173.2038,
+            22.5955,
+            75.8412
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 97.0,
+        "game_ready_score": 60.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 851,506,980 B (1,179,009 tris) -> WEB 42,882,600 B (977,131 tris, meshopt) / VR 33,736,976 B (972,432 tris, 41 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "6286bb45afd659d54bf7bd8357b8f2f2f85520f96040106cfea1199b915bef5f",
+      "downloaded_at": "2026-12-21T12:47:55Z",
+      "verified_at": "2026-12-21T12:47:55Z",
+      "tags": [
+        "korea",
+        "gyeongbokgung",
+        "woldae",
+        "terrace",
+        "palace",
+        "joseon",
+        "kogl1",
+        "경복궁",
+        "월대",
+        "광화문",
+        "전통건축"
+      ],
+      "preview_image": "assets/heritage/khs_gyeongbokgung_gwanghwamun_woldae/preview.png",
+      "turntable_image": "assets/heritage/khs_gyeongbokgung_gwanghwamun_woldae/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 51735860,
+          "vertices": 1675534,
+          "triangles": 960146,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "58798df7f00f9c9800513fa637e9a1db9fda0ebf4200bca23661fc0f56c53501"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 86420028,
+          "vertices": 1761705,
+          "triangles": 995073,
+          "draw_calls": 45,
+          "texture_max_res": 1536,
+          "compression": "none",
+          "checksum": "dd1e42ed1422b57266f217c233d4e807ef067f55c67f98198ab66b385ea2b0fb"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 92443828,
+          "vertices": 1919620,
+          "triangles": 1179009,
+          "draw_calls": 45,
+          "texture_max_res": 1536,
+          "compression": "none",
+          "checksum": "eda879e33845f60108ec05b18cfa68d7be777bca5029701afce35780360ee917"
+        },
+        "SOURCE": {
+          "format": "ZIP",
+          "file_size": 851506980,
+          "vertices": 1919620,
+          "triangles": 1179009,
+          "draw_calls": 45,
+          "texture_max_res": 1536,
+          "compression": "original",
+          "checksum": "6286bb45afd659d54bf7bd8357b8f2f2f85520f96040106cfea1199b915bef5f"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 33736976,
+          "vertices": 1749601,
+          "triangles": 972432,
+          "draw_calls": 41,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "d10827ad6cde65a5affdca14433f409bda55735cd9c43baa3d34a9e9975b7ad3",
+          "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_gyeongbokgung_gwanghwamun_woldae_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 42882600,
+          "vertices": 1752246,
+          "triangles": 977131,
+          "draw_calls": 45,
+          "texture_max_res": 1536,
+          "compression": "meshopt",
+          "checksum": "f64c5539f5dbfba001401d0426c29e1b5c9bea9263026b99440e198e2691849a",
+          "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_gyeongbokgung_gwanghwamun_woldae_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "khs_gyeongbokgung_gyeonghoeru",
+      "name": "Gyeongbokgung Palace Gyeonghoeru Pavilion (National Treasure)",
+      "name_ko": "국보 경복궁 경회루",
+      "description": "Measured 3D architectural model of National Treasure Gyeonghoeru, the two-story royal banquet pavilion over a lotus pond at Gyeongbokgung Palace (Korea Heritage Service, KOGL Type 1).",
+      "description_ko": "국보 경복궁 경회루 2층 누각 실측 3D 건축 모델 (국가유산청, 공공누리 제1유형).",
+      "category": "heritage",
+      "subcategory": "korean_palace",
+      "asset_tier": "S",
+      "country": "KR",
+      "region": "Asia",
+      "location": "Gyeongbokgung Palace, Seoul, South Korea",
+      "provider": "대한민국 국가유산청 (Korea Heritage Service)",
+      "author": "국가유산청 (Korea Heritage Service)",
+      "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324387057553",
+      "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324387057553",
+      "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+      "license_bucket": "kogl1",
+      "license_grade": "GREEN",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "copyright_notice": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Palace Gyeonghoeru Pavilion (National Treasure)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324387057553 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+      "attribution": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Palace Gyeonghoeru Pavilion (National Treasure)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324387057553 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "FBX/GLB",
+        "vertices": 2420428,
+        "triangles": 1352256,
+        "materials": 33,
+        "texture_resolution": 1536,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -21.3384,
+            0,
+            -18.5805
+          ],
+          "max": [
+            21.3384,
+            22.4083,
+            18.5805
+          ],
+          "size": [
+            42.6768,
+            22.4083,
+            37.1609
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 97.0,
+        "game_ready_score": 60.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 613,291,087 B (1,352,256 tris) -> WEB 34,141,708 B (1,245,320 tris, meshopt) / VR 30,073,592 B (1,245,319 tris, 33 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "c33186acb35d944b60fc2bd45b94dc4402e81675a7f775e7c3e4cc640dd3141f",
+      "downloaded_at": "2026-12-21T12:49:06Z",
+      "verified_at": "2026-12-21T12:49:06Z",
+      "tags": [
+        "korea",
+        "gyeongbokgung",
+        "gyeonghoeru",
+        "pavilion",
+        "national-treasure",
+        "palace",
+        "kogl1",
+        "경복궁",
+        "경회루",
+        "국보",
+        "전통건축"
+      ],
+      "preview_image": "assets/heritage/khs_gyeongbokgung_gyeonghoeru/preview.png",
+      "turntable_image": "assets/heritage/khs_gyeongbokgung_gyeonghoeru/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 68851468,
+          "vertices": 2253450,
+          "triangles": 1230622,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "f7e199085f9ce50ea85a483504c44ab3ad3eb0c7b189bace888e8db4457139c2"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 97571992,
+          "vertices": 2307150,
+          "triangles": 1245321,
+          "draw_calls": 33,
+          "texture_max_res": 1536,
+          "compression": "none",
+          "checksum": "4720b6df3d32c1cbb378d3a47951e09e6fdc44f7db8fba27ea5db4f11eaad1eb"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 103333308,
+          "vertices": 2420428,
+          "triangles": 1352256,
+          "draw_calls": 33,
+          "texture_max_res": 1536,
+          "compression": "none",
+          "checksum": "c3a7364a3593cef8744d87c0c6789ad64de41b2bbbb2a1e5630924fcf7a0a82c"
+        },
+        "SOURCE": {
+          "format": "ZIP",
+          "file_size": 613291087,
+          "vertices": 2420428,
+          "triangles": 1352256,
+          "draw_calls": 33,
+          "texture_max_res": 1536,
+          "compression": "original",
+          "checksum": "c33186acb35d944b60fc2bd45b94dc4402e81675a7f775e7c3e4cc640dd3141f"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 30073592,
+          "vertices": 2307148,
+          "triangles": 1245319,
+          "draw_calls": 33,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "24a1f20d3d2c004269efe45e31c951dd9d35861c4748b1194911ec72b5da8c56",
+          "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_gyeongbokgung_gyeonghoeru_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 34141708,
+          "vertices": 2307149,
+          "triangles": 1245320,
+          "draw_calls": 33,
+          "texture_max_res": 1536,
+          "compression": "meshopt",
+          "checksum": "96878bb94313a8073e6af72d7cda4b2b330ac06223fcbddd47f2139d6af708ef",
+          "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_gyeongbokgung_gyeonghoeru_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "khs_gyeongbokgung_gyeonghoeru_island",
+      "name": "Gyeongbokgung Gyeonghoeru Pond Island & Stone Bridges",
+      "name_ko": "경복궁 경회루 섬 및 석교",
+      "description": "Measured 3D stone foundation island, lotus pond embankment, and stone bridges supporting Gyeonghoeru Pavilion (Korea Heritage Service, KOGL Type 1).",
+      "description_ko": "경복궁 경회루 연못 인공섬·석축·삼석교 실측 3D 모델 (국가유산청, 공공누리 제1유형).",
+      "category": "heritage",
+      "subcategory": "korean_palace",
+      "asset_tier": "S",
+      "country": "KR",
+      "region": "Asia",
+      "location": "Gyeongbokgung Palace, Seoul, South Korea",
+      "provider": "대한민국 국가유산청 (Korea Heritage Service)",
+      "author": "국가유산청 (Korea Heritage Service)",
+      "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324982057981",
+      "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324982057981",
+      "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+      "license_bucket": "kogl1",
+      "license_grade": "GREEN",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "copyright_notice": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Gyeonghoeru Pond Island & Stone Bridges'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324982057981 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+      "attribution": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Gyeonghoeru Pond Island & Stone Bridges'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324982057981 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "FBX/GLB",
+        "vertices": 1263086,
+        "triangles": 870554,
+        "materials": 9,
+        "texture_resolution": 1536,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -46.893,
+            0,
+            -29.7797
+          ],
+          "max": [
+            46.893,
+            3.6083,
+            29.7797
+          ],
+          "size": [
+            93.7859,
+            3.6083,
+            59.5593
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 97.0,
+        "game_ready_score": 70.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 908,175,951 B (870,554 tris) -> WEB 20,647,368 B (833,226 tris, meshopt) / VR 18,766,284 B (833,226 tris, 8 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "7d2f15fdbbdc6133302a8f1972d1642513f4d5fe0fbe97a6e62196c05b4ea9bc",
+      "downloaded_at": "2026-12-21T12:49:52Z",
+      "verified_at": "2026-12-21T12:49:52Z",
+      "tags": [
+        "korea",
+        "gyeongbokgung",
+        "gyeonghoeru",
+        "island",
+        "bridge",
+        "stone",
+        "kogl1",
+        "경복궁",
+        "경회루섬",
+        "연못"
+      ],
+      "preview_image": "assets/heritage/khs_gyeongbokgung_gyeonghoeru_island/preview.png",
+      "turntable_image": "assets/heritage/khs_gyeongbokgung_gyeonghoeru_island/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 39379464,
+          "vertices": 1224326,
+          "triangles": 832861,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "c89d500e9f3acfba4ae9b51dfc2419e76e989fcce486623bfd05b8868b3ab676"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 53053860,
+          "vertices": 1226425,
+          "triangles": 833226,
+          "draw_calls": 9,
+          "texture_max_res": 1536,
+          "compression": "none",
+          "checksum": "e93d59eda6ba0bf121a48f68df9c2fccfb7d493e15b677ba9756c26360f3654e"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 54447152,
+          "vertices": 1263086,
+          "triangles": 870554,
+          "draw_calls": 9,
+          "texture_max_res": 1536,
+          "compression": "none",
+          "checksum": "cb6a4f5e99bdfa118ecf944b9d7b103985f05642d6545c6e0828045ffbef4a42"
+        },
+        "SOURCE": {
+          "format": "ZIP",
+          "file_size": 908175951,
+          "vertices": 1263086,
+          "triangles": 870554,
+          "draw_calls": 9,
+          "texture_max_res": 1536,
+          "compression": "original",
+          "checksum": "7d2f15fdbbdc6133302a8f1972d1642513f4d5fe0fbe97a6e62196c05b4ea9bc"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 18766284,
+          "vertices": 1226425,
+          "triangles": 833226,
+          "draw_calls": 8,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "49af878a62a20b1ab391a41f78bd1c7cc24f0b1736a13555067e09d13d11645c",
+          "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_gyeongbokgung_gyeonghoeru_island_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 20647368,
+          "vertices": 1226425,
+          "triangles": 833226,
+          "draw_calls": 9,
+          "texture_max_res": 1536,
+          "compression": "meshopt",
+          "checksum": "46afc0f6c9e9eaaa30eb1c2658e0488cf91d673da24523b250468c54513c25b7",
+          "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_gyeongbokgung_gyeonghoeru_island_web.glb"
+        }
+      }
+    },
+    {
+      "asset_id": "khs_gyeongbokgung_yeolsangjinwon",
+      "name": "Gyeongbokgung Hyangwonjeong Yeolsangjinwonsaem Royal Spring",
+      "name_ko": "경복궁 향원정 열상진원샘",
+      "description": "Measured 3D stone spring basin Yeolsangjinwonsaem feeding the Hyangwonji pond at Gyeongbokgung Palace (Korea Heritage Service, KOGL Type 1).",
+      "description_ko": "경복궁 향원지 북쪽 열상진원샘 석조 우물 실측 3D 모델 (국가유산청, 공공누리 제1유형).",
+      "category": "heritage",
+      "subcategory": "korean_palace",
+      "asset_tier": "S",
+      "country": "KR",
+      "region": "Asia",
+      "location": "Gyeongbokgung Palace, Seoul, South Korea",
+      "provider": "대한민국 국가유산청 (Korea Heritage Service)",
+      "author": "국가유산청 (Korea Heritage Service)",
+      "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207326683059018",
+      "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207326683059018",
+      "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+      "license_bucket": "kogl1",
+      "license_grade": "GREEN",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "copyright_notice": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Hyangwonjeong Yeolsangjinwonsaem Royal Spring'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207326683059018 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+      "attribution": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Hyangwonjeong Yeolsangjinwonsaem Royal Spring'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207326683059018 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+      "rights": {
+        "free_download": "allowed",
+        "commercial_use": "allowed",
+        "modification": "allowed",
+        "youtube_monetization": "allowed",
+        "commercial_game": "allowed",
+        "web_distribution": "allowed",
+        "redistribution": "allowed",
+        "derived_redistribution": "allowed",
+        "ai_training": "allowed",
+        "attribution_required": "allowed",
+        "share_alike_required": "denied"
+      },
+      "geometry": {
+        "format": "FBX/GLB",
+        "vertices": 4860,
+        "triangles": 3606,
+        "materials": 4,
+        "texture_resolution": 1536,
+        "has_texture": true,
+        "has_pbr": true,
+        "has_animation": false,
+        "bounding_box": {
+          "min": [
+            -4.5558,
+            0,
+            -5.5711
+          ],
+          "max": [
+            4.5558,
+            3.739,
+            5.5711
+          ],
+          "size": [
+            9.1116,
+            3.739,
+            11.1422
+          ],
+          "unit": "m"
+        },
+        "real_world_scale": true,
+        "quality_score": 97.0,
+        "game_ready_score": 100.0
+      },
+      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 164,314,560 B (3,606 tris) -> WEB 3,485,428 B (3,606 tris, meshopt) / VR 1,918,020 B (3,606 tris, 4 drawcalls) + COLLISION mesh.",
+      "original_checksum_sha256": "7f9085bbafd9743f84741ecb5676477d1b61b6ed3363590c3c0bfe97d5660e25",
+      "downloaded_at": "2026-12-21T12:50:04Z",
+      "verified_at": "2026-12-21T12:50:04Z",
+      "tags": [
+        "korea",
+        "gyeongbokgung",
+        "spring",
+        "well",
+        "stone",
+        "hyangwonjeong",
+        "kogl1",
+        "경복궁",
+        "열상진원샘",
+        "향원정",
+        "전통소품"
+      ],
+      "preview_image": "assets/heritage/khs_gyeongbokgung_yeolsangjinwon/preview.png",
+      "turntable_image": "assets/heritage/khs_gyeongbokgung_yeolsangjinwon/turntable.png",
+      "variants": {
+        "COLLISION": {
+          "format": "GLB",
+          "file_size": 65708,
+          "vertices": 2222,
+          "triangles": 1863,
+          "draw_calls": 1,
+          "texture_max_res": 0,
+          "compression": "none",
+          "checksum": "56e389cf5d7b42971f1ed9f7d63401ddf6f810b90dae94a25254efa5cdfee658",
+          "repo_file": "assets/heritage/khs_gyeongbokgung_yeolsangjinwon/khs_gyeongbokgung_yeolsangjinwon_collision.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_yeolsangjinwon/khs_gyeongbokgung_yeolsangjinwon_collision.glb"
+        },
+        "DESKTOP": {
+          "format": "GLB",
+          "file_size": 3585092,
+          "vertices": 4860,
+          "triangles": 3606,
+          "draw_calls": 4,
+          "texture_max_res": 1536,
+          "compression": "none",
+          "checksum": "cd49148b426527d0a73195eb8588dba7b1cbe9fecb77fe4e89fca0c2444b8f9f"
+        },
+        "MASTER": {
+          "format": "GLB",
+          "file_size": 3000284,
+          "vertices": 4860,
+          "triangles": 3606,
+          "draw_calls": 4,
+          "texture_max_res": 1536,
+          "compression": "none",
+          "checksum": "e19665d3ce87f7511425edb006a6964f0eb71cdacf73986593227215181aa821"
+        },
+        "SOURCE": {
+          "format": "ZIP",
+          "file_size": 164314560,
+          "vertices": 4860,
+          "triangles": 3606,
+          "draw_calls": 4,
+          "texture_max_res": 1536,
+          "compression": "original",
+          "checksum": "7f9085bbafd9743f84741ecb5676477d1b61b6ed3363590c3c0bfe97d5660e25"
+        },
+        "VR": {
+          "format": "GLB",
+          "file_size": 1918020,
+          "vertices": 4860,
+          "triangles": 3606,
+          "draw_calls": 4,
+          "texture_max_res": 1024,
+          "compression": "meshopt",
+          "checksum": "0e7426dc78dd021de56cb95386c1814e4065ae043b6d6246600d03df650a5142",
+          "repo_file": "assets/heritage/khs_gyeongbokgung_yeolsangjinwon/khs_gyeongbokgung_yeolsangjinwon_vr.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_yeolsangjinwon/khs_gyeongbokgung_yeolsangjinwon_vr.glb"
+        },
+        "WEB": {
+          "format": "GLB",
+          "file_size": 3485428,
+          "vertices": 4860,
+          "triangles": 3606,
+          "draw_calls": 4,
+          "texture_max_res": 1536,
+          "compression": "meshopt",
+          "checksum": "1dbc3efe8ff2d485520a79a3bf569621f80f78d7a89b04607c6664a576541151",
+          "repo_file": "assets/heritage/khs_gyeongbokgung_yeolsangjinwon/khs_gyeongbokgung_yeolsangjinwon_web.glb",
+          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_yeolsangjinwon/khs_gyeongbokgung_yeolsangjinwon_web.glb"
+        }
+      }
+    }
+  ]
+}

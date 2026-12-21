@@ -1,0 +1,41 @@
+# CREDITS — OpenWorld 3D Assets — 공공누리 제1유형 (KOGL Type 1)
+# Generated: 2026-12-21T13:27:27Z
+# License Policy: 대한민국 공공누리 제1유형 (KOGL Type 1: 출처표시). 출처표시·변형 사실 고지·비보증 준수 조건으로 상업적 이용, 가공, 웹·게임·VR 배포 및 재배포 가능.
+# Include the entries below when using these assets in games, videos, or WebXR worlds.
+========================================================================================
+
+[khs_gyeongbokgung_chwihyang_bridge] Gyeongbokgung Hyangwonjeong Chwihyanggyo Wooden Bridge (경복궁 향원정 취향교)
+  Provider : 대한민국 국가유산청 (Korea Heritage Service) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207325984058733
+  Credit   : 본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Hyangwonjeong Chwihyanggyo Wooden Bridge'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207325984058733 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_gyeongbokgung_gwanghwamun] Gyeongbokgung Palace Gwanghwamun Gate (경복궁 광화문)
+  Provider : 대한민국 국가유산청 (Korea Heritage Service) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084127100040
+  Credit   : 본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Palace Gwanghwamun Gate'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084127100040 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_gyeongbokgung_gwanghwamun_woldae] Gyeongbokgung Gwanghwamun Woldae Terrace Complex (경복궁 광화문 월대 일원)
+  Provider : 대한민국 국가유산청 (Korea Heritage Service) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084136100041
+  Credit   : 본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Gwanghwamun Woldae Terrace Complex'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084136100041 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_gyeongbokgung_gyeonghoeru] Gyeongbokgung Palace Gyeonghoeru Pavilion (National Treasure) (국보 경복궁 경회루)
+  Provider : 대한민국 국가유산청 (Korea Heritage Service) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324387057553
+  Credit   : 본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Palace Gyeonghoeru Pavilion (National Treasure)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324387057553 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_gyeongbokgung_gyeonghoeru_island] Gyeongbokgung Gyeonghoeru Pond Island & Stone Bridges (경복궁 경회루 섬 및 석교)
+  Provider : 대한민국 국가유산청 (Korea Heritage Service) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324982057981
+  Credit   : 본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Gyeonghoeru Pond Island & Stone Bridges'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324982057981 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_gyeongbokgung_yeolsangjinwon] Gyeongbokgung Hyangwonjeong Yeolsangjinwonsaem Royal Spring (경복궁 향원정 열상진원샘)
+  Provider : 대한민국 국가유산청 (Korea Heritage Service) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207326683059018
+  Credit   : 본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Hyangwonjeong Yeolsangjinwonsaem Royal Spring'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207326683059018 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)

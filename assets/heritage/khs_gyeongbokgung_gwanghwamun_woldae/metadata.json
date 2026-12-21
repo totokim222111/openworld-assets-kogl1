@@ -1,0 +1,150 @@
+{
+  "asset_id": "khs_gyeongbokgung_gwanghwamun_woldae",
+  "name": "Gyeongbokgung Gwanghwamun Woldae Terrace Complex",
+  "name_ko": "경복궁 광화문 월대 일원",
+  "description": "Measured 3D architectural complex of Gwanghwamun Woldae royal stone terrace and balustrades at Gyeongbokgung Palace (Korea Heritage Service, KOGL Type 1).",
+  "description_ko": "경복궁 광화문 앞 어도·월대·석난간 일원 실측 3D 건축 모델 (국가유산청, 공공누리 제1유형).",
+  "category": "heritage",
+  "subcategory": "korean_palace",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Gyeongbokgung Palace, Seoul, South Korea",
+  "provider": "대한민국 국가유산청 (Korea Heritage Service)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084136100041",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084136100041",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Gwanghwamun Woldae Terrace Complex'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084136100041 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Gwanghwamun Woldae Terrace Complex'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084136100041 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/GLB",
+    "vertices": 1919620,
+    "triangles": 1179009,
+    "materials": 45,
+    "texture_resolution": 1536,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -86.6019,
+        0,
+        -37.9206
+      ],
+      "max": [
+        86.6019,
+        22.5955,
+        37.9206
+      ],
+      "size": [
+        173.2038,
+        22.5955,
+        75.8412
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 851,506,980 B (1,179,009 tris) -> WEB 42,882,600 B (977,131 tris, meshopt) / VR 33,736,976 B (972,432 tris, 41 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6286bb45afd659d54bf7bd8357b8f2f2f85520f96040106cfea1199b915bef5f",
+  "downloaded_at": "2026-12-21T12:47:55Z",
+  "verified_at": "2026-12-21T12:47:55Z",
+  "tags": [
+    "korea",
+    "gyeongbokgung",
+    "woldae",
+    "terrace",
+    "palace",
+    "joseon",
+    "kogl1",
+    "경복궁",
+    "월대",
+    "광화문",
+    "전통건축"
+  ],
+  "preview_image": "assets/heritage/khs_gyeongbokgung_gwanghwamun_woldae/preview.png",
+  "turntable_image": "assets/heritage/khs_gyeongbokgung_gwanghwamun_woldae/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 51735860,
+      "vertices": 1675534,
+      "triangles": 960146,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "58798df7f00f9c9800513fa637e9a1db9fda0ebf4200bca23661fc0f56c53501"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 86420028,
+      "vertices": 1761705,
+      "triangles": 995073,
+      "draw_calls": 45,
+      "texture_max_res": 1536,
+      "compression": "none",
+      "checksum": "dd1e42ed1422b57266f217c233d4e807ef067f55c67f98198ab66b385ea2b0fb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 92443828,
+      "vertices": 1919620,
+      "triangles": 1179009,
+      "draw_calls": 45,
+      "texture_max_res": 1536,
+      "compression": "none",
+      "checksum": "eda879e33845f60108ec05b18cfa68d7be777bca5029701afce35780360ee917"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 851506980,
+      "vertices": 1919620,
+      "triangles": 1179009,
+      "draw_calls": 45,
+      "texture_max_res": 1536,
+      "compression": "original",
+      "checksum": "6286bb45afd659d54bf7bd8357b8f2f2f85520f96040106cfea1199b915bef5f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 33736976,
+      "vertices": 1749601,
+      "triangles": 972432,
+      "draw_calls": 41,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d10827ad6cde65a5affdca14433f409bda55735cd9c43baa3d34a9e9975b7ad3",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_gyeongbokgung_gwanghwamun_woldae_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 42882600,
+      "vertices": 1752246,
+      "triangles": 977131,
+      "draw_calls": 45,
+      "texture_max_res": 1536,
+      "compression": "meshopt",
+      "checksum": "f64c5539f5dbfba001401d0426c29e1b5c9bea9263026b99440e198e2691849a",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_gyeongbokgung_gwanghwamun_woldae_web.glb"
+    }
+  }
+}

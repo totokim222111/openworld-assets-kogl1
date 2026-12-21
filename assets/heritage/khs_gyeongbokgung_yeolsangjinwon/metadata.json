@@ -1,0 +1,154 @@
+{
+  "asset_id": "khs_gyeongbokgung_yeolsangjinwon",
+  "name": "Gyeongbokgung Hyangwonjeong Yeolsangjinwonsaem Royal Spring",
+  "name_ko": "경복궁 향원정 열상진원샘",
+  "description": "Measured 3D stone spring basin Yeolsangjinwonsaem feeding the Hyangwonji pond at Gyeongbokgung Palace (Korea Heritage Service, KOGL Type 1).",
+  "description_ko": "경복궁 향원지 북쪽 열상진원샘 석조 우물 실측 3D 모델 (국가유산청, 공공누리 제1유형).",
+  "category": "heritage",
+  "subcategory": "korean_palace",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Gyeongbokgung Palace, Seoul, South Korea",
+  "provider": "대한민국 국가유산청 (Korea Heritage Service)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207326683059018",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207326683059018",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Hyangwonjeong Yeolsangjinwonsaem Royal Spring'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207326683059018 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Hyangwonjeong Yeolsangjinwonsaem Royal Spring'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207326683059018 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/GLB",
+    "vertices": 4860,
+    "triangles": 3606,
+    "materials": 4,
+    "texture_resolution": 1536,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.5558,
+        0,
+        -5.5711
+      ],
+      "max": [
+        4.5558,
+        3.739,
+        5.5711
+      ],
+      "size": [
+        9.1116,
+        3.739,
+        11.1422
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 164,314,560 B (3,606 tris) -> WEB 3,485,428 B (3,606 tris, meshopt) / VR 1,918,020 B (3,606 tris, 4 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7f9085bbafd9743f84741ecb5676477d1b61b6ed3363590c3c0bfe97d5660e25",
+  "downloaded_at": "2026-12-21T12:50:04Z",
+  "verified_at": "2026-12-21T12:50:04Z",
+  "tags": [
+    "korea",
+    "gyeongbokgung",
+    "spring",
+    "well",
+    "stone",
+    "hyangwonjeong",
+    "kogl1",
+    "경복궁",
+    "열상진원샘",
+    "향원정",
+    "전통소품"
+  ],
+  "preview_image": "assets/heritage/khs_gyeongbokgung_yeolsangjinwon/preview.png",
+  "turntable_image": "assets/heritage/khs_gyeongbokgung_yeolsangjinwon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 65708,
+      "vertices": 2222,
+      "triangles": 1863,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "56e389cf5d7b42971f1ed9f7d63401ddf6f810b90dae94a25254efa5cdfee658",
+      "repo_file": "assets/heritage/khs_gyeongbokgung_yeolsangjinwon/khs_gyeongbokgung_yeolsangjinwon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_yeolsangjinwon/khs_gyeongbokgung_yeolsangjinwon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3585092,
+      "vertices": 4860,
+      "triangles": 3606,
+      "draw_calls": 4,
+      "texture_max_res": 1536,
+      "compression": "none",
+      "checksum": "cd49148b426527d0a73195eb8588dba7b1cbe9fecb77fe4e89fca0c2444b8f9f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3000284,
+      "vertices": 4860,
+      "triangles": 3606,
+      "draw_calls": 4,
+      "texture_max_res": 1536,
+      "compression": "none",
+      "checksum": "e19665d3ce87f7511425edb006a6964f0eb71cdacf73986593227215181aa821"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 164314560,
+      "vertices": 4860,
+      "triangles": 3606,
+      "draw_calls": 4,
+      "texture_max_res": 1536,
+      "compression": "original",
+      "checksum": "7f9085bbafd9743f84741ecb5676477d1b61b6ed3363590c3c0bfe97d5660e25"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1918020,
+      "vertices": 4860,
+      "triangles": 3606,
+      "draw_calls": 4,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0e7426dc78dd021de56cb95386c1814e4065ae043b6d6246600d03df650a5142",
+      "repo_file": "assets/heritage/khs_gyeongbokgung_yeolsangjinwon/khs_gyeongbokgung_yeolsangjinwon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_yeolsangjinwon/khs_gyeongbokgung_yeolsangjinwon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3485428,
+      "vertices": 4860,
+      "triangles": 3606,
+      "draw_calls": 4,
+      "texture_max_res": 1536,
+      "compression": "meshopt",
+      "checksum": "1dbc3efe8ff2d485520a79a3bf569621f80f78d7a89b04607c6664a576541151",
+      "repo_file": "assets/heritage/khs_gyeongbokgung_yeolsangjinwon/khs_gyeongbokgung_yeolsangjinwon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_yeolsangjinwon/khs_gyeongbokgung_yeolsangjinwon_web.glb"
+    }
+  }
+}

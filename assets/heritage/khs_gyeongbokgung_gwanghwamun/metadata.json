@@ -1,0 +1,151 @@
+{
+  "asset_id": "khs_gyeongbokgung_gwanghwamun",
+  "name": "Gyeongbokgung Palace Gwanghwamun Gate",
+  "name_ko": "경복궁 광화문",
+  "description": "Measured 3D architectural model of Gwanghwamun, the main south gate of Gyeongbokgung Palace, Seoul, South Korea (Korea Heritage Service, KOGL Type 1).",
+  "description_ko": "대한민국 사적 경복궁의 정문 광화문 실측 3D 건축 모델 (국가유산청 국가유산 디지털서비스, 공공누리 제1유형).",
+  "category": "heritage",
+  "subcategory": "korean_palace",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Gyeongbokgung Palace, Seoul, South Korea",
+  "provider": "대한민국 국가유산청 (Korea Heritage Service)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084127100040",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084127100040",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Palace Gwanghwamun Gate'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084127100040 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Palace Gwanghwamun Gate'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084127100040 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/GLB",
+    "vertices": 1567336,
+    "triangles": 821776,
+    "materials": 30,
+    "texture_resolution": 1536,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -79.2554,
+        0,
+        -8.1736
+      ],
+      "max": [
+        79.2554,
+        21.4201,
+        8.1736
+      ],
+      "size": [
+        158.5109,
+        21.4201,
+        16.3472
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 403,045,671 B (821,776 tris) -> WEB 32,275,260 B (782,370 tris, meshopt) / VR 25,662,988 B (782,370 tris, 30 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3bf35883cf3cad63f446c800b6ae3168e7bfcc350d5f24996838b6109cc27e3c",
+  "downloaded_at": "2026-12-21T12:46:50Z",
+  "verified_at": "2026-12-21T12:46:50Z",
+  "tags": [
+    "korea",
+    "gyeongbokgung",
+    "gwanghwamun",
+    "palace",
+    "gate",
+    "hanok",
+    "joseon",
+    "kogl1",
+    "경복궁",
+    "광화문",
+    "전통건축",
+    "궁궐"
+  ],
+  "preview_image": "assets/heritage/khs_gyeongbokgung_gwanghwamun/preview.png",
+  "turntable_image": "assets/heritage/khs_gyeongbokgung_gwanghwamun/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 44005224,
+      "vertices": 1446905,
+      "triangles": 773182,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e3bfdae1029fb7eea21a9e5b43900666e0d7144ffa3ea025c19a26d33a75acdc"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 69297140,
+      "vertices": 1509964,
+      "triangles": 782382,
+      "draw_calls": 30,
+      "texture_max_res": 1536,
+      "compression": "none",
+      "checksum": "588d2d5e2e5ca98870331338e90eba757726ba2fc4595e362e8388d40271d0dc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 71384444,
+      "vertices": 1567336,
+      "triangles": 821776,
+      "draw_calls": 30,
+      "texture_max_res": 1536,
+      "compression": "none",
+      "checksum": "7c19a31fa45436ec630864ca84f05394e137bc30af51bc781c5919a7305748e8"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 403045671,
+      "vertices": 1567336,
+      "triangles": 821776,
+      "draw_calls": 30,
+      "texture_max_res": 1536,
+      "compression": "original",
+      "checksum": "3bf35883cf3cad63f446c800b6ae3168e7bfcc350d5f24996838b6109cc27e3c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 25662988,
+      "vertices": 1509953,
+      "triangles": 782370,
+      "draw_calls": 30,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3072a17b6584ca3532e2c2a940ae0e54d6336d18ccee8694747c5b75aca43afe",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_gyeongbokgung_gwanghwamun_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 32275260,
+      "vertices": 1509953,
+      "triangles": 782370,
+      "draw_calls": 30,
+      "texture_max_res": 1536,
+      "compression": "meshopt",
+      "checksum": "82f037e509be4f9645ccd42009ba80d49ffdad18fb0724c12c9d01a619166060",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_gyeongbokgung_gwanghwamun_web.glb"
+    }
+  }
+}

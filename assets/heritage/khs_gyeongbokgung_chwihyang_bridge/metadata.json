@@ -1,0 +1,154 @@
+{
+  "asset_id": "khs_gyeongbokgung_chwihyang_bridge",
+  "name": "Gyeongbokgung Hyangwonjeong Chwihyanggyo Wooden Bridge",
+  "name_ko": "경복궁 향원정 취향교",
+  "description": "Measured 3D wooden arch bridge Chwihyanggyo connecting the royal garden to Hyangwonjeong Pavilion at Gyeongbokgung Palace (Korea Heritage Service, KOGL Type 1).",
+  "description_ko": "경복궁 향원정으로 이어지는 목조 아치 교량 취향교 실측 3D 모델 (국가유산청, 공공누리 제1유형).",
+  "category": "heritage",
+  "subcategory": "korean_palace",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Gyeongbokgung Palace, Seoul, South Korea",
+  "provider": "대한민국 국가유산청 (Korea Heritage Service)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207325984058733",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207325984058733",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Hyangwonjeong Chwihyanggyo Wooden Bridge'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207325984058733 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Hyangwonjeong Chwihyanggyo Wooden Bridge'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207325984058733 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/GLB",
+    "vertices": 30223,
+    "triangles": 15576,
+    "materials": 4,
+    "texture_resolution": 1536,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.4454,
+        0,
+        -14.7073
+      ],
+      "max": [
+        2.4454,
+        9.4841,
+        14.7073
+      ],
+      "size": [
+        4.8908,
+        9.4841,
+        29.4146
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 109,968,056 B (15,576 tris) -> WEB 1,190,328 B (15,576 tris, meshopt) / VR 741,548 B (15,576 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d687aa6bae72fdb2b5a56fbb038b5a9279973a29a94358d09d2aae58eafbf875",
+  "downloaded_at": "2026-12-21T12:49:57Z",
+  "verified_at": "2026-12-21T12:49:57Z",
+  "tags": [
+    "korea",
+    "gyeongbokgung",
+    "chwihyanggyo",
+    "bridge",
+    "wood",
+    "hyangwonjeong",
+    "kogl1",
+    "경복궁",
+    "향원정",
+    "취향교",
+    "전통건축"
+  ],
+  "preview_image": "assets/heritage/khs_gyeongbokgung_chwihyang_bridge/preview.png",
+  "turntable_image": "assets/heritage/khs_gyeongbokgung_chwihyang_bridge/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 746944,
+      "vertices": 27505,
+      "triangles": 14255,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0a8841aca5097fb1cff4ac56e2ea3dd60a30a4b341d542efa06b514eeb096991",
+      "repo_file": "assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1898100,
+      "vertices": 30223,
+      "triangles": 15576,
+      "draw_calls": 4,
+      "texture_max_res": 1536,
+      "compression": "none",
+      "checksum": "06fd30018ca4ba9c61230520f63052f2550e3187d47f10e22a907569c9bb639c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2025340,
+      "vertices": 30223,
+      "triangles": 15576,
+      "draw_calls": 4,
+      "texture_max_res": 1536,
+      "compression": "none",
+      "checksum": "db8d95ea052c5479a6eeca26336d70cf37e3dbd4ac2ab88dcfe0d2877d629ddc"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 109968056,
+      "vertices": 30223,
+      "triangles": 15576,
+      "draw_calls": 4,
+      "texture_max_res": 1536,
+      "compression": "original",
+      "checksum": "d687aa6bae72fdb2b5a56fbb038b5a9279973a29a94358d09d2aae58eafbf875"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 741548,
+      "vertices": 30223,
+      "triangles": 15576,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4db2a460fa7f1b7cffa2aca6697b535ab78985fe3edcd98891e51195cae87931",
+      "repo_file": "assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1190328,
+      "vertices": 30223,
+      "triangles": 15576,
+      "draw_calls": 4,
+      "texture_max_res": 1536,
+      "compression": "meshopt",
+      "checksum": "14ec5e36c1d9cc133989166fb4c9dae4c2a17bacfd1ee93c3822cbb145f8e954",
+      "repo_file": "assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "khs_gyeongbokgung_gyeonghoeru_island",
+  "name": "Gyeongbokgung Gyeonghoeru Pond Island & Stone Bridges",
+  "name_ko": "경복궁 경회루 섬 및 석교",
+  "description": "Measured 3D stone foundation island, lotus pond embankment, and stone bridges supporting Gyeonghoeru Pavilion (Korea Heritage Service, KOGL Type 1).",
+  "description_ko": "경복궁 경회루 연못 인공섬·석축·삼석교 실측 3D 모델 (국가유산청, 공공누리 제1유형).",
+  "category": "heritage",
+  "subcategory": "korean_palace",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Gyeongbokgung Palace, Seoul, South Korea",
+  "provider": "대한민국 국가유산청 (Korea Heritage Service)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324982057981",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324982057981",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Gyeonghoeru Pond Island & Stone Bridges'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324982057981 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '대한민국 국가유산청 (Korea Heritage Service)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Gyeonghoeru Pond Island & Stone Bridges'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324982057981 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/GLB",
+    "vertices": 1263086,
+    "triangles": 870554,
+    "materials": 9,
+    "texture_resolution": 1536,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -46.893,
+        0,
+        -29.7797
+      ],
+      "max": [
+        46.893,
+        3.6083,
+        29.7797
+      ],
+      "size": [
+        93.7859,
+        3.6083,
+        59.5593
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 70.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 908,175,951 B (870,554 tris) -> WEB 20,647,368 B (833,226 tris, meshopt) / VR 18,766,284 B (833,226 tris, 8 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7d2f15fdbbdc6133302a8f1972d1642513f4d5fe0fbe97a6e62196c05b4ea9bc",
+  "downloaded_at": "2026-12-21T12:49:52Z",
+  "verified_at": "2026-12-21T12:49:52Z",
+  "tags": [
+    "korea",
+    "gyeongbokgung",
+    "gyeonghoeru",
+    "island",
+    "bridge",
+    "stone",
+    "kogl1",
+    "경복궁",
+    "경회루섬",
+    "연못"
+  ],
+  "preview_image": "assets/heritage/khs_gyeongbokgung_gyeonghoeru_island/preview.png",
+  "turntable_image": "assets/heritage/khs_gyeongbokgung_gyeonghoeru_island/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 39379464,
+      "vertices": 1224326,
+      "triangles": 832861,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c89d500e9f3acfba4ae9b51dfc2419e76e989fcce486623bfd05b8868b3ab676"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 53053860,
+      "vertices": 1226425,
+      "triangles": 833226,
+      "draw_calls": 9,
+      "texture_max_res": 1536,
+      "compression": "none",
+      "checksum": "e93d59eda6ba0bf121a48f68df9c2fccfb7d493e15b677ba9756c26360f3654e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 54447152,
+      "vertices": 1263086,
+      "triangles": 870554,
+      "draw_calls": 9,
+      "texture_max_res": 1536,
+      "compression": "none",
+      "checksum": "cb6a4f5e99bdfa118ecf944b9d7b103985f05642d6545c6e0828045ffbef4a42"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 908175951,
+      "vertices": 1263086,
+      "triangles": 870554,
+      "draw_calls": 9,
+      "texture_max_res": 1536,
+      "compression": "original",
+      "checksum": "7d2f15fdbbdc6133302a8f1972d1642513f4d5fe0fbe97a6e62196c05b4ea9bc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 18766284,
+      "vertices": 1226425,
+      "triangles": 833226,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "49af878a62a20b1ab391a41f78bd1c7cc24f0b1736a13555067e09d13d11645c",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_gyeongbokgung_gyeonghoeru_island_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 20647368,
+      "vertices": 1226425,
+      "triangles": 833226,
+      "draw_calls": 9,
+      "texture_max_res": 1536,
+      "compression": "meshopt",
+      "checksum": "46afc0f6c9e9eaaa30eb1c2658e0488cf91d673da24523b250468c54513c25b7",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_gyeongbokgung_gyeonghoeru_island_web.glb"
+    }
+  }
+}
