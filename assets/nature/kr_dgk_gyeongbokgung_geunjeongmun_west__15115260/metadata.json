@@ -1,0 +1,153 @@
+{
+  "asset_id": "kr_dgk_gyeongbokgung_geunjeongmun_west__15115260",
+  "name": "Korea Heritage Gyeongbokgung Geunjeongmun West  15115260 (15115260)",
+  "name_ko": "국가유산청_경복궁 근정문및행각 서행각 실측모델링",
+  "description": "Official Republic of Korea public 3D measured scan from 국가유산청 via data.go.kr (ID 15115260). Original title: 국가유산청_경복궁 근정문및행각 서행각 실측모델링.",
+  "description_ko": "국가유산청 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국가유산청_경복궁 근정문및행각 서행각 실측모델링, ID: 15115260).",
+  "category": "nature",
+  "subcategory": "korean_landscape",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "국가유산청 / 공공데이터포털 (data.go.kr)",
+  "author": "국가유산청",
+  "source_url": "https://www.data.go.kr/data/15115260/fileData.do",
+  "original_download_url": "https://www.data.go.kr/data/15115260/fileData.do",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung Geunjeongmun West  15115260 (15115260)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115260/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung Geunjeongmun West  15115260 (15115260)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115260/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 7240044,
+    "triangles": 9227881,
+    "materials": 2,
+    "texture_resolution": 8192,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7045,
+        0,
+        -0.104
+      ],
+      "max": [
+        0.7045,
+        0.1139,
+        0.104
+      ],
+      "size": [
+        1.4089,
+        0.1139,
+        0.2081
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 392,418,134 B (9,227,881 tris) -> WEB 9,504,372 B (451,806 tris, meshopt) / VR 9,310,976 B (451,806 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e0088be422ffb47e66cfdc9f7b763c031b607f2ac7bb8b8ebafa8a94ecde7def",
+  "downloaded_at": "2026-12-21T16:44:23Z",
+  "verified_at": "2026-12-21T16:44:23Z",
+  "tags": [
+    "국가유산",
+    "kogl1",
+    "heritage",
+    "대한민국",
+    "15115260",
+    "korean_landscape",
+    "korea",
+    "data-go-kr",
+    "nature",
+    "공공누리"
+  ],
+  "preview_image": "assets/nature/kr_dgk_gyeongbokgung_geunjeongmun_west__15115260/preview.png",
+  "turntable_image": "assets/nature/kr_dgk_gyeongbokgung_geunjeongmun_west__15115260/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4496604,
+      "vertices": 95051,
+      "triangles": 184523,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "63bacf6eecd2da1ba673b04806d67b0fd52e176c1c2f3b90358e8ab0f974c3f3",
+      "repo_file": "assets/nature/kr_dgk_gyeongbokgung_geunjeongmun_west__15115260/kr_dgk_gyeongbokgung_geunjeongmun_west__15115260_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_gyeongbokgung_geunjeongmun_west__15115260/kr_dgk_gyeongbokgung_geunjeongmun_west__15115260_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 33799344,
+      "vertices": 578354,
+      "triangles": 451806,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6ebe88248428e5a5f73122e1da41da5b0b2604cadf5d598741bfd6dd0130f322"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 478121820,
+      "vertices": 7240044,
+      "triangles": 9227881,
+      "draw_calls": 2,
+      "texture_max_res": 8192,
+      "compression": "none",
+      "checksum": "584537c4fd219843c2d4ef3b9977c6c692ae09eaa17a7fde1d239c39a6230179"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 392418134,
+      "vertices": 7240044,
+      "triangles": 9227881,
+      "draw_calls": 2,
+      "texture_max_res": 8192,
+      "compression": "original",
+      "checksum": "e0088be422ffb47e66cfdc9f7b763c031b607f2ac7bb8b8ebafa8a94ecde7def"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 9310976,
+      "vertices": 578354,
+      "triangles": 451806,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "22c84173b91682a57f5434c9a9cf82be99c828eb5786b311a4100bbbb3273c44",
+      "repo_file": "assets/nature/kr_dgk_gyeongbokgung_geunjeongmun_west__15115260/kr_dgk_gyeongbokgung_geunjeongmun_west__15115260_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_gyeongbokgung_geunjeongmun_west__15115260/kr_dgk_gyeongbokgung_geunjeongmun_west__15115260_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 9504372,
+      "vertices": 578354,
+      "triangles": 451806,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7a1782d97f13d5d4320b6ae1c23f2614ef3b3ecea7be0e1b7caa81cd5403811a",
+      "repo_file": "assets/nature/kr_dgk_gyeongbokgung_geunjeongmun_west__15115260/kr_dgk_gyeongbokgung_geunjeongmun_west__15115260_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_gyeongbokgung_geunjeongmun_west__15115260/kr_dgk_gyeongbokgung_geunjeongmun_west__15115260_web.glb"
+    }
+  }
+}

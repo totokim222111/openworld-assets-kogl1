@@ -1,0 +1,153 @@
+{
+  "asset_id": "kr_dgk_deoksugung_junmyeongdang_jeukjod_15104880",
+  "name": "Korea Heritage Deoksugung Junmyeongdang Jeukjod 15104880 (15104880)",
+  "name_ko": "국가유산청_덕수궁_준명당 즉조당복도각_실측모델링",
+  "description": "Official Republic of Korea public 3D measured scan from 국가유산청 via data.go.kr (ID 15104880). Original title: 국가유산청_덕수궁_준명당 즉조당복도각_실측모델링.",
+  "description_ko": "국가유산청 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국가유산청_덕수궁_준명당 즉조당복도각_실측모델링, ID: 15104880).",
+  "category": "nature",
+  "subcategory": "korean_landscape",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "국가유산청 / 공공데이터포털 (data.go.kr)",
+  "author": "국가유산청",
+  "source_url": "https://www.data.go.kr/data/15104880/fileData.do",
+  "original_download_url": "https://www.data.go.kr/data/15104880/fileData.do",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Deoksugung Junmyeongdang Jeukjod 15104880 (15104880)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15104880/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Deoksugung Junmyeongdang Jeukjod 15104880 (15104880)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15104880/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 77957,
+    "triangles": 60856,
+    "materials": 2,
+    "texture_resolution": 8192,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0349,
+        0,
+        -0.0238
+      ],
+      "max": [
+        0.0349,
+        0.0905,
+        0.0238
+      ],
+      "size": [
+        0.0698,
+        0.0905,
+        0.0477
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 37,366,235 B (60,856 tris) -> WEB 1,232,440 B (34,992 tris, meshopt) / VR 836,284 B (27,340 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2a6e6097652e95ef91769634b9b4709d39cb507df91e8d524f6923771124bbb0",
+  "downloaded_at": "2026-12-21T16:55:17Z",
+  "verified_at": "2026-12-21T16:55:17Z",
+  "tags": [
+    "15104880",
+    "국가유산",
+    "kogl1",
+    "heritage",
+    "대한민국",
+    "korean_landscape",
+    "korea",
+    "data-go-kr",
+    "nature",
+    "공공누리"
+  ],
+  "preview_image": "assets/nature/kr_dgk_deoksugung_junmyeongdang_jeukjod_15104880/preview.png",
+  "turntable_image": "assets/nature/kr_dgk_deoksugung_junmyeongdang_jeukjod_15104880/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22344,
+      "vertices": 584,
+      "triangles": 1206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8be63dc83cbfff9c9576b31061715a99a31220e9c4c9c025a9d464255614961c",
+      "repo_file": "assets/nature/kr_dgk_deoksugung_junmyeongdang_jeukjod_15104880/kr_dgk_deoksugung_junmyeongdang_jeukjod_15104880_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_deoksugung_junmyeongdang_jeukjod_15104880/kr_dgk_deoksugung_junmyeongdang_jeukjod_15104880_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 4876260,
+      "vertices": 77957,
+      "triangles": 60856,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b4385185188be59684587f0316cd95a65e0594b4a76435dea97edbe678812baa"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 38592076,
+      "vertices": 77957,
+      "triangles": 60856,
+      "draw_calls": 2,
+      "texture_max_res": 8192,
+      "compression": "none",
+      "checksum": "dd1f032a9be211c243192909b5257fff8de780685d40e5da33dfd3f56b010575"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 37366235,
+      "vertices": 77957,
+      "triangles": 60856,
+      "draw_calls": 2,
+      "texture_max_res": 8192,
+      "compression": "original",
+      "checksum": "2a6e6097652e95ef91769634b9b4709d39cb507df91e8d524f6923771124bbb0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 836284,
+      "vertices": 46079,
+      "triangles": 27340,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c3440d58afa5694af9cfdbc84fbb2d487f36253242d92b3f3170e517d2f1e152",
+      "repo_file": "assets/nature/kr_dgk_deoksugung_junmyeongdang_jeukjod_15104880/kr_dgk_deoksugung_junmyeongdang_jeukjod_15104880_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_deoksugung_junmyeongdang_jeukjod_15104880/kr_dgk_deoksugung_junmyeongdang_jeukjod_15104880_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1232440,
+      "vertices": 53266,
+      "triangles": 34992,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c5ccdb39927568aead79bb205271f2dc7d2a98f7cfcfae2748eb174d96c92d1f",
+      "repo_file": "assets/nature/kr_dgk_deoksugung_junmyeongdang_jeukjod_15104880/kr_dgk_deoksugung_junmyeongdang_jeukjod_15104880_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_deoksugung_junmyeongdang_jeukjod_15104880/kr_dgk_deoksugung_junmyeongdang_jeukjod_15104880_web.glb"
+    }
+  }
+}

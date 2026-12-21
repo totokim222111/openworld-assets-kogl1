@@ -9,7 +9,7 @@
 - **License**: 공공누리 제1유형 (KOGL Type 1: 출처표시) (`GREEN` / `kogl1`)
 - **License URL**: https://www.kogl.or.kr/info/licenseType1.do
 - **Copyright Notice**: 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Changdeokgung 15114607 (15114607)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114607/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
-- **Verified Date**: 2026-12-21T14:14:09Z
+- **Verified Date**: 2026-12-21T16:06:12Z
 - **Downloaded Date**: 2026-12-21T14:14:09Z
 - **Original SHA-256 Checksum**: `50eab50e22363e8d761f3cab866e1109549a4cc72c5436c27a0f65885e18ac32`
 

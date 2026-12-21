@@ -1,0 +1,153 @@
+{
+  "asset_id": "kr_dgk_deoksugung_seogeodang_15104853",
+  "name": "Korea Heritage Deoksugung Seogeodang 15104853 (15104853)",
+  "name_ko": "국가유산청_덕수궁_석어당_실측모델링",
+  "description": "Official Republic of Korea public 3D measured scan from 국가유산청 via data.go.kr (ID 15104853). Original title: 국가유산청_덕수궁_석어당_실측모델링.",
+  "description_ko": "국가유산청 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국가유산청_덕수궁_석어당_실측모델링, ID: 15104853).",
+  "category": "nature",
+  "subcategory": "korean_landscape",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "국가유산청 / 공공데이터포털 (data.go.kr)",
+  "author": "국가유산청",
+  "source_url": "https://www.data.go.kr/data/15104853/fileData.do",
+  "original_download_url": "https://www.data.go.kr/data/15104853/fileData.do",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Deoksugung Seogeodang 15104853 (15104853)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15104853/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Deoksugung Seogeodang 15104853 (15104853)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15104853/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 431721,
+    "triangles": 401636,
+    "materials": 2,
+    "texture_resolution": 8192,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1282,
+        0,
+        -0.0692
+      ],
+      "max": [
+        0.1282,
+        0.1197,
+        0.0692
+      ],
+      "size": [
+        0.2565,
+        0.1197,
+        0.1384
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 59,387,372 B (401,636 tris) -> WEB 3,324,604 B (130,564 tris, meshopt) / VR 2,982,800 B (130,530 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "db35a15c2c6919f4c95bffd91a29ed8af1472b99bb80f54bfd5df9ee2ace2a7f",
+  "downloaded_at": "2026-12-21T17:01:36Z",
+  "verified_at": "2026-12-21T17:01:36Z",
+  "tags": [
+    "국가유산",
+    "kogl1",
+    "heritage",
+    "대한민국",
+    "15104853",
+    "korean_landscape",
+    "korea",
+    "data-go-kr",
+    "nature",
+    "공공누리"
+  ],
+  "preview_image": "assets/nature/kr_dgk_deoksugung_seogeodang_15104853/preview.png",
+  "turntable_image": "assets/nature/kr_dgk_deoksugung_seogeodang_15104853/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 376312,
+      "vertices": 11674,
+      "triangles": 15840,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "32f6af7b208fe59350cccf724369143749fb2730d8158c9ea39538597dae37b6",
+      "repo_file": "assets/nature/kr_dgk_deoksugung_seogeodang_15104853/kr_dgk_deoksugung_seogeodang_15104853_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_deoksugung_seogeodang_15104853/kr_dgk_deoksugung_seogeodang_15104853_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 11504044,
+      "vertices": 197554,
+      "triangles": 130582,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c0538d928b6806cf4d4b205314f6995ddfae9adea8c51c214b1a844e30a8bf6e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 66056968,
+      "vertices": 431721,
+      "triangles": 401636,
+      "draw_calls": 2,
+      "texture_max_res": 8192,
+      "compression": "none",
+      "checksum": "00305bdcf5f98b528ae367230f471f9f355befbe1bcddbf57937a523dd8b96c3"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 59387372,
+      "vertices": 431721,
+      "triangles": 401636,
+      "draw_calls": 2,
+      "texture_max_res": 8192,
+      "compression": "original",
+      "checksum": "db35a15c2c6919f4c95bffd91a29ed8af1472b99bb80f54bfd5df9ee2ace2a7f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2982800,
+      "vertices": 197501,
+      "triangles": 130530,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ef074bf0fa13b4fdbffdbae2ae9af1a4d034b228b0b8fc902891bb72675c46a9",
+      "repo_file": "assets/nature/kr_dgk_deoksugung_seogeodang_15104853/kr_dgk_deoksugung_seogeodang_15104853_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_deoksugung_seogeodang_15104853/kr_dgk_deoksugung_seogeodang_15104853_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3324604,
+      "vertices": 197542,
+      "triangles": 130564,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6fc9557623aebb7b0386ae23272ce508cbfb1a6cc511c11a2750e02c8767eaed",
+      "repo_file": "assets/nature/kr_dgk_deoksugung_seogeodang_15104853/kr_dgk_deoksugung_seogeodang_15104853_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_deoksugung_seogeodang_15104853/kr_dgk_deoksugung_seogeodang_15104853_web.glb"
+    }
+  }
+}

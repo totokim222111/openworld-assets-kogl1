@@ -35,9 +35,9 @@
   },
   "geometry": {
     "format": "OBJ",
-    "vertices": 425912,
+    "vertices": 1222950,
     "triangles": 407650,
-    "materials": 2,
+    "materials": 0,
     "texture_resolution": 8192,
     "has_texture": true,
     "has_pbr": true,
@@ -61,24 +61,24 @@
       "unit": "m"
     },
     "real_world_scale": true,
-    "quality_score": 95.0,
-    "game_ready_score": 70.0
+    "quality_score": 84.0,
+    "game_ready_score": 84.0
   },
   "optimization_notes": "Normalized (meter-scale preserved); SOURCE 60,950,479 B (407,650 tris) -> WEB 14,609,468 B (406,238 tris, meshopt) / VR 14,343,928 B (406,238 tris, 2 drawcalls) + COLLISION mesh.",
   "original_checksum_sha256": "9e95655422eeaec5bd1168df547001dbed07e1a0cd0b127dd41818a9201ed93e",
   "downloaded_at": "2026-12-21T14:15:00Z",
-  "verified_at": "2026-12-21T14:15:00Z",
+  "verified_at": "2026-12-21T16:06:13Z",
   "tags": [
-    "kogl1",
-    "국가유산",
-    "nature",
-    "heritage",
-    "korea",
-    "data-go-kr",
+    "대한민국",
     "15114653",
+    "heritage",
+    "kogl1",
+    "korea",
+    "nature",
+    "data-go-kr",
+    "국가유산",
     "korean_landscape",
-    "공공누리",
-    "대한민국"
+    "공공누리"
   ],
   "preview_image": "assets/nature/kr_dgk_changdeokgung_15114653/preview.png",
   "turntable_image": "assets/nature/kr_dgk_changdeokgung_15114653/turntable.png",
