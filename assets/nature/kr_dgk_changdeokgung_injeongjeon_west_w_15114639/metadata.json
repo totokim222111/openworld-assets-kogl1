@@ -1,0 +1,153 @@
+{
+  "asset_id": "kr_dgk_changdeokgung_injeongjeon_west_w_15114639",
+  "name": "Korea Heritage Changdeokgung Injeongjeon West W 15114639 (15114639)",
+  "name_ko": "국가유산청_창덕궁 인정전 서행각 실측모델링",
+  "description": "Official Republic of Korea public 3D measured scan from 국가유산청 via data.go.kr (ID 15114639). Original title: 국가유산청_창덕궁 인정전 서행각 실측모델링.",
+  "description_ko": "국가유산청 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국가유산청_창덕궁 인정전 서행각 실측모델링, ID: 15114639).",
+  "category": "nature",
+  "subcategory": "korean_landscape",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "국가유산청 / 공공데이터포털 (data.go.kr)",
+  "author": "국가유산청",
+  "source_url": "https://www.data.go.kr/data/15114639/fileData.do",
+  "original_download_url": "https://www.data.go.kr/data/15114639/fileData.do",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Changdeokgung Injeongjeon West W 15114639 (15114639)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114639/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Changdeokgung Injeongjeon West W 15114639 (15114639)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114639/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 238918,
+    "triangles": 205010,
+    "materials": 1,
+    "texture_resolution": 8192,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -20.6619,
+        0,
+        -7.243
+      ],
+      "max": [
+        20.6619,
+        9.8424,
+        7.243
+      ],
+      "size": [
+        41.3239,
+        9.8424,
+        14.486
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 35,188,671 B (205,010 tris) -> WEB 7,466,156 B (204,986 tris, meshopt) / VR 7,272,748 B (204,986 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0243158c1f7814790fe0bc36b82f24bc957b9b32792fd279ccf2f54c30c6499a",
+  "downloaded_at": "2026-12-21T14:11:41Z",
+  "verified_at": "2026-12-21T14:11:41Z",
+  "tags": [
+    "kogl1",
+    "국가유산",
+    "nature",
+    "heritage",
+    "korea",
+    "data-go-kr",
+    "korean_landscape",
+    "15114639",
+    "공공누리",
+    "대한민국"
+  ],
+  "preview_image": "assets/nature/kr_dgk_changdeokgung_injeongjeon_west_w_15114639/preview.png",
+  "turntable_image": "assets/nature/kr_dgk_changdeokgung_injeongjeon_west_w_15114639/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 47832,
+      "vertices": 1881,
+      "triangles": 4028,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f32304d5a523fefdb0e6b1a4a950c4889d10b58af7ec00c376e8814e1dbb0f04",
+      "repo_file": "assets/nature/kr_dgk_changdeokgung_injeongjeon_west_w_15114639/kr_dgk_changdeokgung_injeongjeon_west_w_15114639_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_changdeokgung_injeongjeon_west_w_15114639/kr_dgk_changdeokgung_injeongjeon_west_w_15114639_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 23115924,
+      "vertices": 614958,
+      "triangles": 204986,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c66063acf60e82b3f287b337edbd91bae6105099439d3109d8e3255cbc3f51ee"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 27663148,
+      "vertices": 615030,
+      "triangles": 205010,
+      "draw_calls": 1,
+      "texture_max_res": 8192,
+      "compression": "none",
+      "checksum": "4c9a114799311a026d4aea2c72efe56d71610a62de9168e1fc496527d5199e82"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 35188671,
+      "vertices": 238918,
+      "triangles": 205010,
+      "draw_calls": 1,
+      "texture_max_res": 8192,
+      "compression": "original",
+      "checksum": "0243158c1f7814790fe0bc36b82f24bc957b9b32792fd279ccf2f54c30c6499a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7272748,
+      "vertices": 614958,
+      "triangles": 204986,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d889e36f43de2f3bf7ce36d83b82723c14f0e4b5f699b44922512ca9d164faae",
+      "repo_file": "assets/nature/kr_dgk_changdeokgung_injeongjeon_west_w_15114639/kr_dgk_changdeokgung_injeongjeon_west_w_15114639_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_changdeokgung_injeongjeon_west_w_15114639/kr_dgk_changdeokgung_injeongjeon_west_w_15114639_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7466156,
+      "vertices": 614958,
+      "triangles": 204986,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "96ce25790d34c5b34d67fcbbe9d06154d60cbbfdf0f32486a355e3fbcfb149a2",
+      "repo_file": "assets/nature/kr_dgk_changdeokgung_injeongjeon_west_w_15114639/kr_dgk_changdeokgung_injeongjeon_west_w_15114639_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_changdeokgung_injeongjeon_west_w_15114639/kr_dgk_changdeokgung_injeongjeon_west_w_15114639_web.glb"
+    }
+  }
+}

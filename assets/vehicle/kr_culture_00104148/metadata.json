@@ -1,0 +1,152 @@
+{
+  "asset_id": "kr_culture_00104148",
+  "name": "Korea Culture 3D (00104148) - 미카3 증기기관차 161호",
+  "name_ko": "미카3 증기기관차 161호",
+  "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D resource (실감형3D: 미카3 증기기관차 161호, ID: DCM00000000000104148).",
+  "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 실감형3D (미카3 증기기관차 161호, ID: DCM00000000000104148).",
+  "category": "vehicle",
+  "subcategory": "korean_culture_3d",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
+  "author": "한국문화정보원 (KCISA) / 문화체육관광부",
+  "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104148&pageNo=1&category=0000007656",
+  "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104148&pageNo=1&category=0000007656",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104148) - 미카3 증기기관차 161호'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104148&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104148) - 미카3 증기기관차 161호'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104148&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/OBJ/ZIP",
+    "vertices": 321126,
+    "triangles": 260426,
+    "materials": 10,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -3.6748,
+        0,
+        -15.9327
+      ],
+      "max": [
+        3.6748,
+        6.4013,
+        15.9327
+      ],
+      "size": [
+        7.3496,
+        6.4013,
+        31.8654
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 21,215,123 B (260,426 tris) -> WEB 2,573,136 B (104,473 tris, meshopt) / VR 2,433,756 B (113,169 tris, 10 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9cb2ce3ac758415a2f40e246048d591e19def7da15d9a35293eb276ca0f88b3c",
+  "downloaded_at": "2026-12-21T14:11:44Z",
+  "verified_at": "2026-12-21T14:11:44Z",
+  "tags": [
+    "korea",
+    "kogl1",
+    "culture-portal",
+    "kcisa",
+    "공공누리",
+    "대한민국",
+    "문화포털",
+    "vehicle",
+    "00104148"
+  ],
+  "preview_image": "assets/vehicle/kr_culture_00104148/preview.png",
+  "turntable_image": "assets/vehicle/kr_culture_00104148/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5295964,
+      "vertices": 171576,
+      "triangles": 98081,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8767894fa36a6d24370dc4ef911aff0513cd7c42659f1fe5d114cec6d862a5ab",
+      "repo_file": "assets/vehicle/kr_culture_00104148/kr_culture_00104148_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/kr_culture_00104148/kr_culture_00104148_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 8512012,
+      "vertices": 215411,
+      "triangles": 137565,
+      "draw_calls": 51,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2d3d9951425276ef653af013e73343d405d97e8ec7e2354bebe30386eb845c5d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 23760012,
+      "vertices": 321126,
+      "triangles": 260426,
+      "draw_calls": 51,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a691b6323b93ad8b0410b804bad384b549dd59d705fc7cc7d9304a935679cdc5"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 21215123,
+      "vertices": 321126,
+      "triangles": 260426,
+      "draw_calls": 51,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "9cb2ce3ac758415a2f40e246048d591e19def7da15d9a35293eb276ca0f88b3c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2433756,
+      "vertices": 195037,
+      "triangles": 113169,
+      "draw_calls": 10,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4c050e92809d3851b53e045aa638ff340d9fe87f903c64336c32d77fc741e8f0",
+      "repo_file": "assets/vehicle/kr_culture_00104148/kr_culture_00104148_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/kr_culture_00104148/kr_culture_00104148_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2573136,
+      "vertices": 184962,
+      "triangles": 104473,
+      "draw_calls": 51,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fedc8d0feada018c9b656bb91554acfd4ac559201bb4ddaa0c4afdc9852c7c6b",
+      "repo_file": "assets/vehicle/kr_culture_00104148/kr_culture_00104148_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/kr_culture_00104148/kr_culture_00104148_web.glb"
+    }
+  }
+}

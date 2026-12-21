@@ -1,0 +1,151 @@
+{
+  "asset_id": "kr_dgk_sajikdan_15115250",
+  "name": "Korea Heritage Sajikdan 15115250 (15115250)",
+  "name_ko": "국가유산청_사직단 북신문및좌우담장 실측모델링",
+  "description": "Official Republic of Korea public 3D measured scan from 국가유산청 via data.go.kr (ID 15115250). Original title: 국가유산청_사직단 북신문및좌우담장 실측모델링.",
+  "description_ko": "국가유산청 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국가유산청_사직단 북신문및좌우담장 실측모델링, ID: 15115250).",
+  "category": "nature",
+  "subcategory": "korean_landscape",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "국가유산청 / 공공데이터포털 (data.go.kr)",
+  "author": "국가유산청",
+  "source_url": "https://www.data.go.kr/data/15115250/fileData.do",
+  "original_download_url": "https://www.data.go.kr/data/15115250/fileData.do",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Sajikdan 15115250 (15115250)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115250/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Sajikdan 15115250 (15115250)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115250/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 4542337,
+    "triangles": 4158896,
+    "materials": 1,
+    "texture_resolution": 1,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3472,
+        0,
+        -0.04
+      ],
+      "max": [
+        0.3472,
+        0.0635,
+        0.04
+      ],
+      "size": [
+        0.6944,
+        0.0635,
+        0.0799
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 251,001,749 B (4,158,896 tris) -> WEB 14,979,400 B (983,469 tris, meshopt) / VR 14,979,252 B (983,469 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e293d98342da0da46277c493e7a25f6ff138b378f64b924f0d646a1993c7fc22",
+  "downloaded_at": "2026-12-21T15:23:27Z",
+  "verified_at": "2026-12-21T15:23:27Z",
+  "tags": [
+    "kogl1",
+    "국가유산",
+    "nature",
+    "heritage",
+    "korea",
+    "15115250",
+    "data-go-kr",
+    "korean_landscape",
+    "공공누리",
+    "대한민국"
+  ],
+  "preview_image": "assets/nature/kr_dgk_sajikdan_15115250/preview.png",
+  "turntable_image": "assets/nature/kr_dgk_sajikdan_15115250/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 1504688,
+      "vertices": 41850,
+      "triangles": 83175,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "317b3738668c48e0694340430b655d20a21b000ef9a03e93e7d9189e62d03b4f",
+      "repo_file": "assets/nature/kr_dgk_sajikdan_15115250/kr_dgk_sajikdan_15115250_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_sajikdan_15115250/kr_dgk_sajikdan_15115250_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 46155744,
+      "vertices": 1431356,
+      "triangles": 983477,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d0e024e3d831e086d11c00cdd8fb74cdcb090823f827c847d01d0b71834218b1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 158924300,
+      "vertices": 4542337,
+      "triangles": 4158896,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "46a8caf99ede8e033f25c806a5cc98d04912faae211c4afd602799f13646e980"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 251001749,
+      "vertices": 4542337,
+      "triangles": 4158896,
+      "draw_calls": 1,
+      "texture_max_res": 1,
+      "compression": "original",
+      "checksum": "e293d98342da0da46277c493e7a25f6ff138b378f64b924f0d646a1993c7fc22"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 14979252,
+      "vertices": 1431352,
+      "triangles": 983469,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "29d543d4a9dde2fa3ebd593c3653bbb5cdc2c122c8be1460ec278a8c0176cba0",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/kr_dgk_sajikdan_15115250_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 14979400,
+      "vertices": 1431352,
+      "triangles": 983469,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "660ac1b4a7bc4fd54eabcd4716c7e7d077f94eaafd166664242aa243cd7cb630",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/kr_dgk_sajikdan_15115250_web.glb"
+    }
+  }
+}

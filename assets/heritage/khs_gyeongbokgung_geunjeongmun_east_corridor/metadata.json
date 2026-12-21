@@ -1,0 +1,154 @@
+{
+  "asset_id": "khs_gyeongbokgung_geunjeongmun_east_corridor",
+  "name": "Gyeongbokgung Geunjeongmun East Corridor Measured Scan",
+  "name_ko": "경복궁 근정문 및 행각 동행각 실측모델링",
+  "description": "Official measured 3D architectural scan of Geunjeongmun East Corridor at Gyeongbokgung Palace (Korea Public Data Portal 15115257, KOGL Type 1).",
+  "description_ko": "공공데이터포털(15115257) 개방 공공누리 제1유형 경복궁 근정문 및 행각 동행각 실측 3D 건축 모델.",
+  "category": "heritage",
+  "subcategory": "korean_palace",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Gyeongbokgung Palace, Seoul, South Korea",
+  "provider": "대한민국 국가유산청 / 공공데이터포털 (KOGL Type 1)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://www.data.go.kr/data/15115257/fileData.do",
+  "original_download_url": "https://www.data.go.kr/data/15115257/fileData.do",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '대한민국 국가유산청 / 공공데이터포털 (KOGL Type 1)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Geunjeongmun East Corridor Measured Scan'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115257/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '대한민국 국가유산청 / 공공데이터포털 (KOGL Type 1)'에서 작성하여 공공누리 제1유형으로 개방한 'Gyeongbokgung Geunjeongmun East Corridor Measured Scan'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115257/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/GLB",
+    "vertices": 3630297,
+    "triangles": 4491028,
+    "materials": 2,
+    "texture_resolution": 8192,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7028,
+        0,
+        -0.1003
+      ],
+      "max": [
+        0.7028,
+        0.1233,
+        0.1003
+      ],
+      "size": [
+        1.4056,
+        0.1233,
+        0.2006
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 212,449,190 B (4,491,028 tris) -> WEB 8,633,476 B (306,842 tris, meshopt) / VR 7,545,524 B (306,844 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1b0ce2c2ba5d25101fede2744b2bf1cdc9407e1d1eeeb6b977499fce0c0e2444",
+  "downloaded_at": "2026-12-21T14:48:40Z",
+  "verified_at": "2026-12-21T14:48:40Z",
+  "tags": [
+    "korea",
+    "gyeongbokgung",
+    "geunjeongmun",
+    "palace",
+    "corridor",
+    "hanok",
+    "kogl1",
+    "경복궁",
+    "근정문",
+    "동행각",
+    "전통건축"
+  ],
+  "preview_image": "assets/heritage/khs_gyeongbokgung_geunjeongmun_east_corridor/preview.png",
+  "turntable_image": "assets/heritage/khs_gyeongbokgung_geunjeongmun_east_corridor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 2844864,
+      "vertices": 73623,
+      "triangles": 89734,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2e8c39284895bb921495e04efe48b7172d34ae603727ffacea6797e9948cdec6",
+      "repo_file": "assets/heritage/khs_gyeongbokgung_geunjeongmun_east_corridor/khs_gyeongbokgung_geunjeongmun_east_corridor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_geunjeongmun_east_corridor/khs_gyeongbokgung_geunjeongmun_east_corridor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 29455140,
+      "vertices": 454914,
+      "triangles": 327552,
+      "draw_calls": 2,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "6ae74b3702e04323a969526fe0c87cb18aa89fd5b79b23975820c1aae5fd620a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 265248720,
+      "vertices": 3630297,
+      "triangles": 4491028,
+      "draw_calls": 2,
+      "texture_max_res": 8192,
+      "compression": "none",
+      "checksum": "dc792ab92fb2edaa0ccbc0856b73ca4c0d67a20efb35e702d9c60b962be78337"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 212449190,
+      "vertices": 3630297,
+      "triangles": 4491028,
+      "draw_calls": 2,
+      "texture_max_res": 8192,
+      "compression": "original",
+      "checksum": "1b0ce2c2ba5d25101fede2744b2bf1cdc9407e1d1eeeb6b977499fce0c0e2444"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7545524,
+      "vertices": 436627,
+      "triangles": 306844,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3f84e7a0b33ce4d73ca971940ac6c69dc269fe89c13a2991265cdad70a6a232a",
+      "repo_file": "assets/heritage/khs_gyeongbokgung_geunjeongmun_east_corridor/khs_gyeongbokgung_geunjeongmun_east_corridor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_geunjeongmun_east_corridor/khs_gyeongbokgung_geunjeongmun_east_corridor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8633476,
+      "vertices": 436625,
+      "triangles": 306842,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "727d77df03e122204130bdfda89d8a388b70c3703e3391c0f007d3c656c79012",
+      "repo_file": "assets/heritage/khs_gyeongbokgung_geunjeongmun_east_corridor/khs_gyeongbokgung_geunjeongmun_east_corridor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_geunjeongmun_east_corridor/khs_gyeongbokgung_geunjeongmun_east_corridor_web.glb"
+    }
+  }
+}

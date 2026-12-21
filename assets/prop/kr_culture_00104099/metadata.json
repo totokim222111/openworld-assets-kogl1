@@ -1,0 +1,152 @@
+{
+  "asset_id": "kr_culture_00104099",
+  "name": "Korea Culture 3D (00104099) - 김학성 촬영감독의 미국 웨스턴사의 노출계",
+  "name_ko": "김학성 촬영감독의 미국 웨스턴사의 노출계",
+  "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D resource (김학성 촬영감독의 미국 웨스턴사의 노출계, ID: DCM00000000000104099).",
+  "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 3D 에셋 (김학성 촬영감독의 미국 웨스턴사의 노출계, ID: DCM00000000000104099).",
+  "category": "prop",
+  "subcategory": "korean_culture_3d",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
+  "author": "한국문화정보원 (KCISA) / 문화체육관광부",
+  "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104099&pageNo=1&category=0000007656",
+  "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104099&pageNo=1&category=0000007656",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104099) - 김학성 촬영감독의 미국 웨스턴사의 노출계'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104099&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104099) - 김학성 촬영감독의 미국 웨스턴사의 노출계'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104099&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/OBJ/ZIP",
+    "vertices": 2766,
+    "triangles": 4099,
+    "materials": 1,
+    "texture_resolution": 1,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -72.0837,
+        0,
+        -9.3191
+      ],
+      "max": [
+        72.0837,
+        106.6438,
+        9.3191
+      ],
+      "size": [
+        144.1675,
+        106.6438,
+        18.6382
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 47,562,806 B (4,099 tris) -> WEB 37,052 B (4,099 tris, meshopt) / VR 36,860 B (4,099 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "19a589877f1cae0fb9c4a8957faae12275ceca5332a7f5ce5a62569d9d822f06",
+  "downloaded_at": "2026-12-21T14:24:49Z",
+  "verified_at": "2026-12-21T14:24:49Z",
+  "tags": [
+    "korea",
+    "kogl1",
+    "culture-portal",
+    "kcisa",
+    "공공누리",
+    "대한민국",
+    "문화포털",
+    "prop",
+    "00104099"
+  ],
+  "preview_image": "assets/prop/kr_culture_00104099/preview.png",
+  "turntable_image": "assets/prop/kr_culture_00104099/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7996,
+      "vertices": 187,
+      "triangles": 388,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fc5488e919c1ab63e30c05c6a9b7a04fbbf829c6ff71dd6e6d7ec52e2c3039c1",
+      "repo_file": "assets/prop/kr_culture_00104099/kr_culture_00104099_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104099/kr_culture_00104099_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 92364,
+      "vertices": 2766,
+      "triangles": 4099,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "677771d6c875efe0e08ea8850f4b58b69c5acd0adac7230c652e6bb8fdc4a00c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 92364,
+      "vertices": 2766,
+      "triangles": 4099,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "677771d6c875efe0e08ea8850f4b58b69c5acd0adac7230c652e6bb8fdc4a00c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 47562806,
+      "vertices": 2766,
+      "triangles": 4099,
+      "draw_calls": 1,
+      "texture_max_res": 1,
+      "compression": "original",
+      "checksum": "19a589877f1cae0fb9c4a8957faae12275ceca5332a7f5ce5a62569d9d822f06"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 36860,
+      "vertices": 2766,
+      "triangles": 4099,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "63fbabdd79c80544c2a0d6962cc81794390f2d5dd649df2e4da885b9cb2ab3f4",
+      "repo_file": "assets/prop/kr_culture_00104099/kr_culture_00104099_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104099/kr_culture_00104099_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 37052,
+      "vertices": 2766,
+      "triangles": 4099,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f34000943b26136c33a8ed9cf6c2aaa8d4c39893951ec3769c385a9d2a14630e",
+      "repo_file": "assets/prop/kr_culture_00104099/kr_culture_00104099_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104099/kr_culture_00104099_web.glb"
+    }
+  }
+}

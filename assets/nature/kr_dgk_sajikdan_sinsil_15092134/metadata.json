@@ -1,0 +1,153 @@
+{
+  "asset_id": "kr_dgk_sajikdan_sinsil_15092134",
+  "name": "Korea Heritage Sajikdan Sinsil 15092134 (15092134)",
+  "name_ko": "국가유산청_사직단신실 3D 실측모델링",
+  "description": "Official Republic of Korea public 3D measured scan from 국가유산청 via data.go.kr (ID 15092134). Original title: 국가유산청_사직단신실 3D 실측모델링.",
+  "description_ko": "국가유산청 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국가유산청_사직단신실 3D 실측모델링, ID: 15092134).",
+  "category": "nature",
+  "subcategory": "korean_landscape",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "국가유산청 / 공공데이터포털 (data.go.kr)",
+  "author": "국가유산청",
+  "source_url": "https://www.data.go.kr/data/15092134/fileData.do",
+  "original_download_url": "https://www.data.go.kr/data/15092134/fileData.do",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Sajikdan Sinsil 15092134 (15092134)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15092134/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Sajikdan Sinsil 15092134 (15092134)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15092134/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 383413,
+    "triangles": 400464,
+    "materials": 1,
+    "texture_resolution": 8192,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0417,
+        0,
+        -0.0374
+      ],
+      "max": [
+        0.0417,
+        0.0654,
+        0.0374
+      ],
+      "size": [
+        0.0834,
+        0.0654,
+        0.0748
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 45,748,008 B (400,464 tris) -> WEB 2,386,284 B (83,488 tris, meshopt) / VR 2,168,492 B (83,490 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "84a5d1cda5e101ba33f594a5f103fb0d51718750af84e025ee41e9fc79855543",
+  "downloaded_at": "2026-12-21T15:18:30Z",
+  "verified_at": "2026-12-21T15:18:30Z",
+  "tags": [
+    "kogl1",
+    "국가유산",
+    "nature",
+    "heritage",
+    "korea",
+    "data-go-kr",
+    "15092134",
+    "korean_landscape",
+    "공공누리",
+    "대한민국"
+  ],
+  "preview_image": "assets/nature/kr_dgk_sajikdan_sinsil_15092134/preview.png",
+  "turntable_image": "assets/nature/kr_dgk_sajikdan_sinsil_15092134/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 142140,
+      "vertices": 3896,
+      "triangles": 7924,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "03fbea9ee17e26f4984d03728e652b3a0ae9003f8d547ba51805ca0931e3fcdf",
+      "repo_file": "assets/nature/kr_dgk_sajikdan_sinsil_15092134/kr_dgk_sajikdan_sinsil_15092134_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_sajikdan_sinsil_15092134/kr_dgk_sajikdan_sinsil_15092134_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6787252,
+      "vertices": 139014,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d659850ebc8953a57b41d6339666ea0d72ef0b578013a1c406e6d7bd86735b67"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 49529324,
+      "vertices": 383413,
+      "triangles": 400464,
+      "draw_calls": 1,
+      "texture_max_res": 8192,
+      "compression": "none",
+      "checksum": "66ad0fc489a355268d485c96d6dd771e6a1729c970277f99a154790bd7a4fcf4"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 45748008,
+      "vertices": 383413,
+      "triangles": 400464,
+      "draw_calls": 1,
+      "texture_max_res": 8192,
+      "compression": "original",
+      "checksum": "84a5d1cda5e101ba33f594a5f103fb0d51718750af84e025ee41e9fc79855543"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2168492,
+      "vertices": 121531,
+      "triangles": 83490,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a93d1617b2d1d1eb697bc617149cd4740b08ccd4435c2b6a5b6ce476b6bce007",
+      "repo_file": "assets/nature/kr_dgk_sajikdan_sinsil_15092134/kr_dgk_sajikdan_sinsil_15092134_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_sajikdan_sinsil_15092134/kr_dgk_sajikdan_sinsil_15092134_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2386284,
+      "vertices": 121535,
+      "triangles": 83488,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "554710aebf13ca4e809eaad826f393379f3bdb79d9bc20c87de8353972c43016",
+      "repo_file": "assets/nature/kr_dgk_sajikdan_sinsil_15092134/kr_dgk_sajikdan_sinsil_15092134_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_sajikdan_sinsil_15092134/kr_dgk_sajikdan_sinsil_15092134_web.glb"
+    }
+  }
+}

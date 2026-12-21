@@ -1,0 +1,152 @@
+{
+  "asset_id": "kr_culture_00104133",
+  "name": "Korea Culture 3D (00104133) - 제23회 한국백상예술대상",
+  "name_ko": "제23회 한국백상예술대상",
+  "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D resource (실감형3D: 제23회 한국백상예술대상, ID: DCM00000000000104133).",
+  "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 실감형3D (제23회 한국백상예술대상, ID: DCM00000000000104133).",
+  "category": "heritage",
+  "subcategory": "korean_culture_3d",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
+  "author": "한국문화정보원 (KCISA) / 문화체육관광부",
+  "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104133&pageNo=1&category=0000007656",
+  "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104133&pageNo=1&category=0000007656",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104133) - 제23회 한국백상예술대상'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104133&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104133) - 제23회 한국백상예술대상'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104133&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/OBJ/ZIP",
+    "vertices": 15522,
+    "triangles": 29996,
+    "materials": 1,
+    "texture_resolution": 1,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -48.8993,
+        0,
+        -29.4804
+      ],
+      "max": [
+        48.8993,
+        211.1405,
+        29.4804
+      ],
+      "size": [
+        97.7987,
+        211.1405,
+        58.9608
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,875,090 B (29,996 tris) -> WEB 186,868 B (29,996 tris, meshopt) / VR 186,668 B (29,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0f3762b075ad15e9f66eb45672e9e9aea609d5a26992cf5abd83fa24c27bec67",
+  "downloaded_at": "2026-12-21T14:14:27Z",
+  "verified_at": "2026-12-21T14:14:27Z",
+  "tags": [
+    "korea",
+    "kogl1",
+    "culture-portal",
+    "kcisa",
+    "공공누리",
+    "대한민국",
+    "문화포털",
+    "heritage",
+    "00104133"
+  ],
+  "preview_image": "assets/heritage/kr_culture_00104133/preview.png",
+  "turntable_image": "assets/heritage/kr_culture_00104133/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28148,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "798dbfeec031961448cec79aa25bcfb06cf770fd593b91061f2692b90331cdce",
+      "repo_file": "assets/heritage/kr_culture_00104133/kr_culture_00104133_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/kr_culture_00104133/kr_culture_00104133_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 553844,
+      "vertices": 15522,
+      "triangles": 29996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "36dee486a519fcb146ccedc1bee6b3edf091a2aa5a57b770e63dbfa3246a7b73"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 553844,
+      "vertices": 15522,
+      "triangles": 29996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "36dee486a519fcb146ccedc1bee6b3edf091a2aa5a57b770e63dbfa3246a7b73"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 2875090,
+      "vertices": 15522,
+      "triangles": 29996,
+      "draw_calls": 1,
+      "texture_max_res": 1,
+      "compression": "original",
+      "checksum": "0f3762b075ad15e9f66eb45672e9e9aea609d5a26992cf5abd83fa24c27bec67"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 186668,
+      "vertices": 15522,
+      "triangles": 29996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "5718bc3c35241b0ccad81c8a3d0e1469ed5c2ab44b21432abb2a204a549f96c2",
+      "repo_file": "assets/heritage/kr_culture_00104133/kr_culture_00104133_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/kr_culture_00104133/kr_culture_00104133_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 186868,
+      "vertices": 15522,
+      "triangles": 29996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a9adc32259dd97ded2b15cf5226942ea7e30cab0fbaf8c7447bf507c4bde778d",
+      "repo_file": "assets/heritage/kr_culture_00104133/kr_culture_00104133_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/kr_culture_00104133/kr_culture_00104133_web.glb"
+    }
+  }
+}
