@@ -1,8 +1,38 @@
 # CREDITS — OpenWorld 3D Assets — 공공누리 제1유형 (KOGL Type 1)
-# Generated: 2026-12-21T18:07:08Z
+# Generated: 2026-12-22T08:09:39Z
 # License Policy: 대한민국 공공누리 제1유형 (KOGL Type 1: 출처표시). 출처표시·변형 사실 고지·비보증 준수 조건으로 상업적 이용, 가공, 웹·게임·VR 배포 및 재배포 가능.
 # Include the entries below when using these assets in games, videos, or WebXR worlds.
 ========================================================================================
+
+[kr_culture_00004908] Korea Culture 3D Asset (00004908) - 탈 조각 가로등 43 (탈 조각 가로등 43)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000004908&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00004908) - 탈 조각 가로등 43'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000004908&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00004911] Korea Culture 3D Asset (00004911) - 탈 조각 가로등 44 (탈 조각 가로등 44)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000004911&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00004911) - 탈 조각 가로등 44'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000004911&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00004912] Korea Culture 3D Asset (00004912) - 탈 조각 가로등 45 (탈 조각 가로등 45)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000004912&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00004912) - 탈 조각 가로등 45'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000004912&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014714] Korea Culture 3D Asset (00014714) - 제주목관아-공통-난간-2 (제주목관아-공통-난간-2)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014714&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014714) - 제주목관아-공통-난간-2'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014714&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014782] Korea Culture 3D Asset (00014782) - 담장-기와요소 (3) (담장-기와요소 (3))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014782&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014782) - 담장-기와요소 (3)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014782&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [kr_culture_00014831] Korea Culture 3D Asset (00014831) - 수내동가옥-부품형-H1_MiddleBeam (수내동가옥-부품형-H1_MiddleBeam)
   Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
@@ -22,6 +52,54 @@
   Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014834&pageNo=1&category=D01
   Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014834) - 수내동가옥-부품형-H1_Roof'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014834&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[kr_culture_00014849] Korea Culture 3D Asset (00014849) - 수내동가옥-부품형-H1_wall4 (수내동가옥-부품형-H1_wall4)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014849&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014849) - 수내동가옥-부품형-H1_wall4'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014849&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014850] Korea Culture 3D Asset (00014850) - 수내동가옥-부품형-H2_Door1 (수내동가옥-부품형-H2_Door1)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014850&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014850) - 수내동가옥-부품형-H2_Door1'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014850&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014851] Korea Culture 3D Asset (00014851) - 수내동가옥-부품형-H2_Door2 (수내동가옥-부품형-H2_Door2)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014851&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014851) - 수내동가옥-부품형-H2_Door2'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014851&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014852] Korea Culture 3D Asset (00014852) - 수내동가옥-부품형-H2_Floor (수내동가옥-부품형-H2_Floor)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014852&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014852) - 수내동가옥-부품형-H2_Floor'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014852&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014949] Korea Culture 3D Asset (00014949) - 수원화성_팔달문_SM_B_GateHouse_Crossbeam (수원화성_팔달문_SM_B_GateHouse_Crossbeam)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014949&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014949) - 수원화성_팔달문_SM_B_GateHouse_Crossbeam'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014949&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014950] Korea Culture 3D Asset (00014950) - 수원화성_팔달문_SM_B_GateHouse_HipRafter (수원화성_팔달문_SM_B_GateHouse_HipRafter)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014950&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014950) - 수원화성_팔달문_SM_B_GateHouse_HipRafter'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014950&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014951] Korea Culture 3D Asset (00014951) - 수원화성_팔달문_SM_B_GateHouse_Lintel_001 (수원화성_팔달문_SM_B_GateHouse_Lintel_001)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014951&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014951) - 수원화성_팔달문_SM_B_GateHouse_Lintel_001'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014951&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014952] Korea Culture 3D Asset (00014952) - 수원화성_팔달문_SM_B_GateHouse_Lintel_002 (수원화성_팔달문_SM_B_GateHouse_Lintel_002)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014952&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014952) - 수원화성_팔달문_SM_B_GateHouse_Lintel_002'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014952&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [kr_culture_00015201] Korea Culture 3D Asset (00015201) - 수원화성_장안문_SM_BeamSupport_008 (수원화성_장안문_SM_BeamSupport_008)
   Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
@@ -34,11 +112,137 @@
   Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015202&pageNo=1&category=D01
   Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00015202) - 수원화성_장안문_SM_BeamSupport_009'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015202&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[kr_culture_00015208] Korea Culture 3D Asset (00015208) - 수원화성_장안문_SM_B_ArchDoor_001 (수원화성_장안문_SM_B_ArchDoor_001)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015208&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00015208) - 수원화성_장안문_SM_B_ArchDoor_001'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015208&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00015209] Korea Culture 3D Asset (00015209) - 수원화성_장안문_SM_B_ArchDoor_002 (수원화성_장안문_SM_B_ArchDoor_002)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015209&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00015209) - 수원화성_장안문_SM_B_ArchDoor_002'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015209&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00015210] Korea Culture 3D Asset (00015210) - 수원화성_장안문_SM_B_GateHouse_012 (수원화성_장안문_SM_B_GateHouse_012)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015210&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00015210) - 수원화성_장안문_SM_B_GateHouse_012'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015210&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00015211] Korea Culture 3D Asset (00015211) - 수원화성_장안문_SM_B_GateHouse_Column (수원화성_장안문_SM_B_GateHouse_Column)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015211&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00015211) - 수원화성_장안문_SM_B_GateHouse_Column'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015211&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00015475] Korea Culture 3D Asset (00015475) - 제주목관아 - 관덕정 (제주목관아 - 관덕정)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015475&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00015475) - 제주목관아 - 관덕정'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015475&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00015485] Korea Culture 3D Asset (00015485) - 창원의집 - 대문 (창원의집 - 대문)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015485&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00015485) - 창원의집 - 대문'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015485&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00015486] Korea Culture 3D Asset (00015486) - 창원의집 - 농기구전시관 (창원의집 - 농기구전시관)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015486&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00015486) - 창원의집 - 농기구전시관'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015486&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00015487] Korea Culture 3D Asset (00015487) - 창원의집 - 팔각정 (창원의집 - 팔각정)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015487&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00015487) - 창원의집 - 팔각정'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015487&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00015493] Korea Culture 3D Asset (00015493) - 창원의집 - 민속교육관 (창원의집 - 민속교육관)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015493&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00015493) - 창원의집 - 민속교육관'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015493&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00015494] Korea Culture 3D Asset (00015494) - 창원의집 - 퇴은정 (창원의집 - 퇴은정)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015494&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00015494) - 창원의집 - 퇴은정'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015494&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00015495] Korea Culture 3D Asset (00015495) - 창원의집 - 다목적전각 (창원의집 - 다목적전각)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015495&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00015495) - 창원의집 - 다목적전각'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015495&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00020953] Korea Culture 3D Asset (00020953) - 무예24기-당파 (무예24기-당파)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020953&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00020953) - 무예24기-당파'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020953&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00020966] Korea Culture 3D Asset (00020966) - 김포통진-밀대(MildaeMop) (김포통진-밀대(MildaeMop))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020966&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00020966) - 김포통진-밀대(MildaeMop)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020966&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00020968] Korea Culture 3D Asset (00020968) - 김포통진-화승(Torch) (김포통진-화승(Torch))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020968&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00020968) - 김포통진-화승(Torch)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020968&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00020970] Korea Culture 3D Asset (00020970) - 김포통진-용두레(YongduleLadle) (김포통진-용두레(YongduleLadle))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020970&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00020970) - 김포통진-용두레(YongduleLadle)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020970&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00020972] Korea Culture 3D Asset (00020972) - 김포통진-벼 모종(RiceSeedlings) (김포통진-벼 모종(RiceSeedlings))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020972&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00020972) - 김포통진-벼 모종(RiceSeedlings)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020972&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00020977] Korea Culture 3D Asset (00020977) - 김포통진-우장(UjangRaincoat) (김포통진-우장(UjangRaincoat))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020977&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00020977) - 김포통진-우장(UjangRaincoat)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020977&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [kr_culture_00020982] Korea Culture 3D Asset (00020982) - 김포통진-도리깨(Flail) (김포통진-도리깨(Flail))
   Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020982&pageNo=1&category=D01
   Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00020982) - 김포통진-도리깨(Flail)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020982&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00020983] Korea Culture 3D Asset (00020983) - 김포통진-알둥우리(EggBag) (김포통진-알둥우리(EggBag))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020983&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00020983) - 김포통진-알둥우리(EggBag)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020983&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00020984] Korea Culture 3D Asset (00020984) - 김포통진-시루밑(FoodMesh) (김포통진-시루밑(FoodMesh))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020984&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00020984) - 김포통진-시루밑(FoodMesh)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020984&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00020985] Korea Culture 3D Asset (00020985) - 김포통진-바구니(Basket) (김포통진-바구니(Basket))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020985&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00020985) - 김포통진-바구니(Basket)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020985&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00020986] Korea Culture 3D Asset (00020986) - 김포통진-홀태(Thresher) (김포통진-홀태(Thresher))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020986&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00020986) - 김포통진-홀태(Thresher)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020986&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [kr_culture_00020991] Korea Culture 3D Asset (00020991) - 김포통진-끌개(PullCar) (김포통진-끌개(PullCar))
   Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
@@ -52,11 +256,59 @@
   Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020994&pageNo=1&category=D01
   Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00020994) - 김포통진-논호미(KoreanHandPlow)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020994&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[kr_culture_00020996] Korea Culture 3D Asset (00020996) - 김포통진-벼(Rice) (김포통진-벼(Rice))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020996&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00020996) - 김포통진-벼(Rice)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020996&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [kr_culture_00020999] Korea Culture 3D Asset (00020999) - 김포통진-노적가리(Haystack) (김포통진-노적가리(Haystack))
   Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020999&pageNo=1&category=D01
   Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00020999) - 김포통진-노적가리(Haystack)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020999&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021000] Korea Culture 3D Asset (00021000) - 김포통진-벼가마니(RiceBale) (김포통진-벼가마니(RiceBale))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021000&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021000) - 김포통진-벼가마니(RiceBale)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021000&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021005] Korea Culture 3D Asset (00021005) - 김포통진-써래(SseolaeHarrow) (김포통진-써래(SseolaeHarrow))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021005&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021005) - 김포통진-써래(SseolaeHarrow)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021005&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021007] Korea Culture 3D Asset (00021007) - 김포통진-발채(BalchaeSaddle) (김포통진-발채(BalchaeSaddle))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021007&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021007) - 김포통진-발채(BalchaeSaddle)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021007&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021010] Korea Culture 3D Asset (00021010) - 김포통진-방갓(BanggatHat) (김포통진-방갓(BanggatHat))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021010&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021010) - 김포통진-방갓(BanggatHat)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021010&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021022] Korea Culture 3D Asset (00021022) - 김포통진-백호기(BaeghogiFlag) (김포통진-백호기(BaeghogiFlag))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021022&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021022) - 김포통진-백호기(BaeghogiFlag)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021022&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021023] Korea Culture 3D Asset (00021023) - 김포통진-영기_1(YeonggiFlag1) (김포통진-영기_1(YeonggiFlag1))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021023&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021023) - 김포통진-영기_1(YeonggiFlag1)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021023&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021024] Korea Culture 3D Asset (00021024) - 김포통진-영기_2(YeonggiFlag2) (김포통진-영기_2(YeonggiFlag2))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021024&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021024) - 김포통진-영기_2(YeonggiFlag2)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021024&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [kr_culture_00021025] Korea Culture 3D Asset (00021025) - 김포통진-농자천하지대본 두레기(DulegiFlag1) (김포통진-농자천하지대본 두레기(DulegiFlag1))
   Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
@@ -76,11 +328,161 @@
   Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021027&pageNo=1&category=D01
   Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021027) - 김포통진-남정골 마을기(TownFlag1)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021027&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[kr_culture_00021035] Korea Culture 3D Asset (00021035) - 수원화성행궁-암석_1 (수원화성행궁-암석_1)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021035&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021035) - 수원화성행궁-암석_1'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021035&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021036] Korea Culture 3D Asset (00021036) - 수원화성행궁-암석_2 (수원화성행궁-암석_2)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021036&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021036) - 수원화성행궁-암석_2'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021036&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021039] Korea Culture 3D Asset (00021039) - 김포통진-민복[황토의] (김포통진-민복[황토의])
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021039&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021039) - 김포통진-민복[황토의]'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021039&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [kr_culture_00021040] Korea Culture 3D Asset (00021040) - 김포통진-대감옷 (김포통진-대감옷)
   Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021040&pageNo=1&category=D01
   Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021040) - 김포통진-대감옷'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021040&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021041] Korea Culture 3D Asset (00021041) - 김포통진-아낙네복 (김포통진-아낙네복)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021041&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021041) - 김포통진-아낙네복'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021041&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021056] Korea Culture 3D Asset (00021056) - 창원의집 - 망치 1 (창원의집 - 망치 1)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021056&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021056) - 창원의집 - 망치 1'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021056&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021057] Korea Culture 3D Asset (00021057) - 창원의집 - 망치 2 (창원의집 - 망치 2)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021057&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021057) - 창원의집 - 망치 2'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021057&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021058] Korea Culture 3D Asset (00021058) - 창원의집 - 망치 3 (창원의집 - 망치 3)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021058&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021058) - 창원의집 - 망치 3'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021058&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021059] Korea Culture 3D Asset (00021059) - 창원의집 - 다리미 (창원의집 - 다리미)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021059&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021059) - 창원의집 - 다리미'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021059&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021073] Korea Culture 3D Asset (00021073) - 창원의집 - 단지 2 (창원의집 - 단지 2)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021073&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021073) - 창원의집 - 단지 2'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021073&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021084] Korea Culture 3D Asset (00021084) - 창원의집 - 못줄대 (창원의집 - 못줄대)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021084&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021084) - 창원의집 - 못줄대'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021084&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021088] Korea Culture 3D Asset (00021088) - 창원의집 - 토시 (창원의집 - 토시)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021088&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021088) - 창원의집 - 토시'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021088&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021099] Korea Culture 3D Asset (00021099) - 당적 (당적)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021099&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021099) - 당적'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021099&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021171] Korea Culture 3D Asset (00021171) - 수원화성 홍이포_부품2 (수원화성 홍이포_부품2)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021171&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021171) - 수원화성 홍이포_부품2'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021171&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021172] Korea Culture 3D Asset (00021172) - 수원화성 홍이포_부품3 (수원화성 홍이포_부품3)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021172&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021172) - 수원화성 홍이포_부품3'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021172&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021180] Korea Culture 3D Asset (00021180) - 상인 남자 의복 (상인 남자 의복)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021180&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021180) - 상인 남자 의복'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021180&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021182] Korea Culture 3D Asset (00021182) - 상인 남자 저고리 (상인 남자 저고리)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021182&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021182) - 상인 남자 저고리'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021182&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021185] Korea Culture 3D Asset (00021185) - 상인 남자 행전 (상인 남자 행전)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021185&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021185) - 상인 남자 행전'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021185&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021188] Korea Culture 3D Asset (00021188) - 상인 남자 패랭이 (상인 남자 패랭이)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021188&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021188) - 상인 남자 패랭이'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021188&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021190] Korea Culture 3D Asset (00021190) - 상인 남자 짚신 (상인 남자 짚신)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021190&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021190) - 상인 남자 짚신'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021190&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021192] Korea Culture 3D Asset (00021192) - 상인 남자 버선 (상인 남자 버선)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021192&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021192) - 상인 남자 버선'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021192&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021193] Korea Culture 3D Asset (00021193) - 상인 여자 버선 (상인 여자 버선)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021193&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021193) - 상인 여자 버선'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021193&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021194] Korea Culture 3D Asset (00021194) - 상인 여자 가슴가리개 (상인 여자 가슴가리개)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021194&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021194) - 상인 여자 가슴가리개'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021194&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021197] Korea Culture 3D Asset (00021197) - 수원화성행궁 버드나무 (수원화성행궁 버드나무)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021197&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021197) - 수원화성행궁 버드나무'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021197&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021213] Korea Culture 3D Asset (00021213) - 무예24기-교전 (무예24기-교전)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021213&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021213) - 무예24기-교전'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021213&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021214] Korea Culture 3D Asset (00021214) - 상인 여자 (상인 여자)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021214&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021214) - 상인 여자'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021214&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [kr_culture_00102694] Korea Culture 3D Asset (00102694) - 문화역서울284-부품형_SM_Ceiling_Grill_1 (문화역서울284-부품형_SM_Ceiling_Grill_1)
   Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
@@ -88,17 +490,41 @@
   Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000102694&pageNo=1&category=D01
   Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00102694) - 문화역서울284-부품형_SM_Ceiling_Grill_1'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000102694&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[kr_culture_00102696] Korea Culture 3D Asset (00102696) - 문화역서울284-부품형_SM_Chandelier_4 (문화역서울284-부품형_SM_Chandelier_4)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000102696&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00102696) - 문화역서울284-부품형_SM_Chandelier_4'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000102696&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00102697] Korea Culture 3D Asset (00102697) - 문화역서울284-부품형_SM_Curtain_4 (문화역서울284-부품형_SM_Curtain_4)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000102697&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00102697) - 문화역서울284-부품형_SM_Curtain_4'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000102697&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00102698] Korea Culture 3D Asset (00102698) - 문화역서울284-부품형_SM_Curtain_5 (문화역서울284-부품형_SM_Curtain_5)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000102698&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00102698) - 문화역서울284-부품형_SM_Curtain_5'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000102698&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00102699] Korea Culture 3D Asset (00102699) - 문화역서울284-부품형_SM_Curtain_6 (문화역서울284-부품형_SM_Curtain_6)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000102699&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00102699) - 문화역서울284-부품형_SM_Curtain_6'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000102699&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [kr_culture_00102721] Korea Culture 3D Asset (00102721) - 문화역서울284-부품형_SM_Ceiling_CrossingHall (문화역서울284-부품형_SM_Ceiling_CrossingHall)
   Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000102721&pageNo=1&category=D01
   Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00102721) - 문화역서울284-부품형_SM_Ceiling_CrossingHall'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000102721&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
-[kr_culture_00102994] Korea Culture 3D Asset (00102994) - 윤선도원림-개구리밥_SM_Duckweed_1 (윤선도원림-개구리밥_SM_Duckweed_1)
+[kr_culture_00102967] Korea Culture 3D Asset (00102967) - 윤선도원림-거북이바위_SM_Rock_Turtle (윤선도원림-거북이바위_SM_Rock_Turtle)
   Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
-  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000102994&pageNo=1&category=D01
-  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00102994) - 윤선도원림-개구리밥_SM_Duckweed_1'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000102994&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000102967&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00102967) - 윤선도원림-거북이바위_SM_Rock_Turtle'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000102967&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [kr_culture_00103008] Korea Culture 3D Asset (00103008) - 윤선도원림-갈대_SM_PhragmitesAustralis_1 (윤선도원림-갈대_SM_PhragmitesAustralis_1)
   Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
@@ -153,6 +579,126 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104073&pageNo=1&category=0000007656
   Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104073) - (북한민족악기) 북'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104073&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014251] Korea Culture 3D Asset (00014251) - 수원화성행궁-부품형-SM_D_Gate_2 (수원화성행궁-부품형-SM_D_Gate_2)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014251&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014251) - 수원화성행궁-부품형-SM_D_Gate_2'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014251&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014252] Korea Culture 3D Asset (00014252) - 수원화성행궁-부품형-SM_D_Gate_3 (수원화성행궁-부품형-SM_D_Gate_3)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014252&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014252) - 수원화성행궁-부품형-SM_D_Gate_3'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014252&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014253] Korea Culture 3D Asset (00014253) - 수원화성행궁-부품형-SM_D_Gate_4 (수원화성행궁-부품형-SM_D_Gate_4)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014253&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014253) - 수원화성행궁-부품형-SM_D_Gate_4'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014253&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014254] Korea Culture 3D Asset (00014254) - 수원화성행궁-부품형-SM_D_Gate_5_1 (수원화성행궁-부품형-SM_D_Gate_5_1)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014254&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014254) - 수원화성행궁-부품형-SM_D_Gate_5_1'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014254&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014696] Korea Culture 3D Asset (00014696) - 제주목관아-공통-기둥지지석(주춧돌)-1 (제주목관아-공통-기둥지지석(주춧돌)-1)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014696&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014696) - 제주목관아-공통-기둥지지석(주춧돌)-1'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014696&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014697] Korea Culture 3D Asset (00014697) - 제주목관아-공통-기둥지지석(주춧돌)-2 (제주목관아-공통-기둥지지석(주춧돌)-2)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014697&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014697) - 제주목관아-공통-기둥지지석(주춧돌)-2'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014697&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014698] Korea Culture 3D Asset (00014698) - 제주목관아-공통-기둥지지석(주춧돌)-3 (제주목관아-공통-기둥지지석(주춧돌)-3)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014698&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014698) - 제주목관아-공통-기둥지지석(주춧돌)-3'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014698&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014699] Korea Culture 3D Asset (00014699) - 제주목관아-공통-기둥지지석(주춧돌)-4 (제주목관아-공통-기둥지지석(주춧돌)-4)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014699&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014699) - 제주목관아-공통-기둥지지석(주춧돌)-4'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014699&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00014713] Korea Culture 3D Asset (00014713) - 제주목관아-공통-난간-1 (제주목관아-공통-난간-1)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014713&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014713) - 제주목관아-공통-난간-1'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014713&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021080] Korea Culture 3D Asset (00021080) - 창원의집 - 매통 (창원의집 - 매통)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021080&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021080) - 창원의집 - 매통'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021080&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021090] Korea Culture 3D Asset (00021090) - 대취타 (대취타)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021090&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021090) - 대취타'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021090&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021091] Korea Culture 3D Asset (00021091) - 동기 (동기)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021091&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021091) - 동기'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021091&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021093] Korea Culture 3D Asset (00021093) - 춘앵전 (춘앵전)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021093&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021093) - 춘앵전'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021093&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021128] Korea Culture 3D Asset (00021128) - 목각제화약통 (목각제화약통)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021128&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021128) - 목각제화약통'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021128&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021134] Korea Culture 3D Asset (00021134) - 띠돈 (띠돈)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021134&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021134) - 띠돈'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021134&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021135] Korea Culture 3D Asset (00021135) - 전통,용두형전통(용머리모양) (전통,용두형전통(용머리모양))
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021135&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021135) - 전통,용두형전통(용머리모양)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021135&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021136] Korea Culture 3D Asset (00021136) - 전통 (전통)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021136&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021136) - 전통'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021136&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021137] Korea Culture 3D Asset (00021137) - 흑각궁,윤동신각궁 (흑각궁,윤동신각궁)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021137&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021137) - 흑각궁,윤동신각궁'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021137&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021141] Korea Culture 3D Asset (00021141) - 오각재촉돌이 (오각재촉돌이)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021141&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021141) - 오각재촉돌이'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021141&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_culture_00021149] Korea Culture 3D Asset (00021149) - 청자마상배 (청자마상배)
+  Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021149&pageNo=1&category=D01
+  Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021149) - 청자마상배'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021149&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [kr_culture_00104086] Korea Culture 3D (00104086) - 김학성 촬영감독의 코닥 레티나 카메라 (김학성 촬영감독의 코닥 레티나 카메라)
   Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
@@ -267,6 +813,24 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104153&pageNo=1&category=0000007656
   Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104153) - 신기전 화차'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104153&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15107642] Korea Heritage 15107642 (15107642) (국가유산청_독수리 3D 데이터)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15107642/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15107642 (15107642)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15107642/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15124669] Korea Heritage 15124669 (15124669) (국가유산청_두루미 3D 모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15124669/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15124669 (15124669)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15124669/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165282] Korea Heritage 15165282 (15165282) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_좌고)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165282/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165282 (15165282)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165282/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [kr_dgk_deoksugung_15104837] Korea Heritage Deoksugung 15104837 (15104837) (국가유산청_덕수궁중화전및중화문(중화문)_실측모델링)
   Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
@@ -430,6 +994,54 @@
   Source   : https://www.data.go.kr/data/15104858/fileData.do
   Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Deoksugung Seokjojeon West Seokj 15104858 (15104858)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15104858/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[kr_dgk_gyeongbokgung_15092138] Korea Heritage Gyeongbokgung 15092138 (15092138) (국가유산청_경복궁 녹운문 3D 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15092138/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung 15092138 (15092138)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15092138/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_gyeongbokgung_15092150] Korea Heritage Gyeongbokgung 15092150 (15092150) (국가유산청_경복궁 동수문장청 3D 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15092150/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung 15092150 (15092150)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15092150/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_gyeongbokgung_15092151] Korea Heritage Gyeongbokgung 15092151 (15092151) (국가유산청_경복궁 서수문장청 3D 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15092151/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung 15092151 (15092151)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15092151/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_gyeongbokgung_15115248] Korea Heritage Gyeongbokgung 15115248 (15115248) (국가유산청_경복궁 만춘전 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15115248/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung 15115248 (15115248)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115248/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_gyeongbokgung_15115249] Korea Heritage Gyeongbokgung 15115249 (15115249) (국가유산청_경복궁 비현각 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15115249/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung 15115249 (15115249)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115249/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_gyeongbokgung_15115253] Korea Heritage Gyeongbokgung 15115253 (15115253) (국가유산청_경복궁 천추전 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15115253/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung 15115253 (15115253)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115253/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_gyeongbokgung_15115255] Korea Heritage Gyeongbokgung 15115255 (15115255) (국가유산청_경복궁 함화당남외행각 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15115255/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung 15115255 (15115255)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115255/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_gyeongbokgung_east_wing_15115252] Korea Heritage Gyeongbokgung East Wing 15115252 (15115252) (국가유산청_경복궁 집경당 동행각 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15115252/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung East Wing 15115252 (15115252)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115252/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [kr_dgk_gyeongbokgung_gangnyeongjeon_15115247] Korea Heritage Gyeongbokgung Gangnyeongjeon 15115247 (15115247) (국가유산청_경복궁 강녕전 실측모델링)
   Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
@@ -573,6 +1185,114 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104150&pageNo=1&category=0000007656
   Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104150) - 문화역서울284'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104150&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165162] Korea Heritage 15165162 (15165162) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_금동아미타삼존불_판불_002)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165162/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165162 (15165162)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165162/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165202] Korea Heritage 15165202 (15165202) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_기마인물형토기)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165202/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165202 (15165202)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165202/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165210] Korea Heritage 15165210 (15165210) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_수막새_004)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165210/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165210 (15165210)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165210/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165278] Korea Heritage 15165278 (15165278) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_토우_001)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165278/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165278 (15165278)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165278/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165290] Korea Heritage 15165290 (15165290) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_신라금)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165290/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165290 (15165290)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165290/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165302] Korea Heritage 15165302 (15165302) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_금동보살좌상_판불)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165302/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165302 (15165302)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165302/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165320] Korea Heritage 15165320 (15165320) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_오리형토기)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165320/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165320 (15165320)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165320/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165330] Korea Heritage 15165330 (15165330) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_금동제_문고리_투조장식)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165330/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165330 (15165330)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165330/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165332] Korea Heritage 15165332 (15165332) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_금향로)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165332/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165332 (15165332)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165332/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165334] Korea Heritage 15165334 (15165334) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_금동제_구슬)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165334/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165334 (15165334)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165334/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165336] Korea Heritage 15165336 (15165336) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_토우편)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165336/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165336 (15165336)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165336/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15114562] Korea Heritage 15114562 (15114562) (국가유산청_서울문묘 및 성균관 대성전 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114562/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15114562 (15114562)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114562/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15114563] Korea Heritage 15114563 (15114563) (국가유산청_서울문묘 및 성균관 동무 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114563/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15114563 (15114563)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114563/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15114564] Korea Heritage 15114564 (15114564) (국가유산청_서울문묘 및 성균관 동재 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114564/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15114564 (15114564)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114564/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15114565] Korea Heritage 15114565 (15114565) (국가유산청_서울문묘 및 성균관 명륜당 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114565/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15114565 (15114565)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114565/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15114566] Korea Heritage 15114566 (15114566) (국가유산청_서울문묘 및 성균관 서무 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114566/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15114566 (15114566)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114566/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15114567] Korea Heritage 15114567 (15114567) (국가유산청_서울문묘 및 성균관 서재 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114567/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15114567 (15114567)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114567/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15114568] Korea Heritage 15114568 (15114568) (국가유산청_서울문묘 및 성균관 신삼문 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114568/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15114568 (15114568)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114568/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [kr_dgk_changdeokgung_15114608] Korea Heritage Changdeokgung 15114608 (15114608) (국가유산청_창덕궁 내병조 실측모델링)
   Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
@@ -766,11 +1486,41 @@
   Source   : https://www.data.go.kr/data/15114543/fileData.do
   Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Changgyeonggung Jeongjeon Myeong 15114543 (15114543)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114543/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[kr_dgk_gyeongbokgung_15115268] Korea Heritage Gyeongbokgung 15115268 (15115268) (국가유산청_경복궁 덕광문 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15115268/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung 15115268 (15115268)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115268/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_gyeongbokgung_15115277] Korea Heritage Gyeongbokgung 15115277 (15115277) (국가유산청_경복궁 유화문 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15115277/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung 15115277 (15115277)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115277/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_gyeongbokgung_15115280] Korea Heritage Gyeongbokgung 15115280 (15115280) (국가유산청_경복궁 복수당 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15115280/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung 15115280 (15115280)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115280/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_gyeongbokgung_15115290] Korea Heritage Gyeongbokgung 15115290 (15115290) (국가유산청_경복궁 태원전 복도각 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15115290/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung 15115290 (15115290)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115290/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [kr_dgk_gyeongbokgung_sajeongjeon_jeongj_15115294] Korea Heritage Gyeongbokgung Sajeongjeon Jeongj 15115294 (15115294) (국가유산청_경복궁 사정전 실측모델링)
   Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://www.data.go.kr/data/15115294/fileData.do
   Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung Sajeongjeon Jeongj 15115294 (15115294)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115294/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_jongmyo_15114569] Korea Heritage Jongmyo 15114569 (15114569) (국가유산청_종묘 공민왕신당 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114569/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo 15114569 (15114569)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114569/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [kr_dgk_jongmyo_15114570] Korea Heritage Jongmyo 15114570 (15114570) (국가유산청_종묘 공신당 실측모델링)
   Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
@@ -796,11 +1546,35 @@
   Source   : https://www.data.go.kr/data/15114574/fileData.do
   Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo 15114574 (15114574)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114574/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[kr_dgk_jongmyo_15114576] Korea Heritage Jongmyo 15114576 (15114576) (국가유산청_종묘 세자재실 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114576/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo 15114576 (15114576)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114576/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_jongmyo_15114577] Korea Heritage Jongmyo 15114577 (15114577) (국가유산청_종묘 수복방 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114577/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo 15114577 (15114577)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114577/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_jongmyo_15114578] Korea Heritage Jongmyo 15114578 (15114578) (국가유산청_종묘 어목욕청 및 정문 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114578/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo 15114578 (15114578)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114578/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [kr_dgk_jongmyo_15114579] Korea Heritage Jongmyo 15114579 (15114579) (국가유산청_종묘 어재실 실측모델링)
   Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://www.data.go.kr/data/15114579/fileData.do
   Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo 15114579 (15114579)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114579/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_jongmyo_15114587] Korea Heritage Jongmyo 15114587 (15114587) (국가유산청_종묘 외대문 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114587/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo 15114587 (15114587)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114587/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [kr_dgk_jongmyo_15114588] Korea Heritage Jongmyo 15114588 (15114588) (국가유산청_종묘 전사청 남행각 실측모델링)
   Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
@@ -814,6 +1588,12 @@
   Source   : https://www.data.go.kr/data/15114591/fileData.do
   Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo 15114591 (15114591)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114591/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[kr_dgk_jongmyo_15114593] Korea Heritage Jongmyo 15114593 (15114593) (국가유산청_종묘 향대청 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114593/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo 15114593 (15114593)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114593/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [kr_dgk_jongmyo_chilsadang_15114592] Korea Heritage Jongmyo Chilsadang 15114592 (15114592) (국가유산청_종묘 칠사당 실측모델링)
   Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
@@ -826,6 +1606,12 @@
   Source   : https://www.data.go.kr/data/15114573/fileData.do
   Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo East Gate 15114573 (15114573)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114573/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[kr_dgk_jongmyo_east_gate_yeongnyeongjeo_15114581] Korea Heritage Jongmyo East Gate Yeongnyeongjeo 15114581 (15114581) (국가유산청_종묘 영녕전 동문 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114581/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo East Gate Yeongnyeongjeo 15114581 (15114581)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114581/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [kr_dgk_jongmyo_east_wing_15114589] Korea Heritage Jongmyo East Wing 15114589 (15114589) (국가유산청_종묘 전사청 동행각 실측모델링)
   Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
@@ -837,6 +1623,24 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://www.data.go.kr/data/15114575/fileData.do
   Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo West Gate 15114575 (15114575)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114575/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_jongmyo_west_gate_yeongnyeongjeo_15114583] Korea Heritage Jongmyo West Gate Yeongnyeongjeo 15114583 (15114583) (국가유산청_종묘 영녕전 서문 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114583/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo West Gate Yeongnyeongjeo 15114583 (15114583)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114583/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_jongmyo_west_wing_15114590] Korea Heritage Jongmyo West Wing 15114590 (15114590) (국가유산청_종묘 전사청 서행각 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114590/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo West Wing 15114590 (15114590)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114590/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_jongmyo_yeongnyeongjeon_15114580] Korea Heritage Jongmyo Yeongnyeongjeon 15114580 (15114580) (국가유산청_종묘 영녕전 남신문 실측모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15114580/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo Yeongnyeongjeon 15114580 (15114580)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114580/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [kr_dgk_jongmyo_yeongnyeongjeon_15114584] Korea Heritage Jongmyo Yeongnyeongjeon 15114584 (15114584) (국가유산청_종묘 영녕전 실측모델링)
   Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
@@ -1005,6 +1809,12 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104147&pageNo=1&category=0000007656
   Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104147) - 제3회 핑크리봉상 트로피(1968년) 편곡상 이철혁'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104147&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15110432] Korea Heritage 15110432 (15110432) (한국수목원정원관리원_시설물 3D 모델링 데이터)
+  Provider : 한국수목원정원관리원 / 공공데이터포털 (data.go.kr) | Author: 한국수목원정원관리원
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15110432/fileData.do
+  Credit   : 본 저작물은 '한국수목원정원관리원 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15110432 (15110432)'(한국수목원정원관리원)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15110432/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [kr_dgk_deoksugung_15104888] Korea Heritage Deoksugung 15104888 (15104888) (국가유산청_덕수궁_창신문_실측모델링)
   Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
@@ -1389,3 +2199,75 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://www.data.go.kr/data/15114658/fileData.do
   Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Sukjeongmun 15114658 (15114658)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114658/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15124670] Korea Heritage 15124670 (15124670) (국가유산청_큰고니 3D 모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15124670/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15124670 (15124670)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15124670/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165236] Korea Heritage 15165236 (15165236) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_금귀걸이_001)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165236/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165236 (15165236)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165236/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165262] Korea Heritage 15165262 (15165262) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_금동제_귀면_문고리_장식)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165262/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165262 (15165262)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165262/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165264] Korea Heritage 15165264 (15165264) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_왕좌)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165264/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165264 (15165264)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165264/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165266] Korea Heritage 15165266 (15165266) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_금동보살판불)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165266/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165266 (15165266)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165266/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165274] Korea Heritage 15165274 (15165274) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_석등_001)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165274/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165274 (15165274)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165274/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165280] Korea Heritage 15165280 (15165280) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_곡옥_002)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165280/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165280 (15165280)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165280/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165288] Korea Heritage 15165288 (15165288) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_금귀걸이_006)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165288/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165288 (15165288)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165288/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165294] Korea Heritage 15165294 (15165294) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_금동제_봉황형장식구)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165294/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165294 (15165294)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165294/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165316] Korea Heritage 15165316 (15165316) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_북_002)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165316/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165316 (15165316)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165316/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15165322] Korea Heritage 15165322 (15165322) (국가유산청_국가유산_3D에셋_서라벌_천년왕경_주령구)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15165322/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15165322 (15165322)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15165322/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15028100] Korea Heritage 15028100 (15028100) (국가유산청_국가유산 3D 프린팅 데이터 현황)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15028100/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15028100 (15028100)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15028100/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)

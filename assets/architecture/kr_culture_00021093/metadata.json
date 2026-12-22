@@ -1,0 +1,151 @@
+{
+  "asset_id": "kr_culture_00021093",
+  "name": "Korea Culture 3D Asset (00021093) - 춘앵전",
+  "name_ko": "춘앵전",
+  "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D asset (춘앵전, ID: DCM00000000000021093).",
+  "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 3D 데이터에셋 (춘앵전, ID: DCM00000000000021093).",
+  "category": "architecture",
+  "subcategory": "korean_heritage_3d",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
+  "author": "한국문화정보원 (KCISA) / 문화체육관광부",
+  "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021093&pageNo=1&category=D01",
+  "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021093&pageNo=1&category=D01",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021093) - 춘앵전'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021093&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021093) - 춘앵전'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021093&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/OBJ/ZIP",
+    "vertices": 7758,
+    "triangles": 12330,
+    "materials": 1,
+    "texture_resolution": 1,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -6.5144,
+        0,
+        -3.2215
+      ],
+      "max": [
+        6.5144,
+        16.4827,
+        3.2215
+      ],
+      "size": [
+        13.0288,
+        16.4827,
+        6.4431
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 134,868,720 B (12,330 tris) -> WEB 98,088 B (12,330 tris, meshopt) / VR 97,892 B (12,330 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "af7eea454eed925c6640d3c1325397ba1d32ee1da17140101eca041031cf86d4",
+  "downloaded_at": "2026-12-22T06:16:16Z",
+  "verified_at": "2026-12-22T06:16:16Z",
+  "tags": [
+    "korea",
+    "kogl1",
+    "culture-portal",
+    "kcisa",
+    "공공누리",
+    "대한민국",
+    "architecture",
+    "00021093"
+  ],
+  "preview_image": "assets/architecture/kr_culture_00021093/preview.png",
+  "turntable_image": "assets/architecture/kr_culture_00021093/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 36972,
+      "vertices": 1120,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3773e0b9ddf1ef5fd82b0eabc252322059440e7557e0ef0efe4be7ce211e116b",
+      "repo_file": "assets/architecture/kr_culture_00021093/kr_culture_00021093_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00021093/kr_culture_00021093_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 261504,
+      "vertices": 7758,
+      "triangles": 12330,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cb4f1eec15ed64315b3c805dd5d2e543a0211505fc739b275d2810d288747e2e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 261504,
+      "vertices": 7758,
+      "triangles": 12330,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cb4f1eec15ed64315b3c805dd5d2e543a0211505fc739b275d2810d288747e2e"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 134868720,
+      "vertices": 7758,
+      "triangles": 12330,
+      "draw_calls": 1,
+      "texture_max_res": 1,
+      "compression": "original",
+      "checksum": "af7eea454eed925c6640d3c1325397ba1d32ee1da17140101eca041031cf86d4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 97892,
+      "vertices": 7758,
+      "triangles": 12330,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "582ac18af9a35aecb949066568ccaa54b63cbb70f837e1b69132a5cbafdd4f8c",
+      "repo_file": "assets/architecture/kr_culture_00021093/kr_culture_00021093_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00021093/kr_culture_00021093_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 98088,
+      "vertices": 7758,
+      "triangles": 12330,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "31f91143353dc946decd571ec1fbf49cdb1d6c139784c6bf37ac71e9550551ce",
+      "repo_file": "assets/architecture/kr_culture_00021093/kr_culture_00021093_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00021093/kr_culture_00021093_web.glb"
+    }
+  }
+}

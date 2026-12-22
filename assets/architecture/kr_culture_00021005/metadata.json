@@ -1,0 +1,151 @@
+{
+  "asset_id": "kr_culture_00021005",
+  "name": "Korea Culture 3D Asset (00021005) - 김포통진-써래(SseolaeHarrow)",
+  "name_ko": "김포통진-써래(SseolaeHarrow)",
+  "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D asset (김포통진-써래(SseolaeHarrow), ID: DCM00000000000021005).",
+  "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 3D 데이터에셋 (김포통진-써래(SseolaeHarrow), ID: DCM00000000000021005).",
+  "category": "architecture",
+  "subcategory": "korean_heritage_3d",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
+  "author": "한국문화정보원 (KCISA) / 문화체육관광부",
+  "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021005&pageNo=1&category=D01",
+  "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021005&pageNo=1&category=D01",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021005) - 김포통진-써래(SseolaeHarrow)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021005&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021005) - 김포통진-써래(SseolaeHarrow)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021005&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/OBJ/ZIP",
+    "vertices": 10012,
+    "triangles": 14596,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.932,
+        0,
+        -1.9007
+      ],
+      "max": [
+        0.932,
+        1.0769,
+        1.9007
+      ],
+      "size": [
+        1.864,
+        1.0769,
+        3.8014
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 14,274,768 B (14,596 tris) -> WEB 986,828 B (14,596 tris, meshopt) / VR 336,576 B (14,596 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ca58408745a40089d42715a7c853fb0ffc0eaa8710debaad70bf6126a1841ffa",
+  "downloaded_at": "2026-12-22T06:18:17Z",
+  "verified_at": "2026-12-22T06:18:17Z",
+  "tags": [
+    "korea",
+    "kogl1",
+    "culture-portal",
+    "kcisa",
+    "공공누리",
+    "대한민국",
+    "architecture",
+    "00021005"
+  ],
+  "preview_image": "assets/architecture/kr_culture_00021005/preview.png",
+  "turntable_image": "assets/architecture/kr_culture_00021005/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 33000,
+      "vertices": 961,
+      "triangles": 1467,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a244f1f5a1a95afad71e9dae2c388dfb87f154dda1526c663eaa1211bf01bb67",
+      "repo_file": "assets/architecture/kr_culture_00021005/kr_culture_00021005_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00021005/kr_culture_00021005_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1241404,
+      "vertices": 10012,
+      "triangles": 14596,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3ef5215b0585c92b3e78b0d550a453676ed6931bd179788fcedb3f26330f98ff"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6364744,
+      "vertices": 10012,
+      "triangles": 14596,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c8c5c07cbc3445b748115ee9968d1c977d584c5289d675a15de34e209497a067"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 14274768,
+      "vertices": 10012,
+      "triangles": 14596,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ca58408745a40089d42715a7c853fb0ffc0eaa8710debaad70bf6126a1841ffa"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 336576,
+      "vertices": 10012,
+      "triangles": 14596,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ce5723ed6e903357f2da89f67b6267b6e21982c34643f95465350e8b483fbcae",
+      "repo_file": "assets/architecture/kr_culture_00021005/kr_culture_00021005_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00021005/kr_culture_00021005_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 986828,
+      "vertices": 10012,
+      "triangles": 14596,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "c3e457de5d5613b75251a9174f9cfab38290cf75f1d8a795467139df85865de8",
+      "repo_file": "assets/architecture/kr_culture_00021005/kr_culture_00021005_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00021005/kr_culture_00021005_web.glb"
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "asset_id": "kr_dgk_jongmyo_east_gate_yeongnyeongjeo_15114581",
+  "name": "Korea Heritage Jongmyo East Gate Yeongnyeongjeo 15114581 (15114581)",
+  "name_ko": "국가유산청_종묘 영녕전 동문 실측모델링",
+  "description": "Official Republic of Korea public 3D measured scan from 국가유산청 via data.go.kr (ID 15114581). Original title: 국가유산청_종묘 영녕전 동문 실측모델링.",
+  "description_ko": "국가유산청 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국가유산청_종묘 영녕전 동문 실측모델링, ID: 15114581).",
+  "category": "nature",
+  "subcategory": "korean_landscape",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "국가유산청 / 공공데이터포털 (data.go.kr)",
+  "author": "국가유산청",
+  "source_url": "https://www.data.go.kr/data/15114581/fileData.do",
+  "original_download_url": "https://www.data.go.kr/data/15114581/fileData.do",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo East Gate Yeongnyeongjeo 15114581 (15114581)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114581/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo East Gate Yeongnyeongjeo 15114581 (15114581)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114581/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 230381,
+    "triangles": 232970,
+    "materials": 1,
+    "texture_resolution": 8192,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -7.9841,
+        0,
+        -6.2089
+      ],
+      "max": [
+        7.9841,
+        9.1716,
+        6.2089
+      ],
+      "size": [
+        15.9681,
+        9.1716,
+        12.4178
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 36,321,139 B (232,970 tris) -> WEB 8,506,552 B (232,918 tris, meshopt) / VR 8,312,332 B (232,918 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4bd0456da131559e134031f990c1543b46c8bb19ae2ab4d23e2d06d92c100af0",
+  "downloaded_at": "2026-12-22T05:30:26Z",
+  "verified_at": "2026-12-22T05:30:26Z",
+  "tags": [
+    "nature",
+    "kogl1",
+    "국가유산",
+    "대한민국",
+    "korean_landscape",
+    "heritage",
+    "공공누리",
+    "data-go-kr",
+    "korea",
+    "15114581"
+  ],
+  "preview_image": "assets/nature/kr_dgk_jongmyo_east_gate_yeongnyeongjeo_15114581/preview.png",
+  "turntable_image": "assets/nature/kr_dgk_jongmyo_east_gate_yeongnyeongjeo_15114581/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 53596,
+      "vertices": 2084,
+      "triangles": 4584,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ac6c19768d17929fafa01e176c36e7b4bd539c3f504587ed4be168b459a34a9d",
+      "repo_file": "assets/nature/kr_dgk_jongmyo_east_gate_yeongnyeongjeo_15114581/kr_dgk_jongmyo_east_gate_yeongnyeongjeo_15114581_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_jongmyo_east_gate_yeongnyeongjeo_15114581/kr_dgk_jongmyo_east_gate_yeongnyeongjeo_15114581_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 26129028,
+      "vertices": 698754,
+      "triangles": 232918,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fcc7838823f9ffa183148c7ffcb6ceede05654d45c67f94c7cb44719e7656fdc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 29997084,
+      "vertices": 698910,
+      "triangles": 232970,
+      "draw_calls": 1,
+      "texture_max_res": 8192,
+      "compression": "none",
+      "checksum": "92d784eee3b20342fd482bc417b2a92296e9232ceede634852934036d586b8d3"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 36321139,
+      "vertices": 230381,
+      "triangles": 232970,
+      "draw_calls": 1,
+      "texture_max_res": 8192,
+      "compression": "original",
+      "checksum": "4bd0456da131559e134031f990c1543b46c8bb19ae2ab4d23e2d06d92c100af0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 8312332,
+      "vertices": 698754,
+      "triangles": 232918,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "360d6b11cd61ee4ba878f18f535f53a242d11a32a481792f96ae2454ae570fc8",
+      "repo_file": "assets/nature/kr_dgk_jongmyo_east_gate_yeongnyeongjeo_15114581/kr_dgk_jongmyo_east_gate_yeongnyeongjeo_15114581_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_jongmyo_east_gate_yeongnyeongjeo_15114581/kr_dgk_jongmyo_east_gate_yeongnyeongjeo_15114581_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8506552,
+      "vertices": 698754,
+      "triangles": 232918,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8ab83265ab851e96404f5907ac2a80250340066b9aa96f933d112cfba236fa66",
+      "repo_file": "assets/nature/kr_dgk_jongmyo_east_gate_yeongnyeongjeo_15114581/kr_dgk_jongmyo_east_gate_yeongnyeongjeo_15114581_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_jongmyo_east_gate_yeongnyeongjeo_15114581/kr_dgk_jongmyo_east_gate_yeongnyeongjeo_15114581_web.glb"
+    }
+  }
+}

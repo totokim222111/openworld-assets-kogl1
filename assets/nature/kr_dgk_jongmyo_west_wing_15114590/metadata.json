@@ -1,0 +1,153 @@
+{
+  "asset_id": "kr_dgk_jongmyo_west_wing_15114590",
+  "name": "Korea Heritage Jongmyo West Wing 15114590 (15114590)",
+  "name_ko": "국가유산청_종묘 전사청 서행각 실측모델링",
+  "description": "Official Republic of Korea public 3D measured scan from 국가유산청 via data.go.kr (ID 15114590). Original title: 국가유산청_종묘 전사청 서행각 실측모델링.",
+  "description_ko": "국가유산청 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국가유산청_종묘 전사청 서행각 실측모델링, ID: 15114590).",
+  "category": "nature",
+  "subcategory": "korean_landscape",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "국가유산청 / 공공데이터포털 (data.go.kr)",
+  "author": "국가유산청",
+  "source_url": "https://www.data.go.kr/data/15114590/fileData.do",
+  "original_download_url": "https://www.data.go.kr/data/15114590/fileData.do",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo West Wing 15114590 (15114590)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114590/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo West Wing 15114590 (15114590)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114590/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 182972,
+    "triangles": 191132,
+    "materials": 1,
+    "texture_resolution": 8192,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -7.1299,
+        0,
+        -3.3775
+      ],
+      "max": [
+        7.1299,
+        5.7084,
+        3.3775
+      ],
+      "size": [
+        14.2599,
+        5.7084,
+        6.7551
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 21,085,735 B (191,132 tris) -> WEB 6,823,760 B (191,132 tris, meshopt) / VR 6,728,376 B (191,132 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "773dcc7b0bcba22e1ab6652c1a525154e8e4afbc6b72b363478dafd089a76540",
+  "downloaded_at": "2026-12-22T05:31:37Z",
+  "verified_at": "2026-12-22T05:31:37Z",
+  "tags": [
+    "nature",
+    "15114590",
+    "kogl1",
+    "국가유산",
+    "대한민국",
+    "korean_landscape",
+    "heritage",
+    "공공누리",
+    "data-go-kr",
+    "korea"
+  ],
+  "preview_image": "assets/nature/kr_dgk_jongmyo_west_wing_15114590/preview.png",
+  "turntable_image": "assets/nature/kr_dgk_jongmyo_west_wing_15114590/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 46796,
+      "vertices": 1899,
+      "triangles": 3820,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d7852e14911dbf3b165d7be8e66907f1b81ef5f10b5e62b46b69fb1bec73fc2d",
+      "repo_file": "assets/nature/kr_dgk_jongmyo_west_wing_15114590/kr_dgk_jongmyo_west_wing_15114590_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_jongmyo_west_wing_15114590/kr_dgk_jongmyo_west_wing_15114590_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 21130268,
+      "vertices": 573396,
+      "triangles": 191132,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4426446a39cbfd2f59544b94133b08887b76a2dd5b8891ad1d88c3a705caabfe"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 23137460,
+      "vertices": 573396,
+      "triangles": 191132,
+      "draw_calls": 1,
+      "texture_max_res": 8192,
+      "compression": "none",
+      "checksum": "efd8c182f49e8058484d3319ab5cad80f6fae8cf49bd8571d0926c0ec575f00d"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 21085735,
+      "vertices": 182972,
+      "triangles": 191132,
+      "draw_calls": 1,
+      "texture_max_res": 8192,
+      "compression": "original",
+      "checksum": "773dcc7b0bcba22e1ab6652c1a525154e8e4afbc6b72b363478dafd089a76540"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 6728376,
+      "vertices": 573396,
+      "triangles": 191132,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "380ad0addef904d40f669a7014397645c21466ed9646b70cdc98ea095567c75e",
+      "repo_file": "assets/nature/kr_dgk_jongmyo_west_wing_15114590/kr_dgk_jongmyo_west_wing_15114590_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_jongmyo_west_wing_15114590/kr_dgk_jongmyo_west_wing_15114590_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 6823760,
+      "vertices": 573396,
+      "triangles": 191132,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "437b56babd4cffad16d07e6f6a6becba6ff5dab3b94c7034cc404314edc06eda",
+      "repo_file": "assets/nature/kr_dgk_jongmyo_west_wing_15114590/kr_dgk_jongmyo_west_wing_15114590_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_jongmyo_west_wing_15114590/kr_dgk_jongmyo_west_wing_15114590_web.glb"
+    }
+  }
+}

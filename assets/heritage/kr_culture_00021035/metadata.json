@@ -1,0 +1,151 @@
+{
+  "asset_id": "kr_culture_00021035",
+  "name": "Korea Culture 3D Asset (00021035) - 수원화성행궁-암석_1",
+  "name_ko": "수원화성행궁-암석_1",
+  "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D asset (수원화성행궁-암석_1, ID: DCM00000000000021035).",
+  "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 3D 데이터에셋 (수원화성행궁-암석_1, ID: DCM00000000000021035).",
+  "category": "heritage",
+  "subcategory": "korean_heritage_3d",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
+  "author": "한국문화정보원 (KCISA) / 문화체육관광부",
+  "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021035&pageNo=1&category=D01",
+  "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021035&pageNo=1&category=D01",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021035) - 수원화성행궁-암석_1'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021035&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021035) - 수원화성행궁-암석_1'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021035&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/OBJ/ZIP",
+    "vertices": 4173,
+    "triangles": 7416,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.2322,
+        0,
+        -1.5439
+      ],
+      "max": [
+        1.2322,
+        2.2766,
+        1.5439
+      ],
+      "size": [
+        2.4644,
+        2.2766,
+        3.0878
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 22,768,971 B (7,416 tris) -> WEB 1,592,624 B (7,416 tris, meshopt) / VR 414,720 B (7,416 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c3d202624adda5d6597e343fa46fae4f45f3e7869c9752e885bcce4394f0b16a",
+  "downloaded_at": "2026-12-22T06:06:14Z",
+  "verified_at": "2026-12-22T06:06:14Z",
+  "tags": [
+    "korea",
+    "kogl1",
+    "culture-portal",
+    "kcisa",
+    "공공누리",
+    "대한민국",
+    "heritage",
+    "00021035"
+  ],
+  "preview_image": "assets/heritage/kr_culture_00021035/preview.png",
+  "turntable_image": "assets/heritage/kr_culture_00021035/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 29324,
+      "vertices": 802,
+      "triangles": 1496,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ebfa8a427fb9608c4fd82ef2d9c95d50dd584b2f8d673687fd9b60ef345e241e",
+      "repo_file": "assets/heritage/kr_culture_00021035/kr_culture_00021035_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/kr_culture_00021035/kr_culture_00021035_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1736208,
+      "vertices": 4173,
+      "triangles": 7416,
+      "draw_calls": 4,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "eeb7857b3782d55f18cdc52553bf33619b113a56b62845348deb1a88b8be8326"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13905052,
+      "vertices": 4173,
+      "triangles": 7416,
+      "draw_calls": 4,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9d318a1569d9cc8b282483afb54c3b4e7f6b8288c6cb13a62977b00751fc1e14"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 22768971,
+      "vertices": 4173,
+      "triangles": 7416,
+      "draw_calls": 4,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c3d202624adda5d6597e343fa46fae4f45f3e7869c9752e885bcce4394f0b16a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 414720,
+      "vertices": 4173,
+      "triangles": 7416,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c4e0b54755b5bd3c6285a2fbef3492a1336e42ab636b59fe5f468ca94616e147",
+      "repo_file": "assets/heritage/kr_culture_00021035/kr_culture_00021035_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/kr_culture_00021035/kr_culture_00021035_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1592624,
+      "vertices": 4173,
+      "triangles": 7416,
+      "draw_calls": 4,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "c23d53ba20edab86bb3f1df61b5fc6d70b7f45a7cb269eb3d40fa61cbf4db226",
+      "repo_file": "assets/heritage/kr_culture_00021035/kr_culture_00021035_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/kr_culture_00021035/kr_culture_00021035_web.glb"
+    }
+  }
+}

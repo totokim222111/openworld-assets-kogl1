@@ -1,0 +1,153 @@
+{
+  "asset_id": "kr_dgk_jongmyo_yeongnyeongjeon_15114580",
+  "name": "Korea Heritage Jongmyo Yeongnyeongjeon 15114580 (15114580)",
+  "name_ko": "국가유산청_종묘 영녕전 남신문 실측모델링",
+  "description": "Official Republic of Korea public 3D measured scan from 국가유산청 via data.go.kr (ID 15114580). Original title: 국가유산청_종묘 영녕전 남신문 실측모델링.",
+  "description_ko": "국가유산청 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국가유산청_종묘 영녕전 남신문 실측모델링, ID: 15114580).",
+  "category": "nature",
+  "subcategory": "korean_landscape",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "국가유산청 / 공공데이터포털 (data.go.kr)",
+  "author": "국가유산청",
+  "source_url": "https://www.data.go.kr/data/15114580/fileData.do",
+  "original_download_url": "https://www.data.go.kr/data/15114580/fileData.do",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo Yeongnyeongjeon 15114580 (15114580)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114580/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Jongmyo Yeongnyeongjeon 15114580 (15114580)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15114580/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 236388,
+    "triangles": 245354,
+    "materials": 1,
+    "texture_resolution": 8192,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -8.2739,
+        0,
+        -7.6721
+      ],
+      "max": [
+        8.2739,
+        9.3146,
+        7.6721
+      ],
+      "size": [
+        16.5478,
+        9.3146,
+        15.3442
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 38,041,609 B (245,354 tris) -> WEB 8,894,580 B (244,324 tris, meshopt) / VR 8,700,700 B (244,324 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d69dc5c15845a61add2923d74e312c6230f0362b7b12d6b46fe1602e0a61fb7a",
+  "downloaded_at": "2026-12-22T05:28:09Z",
+  "verified_at": "2026-12-22T05:28:09Z",
+  "tags": [
+    "nature",
+    "kogl1",
+    "국가유산",
+    "대한민국",
+    "korean_landscape",
+    "heritage",
+    "공공누리",
+    "data-go-kr",
+    "korea",
+    "15114580"
+  ],
+  "preview_image": "assets/nature/kr_dgk_jongmyo_yeongnyeongjeon_15114580/preview.png",
+  "turntable_image": "assets/nature/kr_dgk_jongmyo_yeongnyeongjeon_15114580/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 55896,
+      "vertices": 2165,
+      "triangles": 4804,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "47b6839e1afc459fd2166b42c9bc3e1df47d5589abb6eb3c438da36561e7bd8e",
+      "repo_file": "assets/nature/kr_dgk_jongmyo_yeongnyeongjeon_15114580/kr_dgk_jongmyo_yeongnyeongjeon_15114580_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_jongmyo_yeongnyeongjeon_15114580/kr_dgk_jongmyo_yeongnyeongjeon_15114580_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 27402336,
+      "vertices": 732972,
+      "triangles": 244324,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b7392ac0157ac9b09218cc42d551ae25ba6ad74afe3b13b175040767a9a4ec90"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 31518844,
+      "vertices": 736062,
+      "triangles": 245354,
+      "draw_calls": 1,
+      "texture_max_res": 8192,
+      "compression": "none",
+      "checksum": "acc733731b8b39e00e18656f840fac37c8bcee27d2f11d509b2ba4490d52329c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 38041609,
+      "vertices": 236388,
+      "triangles": 245354,
+      "draw_calls": 1,
+      "texture_max_res": 8192,
+      "compression": "original",
+      "checksum": "d69dc5c15845a61add2923d74e312c6230f0362b7b12d6b46fe1602e0a61fb7a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 8700700,
+      "vertices": 732972,
+      "triangles": 244324,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f0a27f9b6ff0e1fbb1afd17363d284b75e636e5a596d4b8a7d1f0d44299d0e89",
+      "repo_file": "assets/nature/kr_dgk_jongmyo_yeongnyeongjeon_15114580/kr_dgk_jongmyo_yeongnyeongjeon_15114580_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_jongmyo_yeongnyeongjeon_15114580/kr_dgk_jongmyo_yeongnyeongjeon_15114580_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8894580,
+      "vertices": 732972,
+      "triangles": 244324,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "74ea99a8556fb5beabc9776a894f460dad96edc5ad8511ed327bbd27bd61fc3c",
+      "repo_file": "assets/nature/kr_dgk_jongmyo_yeongnyeongjeon_15114580/kr_dgk_jongmyo_yeongnyeongjeon_15114580_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_jongmyo_yeongnyeongjeon_15114580/kr_dgk_jongmyo_yeongnyeongjeon_15114580_web.glb"
+    }
+  }
+}

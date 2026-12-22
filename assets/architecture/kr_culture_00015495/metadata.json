@@ -1,0 +1,150 @@
+{
+  "asset_id": "kr_culture_00015495",
+  "name": "Korea Culture 3D Asset (00015495) - 창원의집 - 다목적전각",
+  "name_ko": "창원의집 - 다목적전각",
+  "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D asset (창원의집 - 다목적전각, ID: DCM00000000000015495).",
+  "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 3D 데이터에셋 (창원의집 - 다목적전각, ID: DCM00000000000015495).",
+  "category": "architecture",
+  "subcategory": "korean_heritage_3d",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
+  "author": "한국문화정보원 (KCISA) / 문화체육관광부",
+  "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015495&pageNo=1&category=D01",
+  "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015495&pageNo=1&category=D01",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00015495) - 창원의집 - 다목적전각'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015495&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00015495) - 창원의집 - 다목적전각'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015495&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/OBJ/ZIP",
+    "vertices": 692803,
+    "triangles": 649530,
+    "materials": 12,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -6.0495,
+        0,
+        -18.0949
+      ],
+      "max": [
+        6.0495,
+        8.4545,
+        18.0949
+      ],
+      "size": [
+        12.0989,
+        8.4545,
+        36.1898
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 70.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 48,803,260 B (649,530 tris) -> WEB 16,771,792 B (110,194 tris, meshopt) / VR 6,716,700 B (108,961 tris, 11 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "007be3c609484680755e763c8342b356657f5a78d311c09d9d08a0ed50d4995b",
+  "downloaded_at": "2026-12-22T06:15:51Z",
+  "verified_at": "2026-12-22T06:15:51Z",
+  "tags": [
+    "korea",
+    "kogl1",
+    "culture-portal",
+    "kcisa",
+    "공공누리",
+    "대한민국",
+    "architecture",
+    "00015495"
+  ],
+  "preview_image": "assets/architecture/kr_culture_00015495/preview.png",
+  "turntable_image": "assets/architecture/kr_culture_00015495/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4397932,
+      "vertices": 146422,
+      "triangles": 73559,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2e638fc092f9130a2ef8c2a2404ee118685c1fddf4fda412671f280aa2ff466d",
+      "repo_file": "assets/architecture/kr_culture_00015495/kr_culture_00015495_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00015495/kr_culture_00015495_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 27540644,
+      "vertices": 346781,
+      "triangles": 250280,
+      "draw_calls": 12,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "795794b2ebf95e87bb6460c94889c8a10ab9ea082575d8bc86d8fd1f5535aabe"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 41172256,
+      "vertices": 692803,
+      "triangles": 649530,
+      "draw_calls": 12,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0c2b74e43e267da0a611ea4abeb9106e302e38ea2197a7e3246b79c17d57416c"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 48803260,
+      "vertices": 692803,
+      "triangles": 649530,
+      "draw_calls": 12,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "007be3c609484680755e763c8342b356657f5a78d311c09d9d08a0ed50d4995b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 6716700,
+      "vertices": 196637,
+      "triangles": 108961,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3c906ba761fbbec53a614b5b5832221cc2a6ce05e3f929d619e38ec64051e5cc",
+      "repo_file": "assets/architecture/kr_culture_00015495/kr_culture_00015495_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00015495/kr_culture_00015495_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 16771792,
+      "vertices": 198398,
+      "triangles": 110194,
+      "draw_calls": 12,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "ce3fad2ffe577c6b6b3470bf4d956996c21d1477ca769080184640a67c989fdb",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/kr_culture_00015495_web.glb"
+    }
+  }
+}
