@@ -1,0 +1,153 @@
+{
+  "asset_id": "kr_dgk_gyeongbokgung_west_wing_15115259",
+  "name": "Korea Heritage Gyeongbokgung West Wing 15115259 (15115259)",
+  "name_ko": "국가유산청_경복궁 흥례문서행각 실측모델링",
+  "description": "Official Republic of Korea public 3D measured scan from 국가유산청 via data.go.kr (ID 15115259). Original title: 국가유산청_경복궁 흥례문서행각 실측모델링.",
+  "description_ko": "국가유산청 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국가유산청_경복궁 흥례문서행각 실측모델링, ID: 15115259).",
+  "category": "nature",
+  "subcategory": "korean_landscape",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "국가유산청 / 공공데이터포털 (data.go.kr)",
+  "author": "국가유산청",
+  "source_url": "https://www.data.go.kr/data/15115259/fileData.do",
+  "original_download_url": "https://www.data.go.kr/data/15115259/fileData.do",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung West Wing 15115259 (15115259)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115259/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Gyeongbokgung West Wing 15115259 (15115259)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115259/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 3950796,
+    "triangles": 6276782,
+    "materials": 1,
+    "texture_resolution": 1,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0613,
+        0,
+        -0.3144
+      ],
+      "max": [
+        0.0613,
+        0.0968,
+        0.3144
+      ],
+      "size": [
+        0.1225,
+        0.0968,
+        0.6288
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 333,028,800 B (6,276,782 tris) -> WEB 1,873,296 B (131,687 tris, meshopt) / VR 1,873,144 B (131,687 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e460e360c50cabadae5c6e683f21dfb42ebdc016ae45368f11083f1ca40c36b7",
+  "downloaded_at": "2026-12-25T04:56:34Z",
+  "verified_at": "2026-12-25T04:56:34Z",
+  "tags": [
+    "korea",
+    "대한민국",
+    "공공누리",
+    "nature",
+    "kogl1",
+    "korean_landscape",
+    "국가유산",
+    "data-go-kr",
+    "heritage",
+    "15115259"
+  ],
+  "preview_image": "assets/nature/kr_dgk_gyeongbokgung_west_wing_15115259/preview.png",
+  "turntable_image": "assets/nature/kr_dgk_gyeongbokgung_west_wing_15115259/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 2242100,
+      "vertices": 61992,
+      "triangles": 125532,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f0f5b9d790cdd48ac9b299be55dc6959a202269d840f8d4bd32e04c7b9a4d60d",
+      "repo_file": "assets/nature/kr_dgk_gyeongbokgung_west_wing_15115259/kr_dgk_gyeongbokgung_west_wing_15115259_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_gyeongbokgung_west_wing_15115259/kr_dgk_gyeongbokgung_west_wing_15115259_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 8294408,
+      "vertices": 167820,
+      "triangles": 131687,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ecdeb380cc1fe7544bfea8a157fef302ef16740d27380ffe8da22e0eddd4177a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 233354600,
+      "vertices": 3950796,
+      "triangles": 6276782,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2da24926ea9f8c563f0024214f7ec93a8b1956b9c3acd6c0d5091d8ea4de1c03"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 333028800,
+      "vertices": 3950796,
+      "triangles": 6276782,
+      "draw_calls": 1,
+      "texture_max_res": 1,
+      "compression": "original",
+      "checksum": "e460e360c50cabadae5c6e683f21dfb42ebdc016ae45368f11083f1ca40c36b7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1873144,
+      "vertices": 167820,
+      "triangles": 131687,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "40ac7adde7803dd67f2b231267888e79f423de4fbd55c7d46d4a38f1812329c0",
+      "repo_file": "assets/nature/kr_dgk_gyeongbokgung_west_wing_15115259/kr_dgk_gyeongbokgung_west_wing_15115259_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_gyeongbokgung_west_wing_15115259/kr_dgk_gyeongbokgung_west_wing_15115259_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1873296,
+      "vertices": 167820,
+      "triangles": 131687,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "afe4099341d249fa88380957f216ac8bd2a358f4ebe3c5fd6217a3d3bcceeaaf",
+      "repo_file": "assets/nature/kr_dgk_gyeongbokgung_west_wing_15115259/kr_dgk_gyeongbokgung_west_wing_15115259_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_gyeongbokgung_west_wing_15115259/kr_dgk_gyeongbokgung_west_wing_15115259_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "kr_culture_00021018",
+  "name": "Korea Culture 3D Asset (00021018) - 김포통진-등사기(DeungsagiFlag)",
+  "name_ko": "김포통진-등사기(DeungsagiFlag)",
+  "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D asset (김포통진-등사기(DeungsagiFlag), ID: DCM00000000000021018).",
+  "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 3D 데이터에셋 (김포통진-등사기(DeungsagiFlag), ID: DCM00000000000021018).",
+  "category": "prop",
+  "subcategory": "korean_heritage_3d",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
+  "author": "한국문화정보원 (KCISA) / 문화체육관광부",
+  "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021018&pageNo=1&category=D01",
+  "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021018&pageNo=1&category=D01",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021018) - 김포통진-등사기(DeungsagiFlag)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021018&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021018) - 김포통진-등사기(DeungsagiFlag)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021018&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/OBJ/ZIP",
+    "vertices": 6672,
+    "triangles": 8206,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.4101,
+        0,
+        -0.1748
+      ],
+      "max": [
+        1.4101,
+        5.6356,
+        0.1748
+      ],
+      "size": [
+        2.8202,
+        5.6356,
+        0.3497
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,904,112 B (8,206 tris) -> WEB 210,916 B (8,206 tris, meshopt) / VR 107,652 B (4,993 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "971d3ef611acc5a0a745d1ba7f228fc4c9540bfdb72be121cc7142e93533a898",
+  "downloaded_at": "2026-12-25T04:24:02Z",
+  "verified_at": "2026-12-25T04:24:02Z",
+  "tags": [
+    "korea",
+    "kogl1",
+    "culture-portal",
+    "kcisa",
+    "공공누리",
+    "대한민국",
+    "prop",
+    "00021018"
+  ],
+  "preview_image": "assets/prop/kr_culture_00021018/preview.png",
+  "turntable_image": "assets/prop/kr_culture_00021018/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21128,
+      "vertices": 673,
+      "triangles": 636,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c5ea9db64f60748876df669be1e77589cc2b6b09bc1ca76cd6b28c797e90a72f",
+      "repo_file": "assets/prop/kr_culture_00021018/kr_culture_00021018_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00021018/kr_culture_00021018_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 669972,
+      "vertices": 6672,
+      "triangles": 8206,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "bd5f411f0c15a6d6b648b4d921d92b995808f12eb578355943a458ca7e35a8e3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5086640,
+      "vertices": 6672,
+      "triangles": 8206,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "04a4dbfe8c5d27e80c6d22407526cffcf46a6c55ac7e70e4ce442a54d441e035"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 11904112,
+      "vertices": 6672,
+      "triangles": 8206,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "971d3ef611acc5a0a745d1ba7f228fc4c9540bfdb72be121cc7142e93533a898"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 107652,
+      "vertices": 4509,
+      "triangles": 4993,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "dd81cf7a3aa23450123b7e98a5bee7238e23c1cc5261dc2ab99211e12364560f",
+      "repo_file": "assets/prop/kr_culture_00021018/kr_culture_00021018_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00021018/kr_culture_00021018_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 210916,
+      "vertices": 6672,
+      "triangles": 8206,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "164e4ef52f2e9e7231c0b9575ff6c0e72d7cf479a1a852dcd79d60f4ad1c7b7d",
+      "repo_file": "assets/prop/kr_culture_00021018/kr_culture_00021018_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00021018/kr_culture_00021018_web.glb"
+    }
+  }
+}
