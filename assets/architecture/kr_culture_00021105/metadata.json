@@ -1,0 +1,151 @@
+{
+  "asset_id": "kr_culture_00021105",
+  "name": "Korea Culture 3D Asset (00021105) - 테왁",
+  "name_ko": "테왁",
+  "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D asset (테왁, ID: DCM00000000000021105).",
+  "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 3D 데이터에셋 (테왁, ID: DCM00000000000021105).",
+  "category": "architecture",
+  "subcategory": "korean_heritage_3d",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
+  "author": "한국문화정보원 (KCISA) / 문화체육관광부",
+  "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021105&pageNo=1&category=D01",
+  "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021105&pageNo=1&category=D01",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021105) - 테왁'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021105&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021105) - 테왁'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021105&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/OBJ/ZIP",
+    "vertices": 4043,
+    "triangles": 5674,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3617,
+        0,
+        -0.3746
+      ],
+      "max": [
+        0.3617,
+        0.8703,
+        0.3746
+      ],
+      "size": [
+        0.7235,
+        0.8703,
+        0.7493
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,575,264 B (5,674 tris) -> WEB 7,330,240 B (5,674 tris, meshopt) / VR 6,392,428 B (5,674 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c62fe34a1487ab9e2365b0980c94923e13615249da2d45ff45f985c748958f1c",
+  "downloaded_at": "2026-12-25T09:36:21Z",
+  "verified_at": "2026-12-25T09:36:21Z",
+  "tags": [
+    "korea",
+    "kogl1",
+    "culture-portal",
+    "kcisa",
+    "공공누리",
+    "대한민국",
+    "architecture",
+    "00021105"
+  ],
+  "preview_image": "assets/architecture/kr_culture_00021105/preview.png",
+  "turntable_image": "assets/architecture/kr_culture_00021105/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 42632,
+      "vertices": 1332,
+      "triangles": 1594,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cde7bb880781cfd2cc02c8613ee1eb8b2b3ddf18a794c251265d61e7bedc0c09",
+      "repo_file": "assets/architecture/kr_culture_00021105/kr_culture_00021105_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00021105/kr_culture_00021105_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7416868,
+      "vertices": 4043,
+      "triangles": 5674,
+      "draw_calls": 27,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2986b9e78d530458646238f2091e98a9781a41d528cfa7ef259f28a17b1537ac"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 11447312,
+      "vertices": 4043,
+      "triangles": 5674,
+      "draw_calls": 27,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0bf3cbc0007e098178811f618f44f8a820641a70edc56be9dfe09307ae3df8f4"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 11575264,
+      "vertices": 4043,
+      "triangles": 5674,
+      "draw_calls": 27,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c62fe34a1487ab9e2365b0980c94923e13615249da2d45ff45f985c748958f1c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 6392428,
+      "vertices": 4043,
+      "triangles": 5674,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3654034050a1587851faf1bfe152acfc8160b7decb78842f4232e85ac14b6d5f",
+      "repo_file": "assets/architecture/kr_culture_00021105/kr_culture_00021105_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00021105/kr_culture_00021105_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7330240,
+      "vertices": 4043,
+      "triangles": 5674,
+      "draw_calls": 27,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "ba74dcad4d6d18527bf9f990b53d7dff79df2e269819f584697349fa64bc6de4",
+      "repo_file": "assets/architecture/kr_culture_00021105/kr_culture_00021105_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00021105/kr_culture_00021105_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "kr_culture_00005250",
+  "name": "Korea Culture 3D Asset (00005250) - 구역 안내 1",
+  "name_ko": "구역 안내 1",
+  "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D asset (구역 안내 1, ID: DCM00000000000005250).",
+  "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 3D 데이터에셋 (구역 안내 1, ID: DCM00000000000005250).",
+  "category": "architecture",
+  "subcategory": "korean_heritage_3d",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
+  "author": "한국문화정보원 (KCISA) / 문화체육관광부",
+  "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000005250&pageNo=1&category=D01",
+  "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000005250&pageNo=1&category=D01",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00005250) - 구역 안내 1'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000005250&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00005250) - 구역 안내 1'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000005250&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/OBJ/ZIP",
+    "vertices": 1076,
+    "triangles": 1592,
+    "materials": 2,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.0876,
+        0,
+        -0.0125
+      ],
+      "max": [
+        1.0876,
+        0.1787,
+        0.0125
+      ],
+      "size": [
+        2.1751,
+        0.1787,
+        0.0251
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,016,272 B (1,592 tris) -> WEB 158,536 B (1,592 tris, meshopt) / VR 132,464 B (1,592 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "315c70d5b78fc546b6d40fff7f2de18ec772d465dafd4d1340a4aed11f3bb380",
+  "downloaded_at": "2026-12-25T09:41:29Z",
+  "verified_at": "2026-12-25T09:41:29Z",
+  "tags": [
+    "korea",
+    "kogl1",
+    "culture-portal",
+    "kcisa",
+    "공공누리",
+    "대한민국",
+    "architecture",
+    "00005250"
+  ],
+  "preview_image": "assets/architecture/kr_culture_00005250/preview.png",
+  "turntable_image": "assets/architecture/kr_culture_00005250/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28252,
+      "vertices": 758,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9bec67d64663de89d163e891cf330c4e8cac6a39fddb79b7d23701b1dff0fc1a",
+      "repo_file": "assets/architecture/kr_culture_00005250/kr_culture_00005250_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00005250/kr_culture_00005250_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 185636,
+      "vertices": 1076,
+      "triangles": 1592,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "daa3d675890138ac0c42ec6406a443d2cbe5457a66dcca273dbc475202df449c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1992024,
+      "vertices": 1076,
+      "triangles": 1592,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d6640560c851bc9e8b2ea2a87cd140ddf764b0c512399af55318f264d372a893"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 2016272,
+      "vertices": 1076,
+      "triangles": 1592,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "315c70d5b78fc546b6d40fff7f2de18ec772d465dafd4d1340a4aed11f3bb380"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 132464,
+      "vertices": 1076,
+      "triangles": 1592,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4c013daa379d5bb56d98f31611f2272b130cab68f37997b6be55bd1b0a1fd7c0",
+      "repo_file": "assets/architecture/kr_culture_00005250/kr_culture_00005250_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00005250/kr_culture_00005250_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 158536,
+      "vertices": 1076,
+      "triangles": 1592,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "87b21f66437bb21f2a4b0966d8a59f9f4a254327c39355d0687ec9a46d5ac760",
+      "repo_file": "assets/architecture/kr_culture_00005250/kr_culture_00005250_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00005250/kr_culture_00005250_web.glb"
+    }
+  }
+}

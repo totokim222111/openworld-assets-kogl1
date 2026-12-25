@@ -1,0 +1,151 @@
+{
+  "asset_id": "kr_culture_00005194",
+  "name": "Korea Culture 3D Asset (00005194) - 탁상용천구의",
+  "name_ko": "탁상용천구의",
+  "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D asset (탁상용천구의, ID: DCM00000000000005194).",
+  "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 3D 데이터에셋 (탁상용천구의, ID: DCM00000000000005194).",
+  "category": "furniture",
+  "subcategory": "korean_heritage_3d",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
+  "author": "한국문화정보원 (KCISA) / 문화체육관광부",
+  "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000005194&pageNo=1&category=D01",
+  "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000005194&pageNo=1&category=D01",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00005194) - 탁상용천구의'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000005194&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00005194) - 탁상용천구의'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000005194&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/OBJ/ZIP",
+    "vertices": 10822,
+    "triangles": 20850,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.5545,
+        0,
+        -1.5516
+      ],
+      "max": [
+        1.5545,
+        3.0821,
+        1.5516
+      ],
+      "size": [
+        3.109,
+        3.0821,
+        3.1033
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 31,248,096 B (20,850 tris) -> WEB 279,668 B (19,806 tris, meshopt) / VR 87,224 B (6,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6356386af61f441ca7ecbec337817ebc7c88fdc20cc42e11198bba67a8015690",
+  "downloaded_at": "2026-12-25T09:44:15Z",
+  "verified_at": "2026-12-25T09:44:15Z",
+  "tags": [
+    "korea",
+    "kogl1",
+    "culture-portal",
+    "kcisa",
+    "공공누리",
+    "대한민국",
+    "furniture",
+    "00005194"
+  ],
+  "preview_image": "assets/furniture/kr_culture_00005194/preview.png",
+  "turntable_image": "assets/furniture/kr_culture_00005194/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10208,
+      "vertices": 252,
+      "triangles": 500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a8c1eaf0df7da06ed9d460a92c8d16074e6c8e58d41d70e8401958a45a602f0a",
+      "repo_file": "assets/furniture/kr_culture_00005194/kr_culture_00005194_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/furniture/kr_culture_00005194/kr_culture_00005194_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3340972,
+      "vertices": 10822,
+      "triangles": 20850,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "0195db0b2f502844e295bf4dc7bac7e779f7bd1c33f62bd47fb11612cc42099a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 31191704,
+      "vertices": 10822,
+      "triangles": 20850,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "f9cd559d8dbb7b6f9699bad58d0d6332a994f2f0effea254fbb65918a8a5d128"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 31248096,
+      "vertices": 10822,
+      "triangles": 20850,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "6356386af61f441ca7ecbec337817ebc7c88fdc20cc42e11198bba67a8015690"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 87224,
+      "vertices": 3213,
+      "triangles": 6000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e52c6f2a8a24a13f090abaa32e5e0584741a7763b22860570e93e3678fc7b44d",
+      "repo_file": "assets/furniture/kr_culture_00005194/kr_culture_00005194_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/furniture/kr_culture_00005194/kr_culture_00005194_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 279668,
+      "vertices": 10283,
+      "triangles": 19806,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e664d82f7b8ca9ce43f2e78286c37aa5eb2ea45f72df65664c6b5dc609f1dff5",
+      "repo_file": "assets/furniture/kr_culture_00005194/kr_culture_00005194_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/furniture/kr_culture_00005194/kr_culture_00005194_web.glb"
+    }
+  }
+}

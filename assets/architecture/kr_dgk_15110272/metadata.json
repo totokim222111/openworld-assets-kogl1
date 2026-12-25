@@ -1,0 +1,153 @@
+{
+  "asset_id": "kr_dgk_15110272",
+  "name": "SRT Suseo High-Speed Rail Station Interior & Shell (3D Model)",
+  "name_ko": "SRT 수서역 내외부 3D 건축 모델",
+  "description": "Official Republic of Korea public 3D measured scan from (주)에스알 via data.go.kr (ID 15110272). Original title: (주)에스알_SRT수서역 내외부 모델링.",
+  "description_ko": "(주)에스알 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 ((주)에스알_SRT수서역 내외부 모델링, ID: 15110272).",
+  "category": "architecture",
+  "subcategory": "korean_infrastructure",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "(주)에스알 / 공공데이터포털 (data.go.kr)",
+  "author": "(주)에스알",
+  "source_url": "https://www.data.go.kr/data/15110272/fileData.do",
+  "original_download_url": "https://www.data.go.kr/data/15110272/fileData.do",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '(주)에스알 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15110272 (15110272)'((주)에스알)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15110272/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '(주)에스알 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15110272 (15110272)'((주)에스알)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15110272/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 95310,
+    "triangles": 60142,
+    "materials": 1,
+    "texture_resolution": 2,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -32.1676,
+        0,
+        -51.0087
+      ],
+      "max": [
+        32.1676,
+        9.9441,
+        51.0087
+      ],
+      "size": [
+        64.3353,
+        9.9441,
+        102.0174
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,291,992 B (60,142 tris) -> WEB 585,784 B (60,142 tris, meshopt) / VR 461,768 B (46,582 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ceaf79a78e44f63286781321ea1f4c5ad6ff2c99804ed7b6904d74512bc46e8c",
+  "downloaded_at": "2026-12-25T10:54:40Z",
+  "verified_at": "2026-12-25T10:54:40Z",
+  "tags": [
+    "heritage",
+    "대한민국",
+    "국가유산",
+    "kogl1",
+    "korea",
+    "공공누리",
+    "korean_infrastructure",
+    "data-go-kr",
+    "15110272",
+    "architecture"
+  ],
+  "preview_image": "assets/architecture/kr_dgk_15110272/preview.png",
+  "turntable_image": "assets/architecture/kr_dgk_15110272/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 2209444,
+      "vertices": 73159,
+      "triangles": 37708,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c97402b4c37f0e462e89890d5eaf9b63ee2794446fe0a90f36ff42acea4a81ad",
+      "repo_file": "assets/architecture/kr_dgk_15110272/kr_dgk_15110272_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_dgk_15110272/kr_dgk_15110272_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3021876,
+      "vertices": 95310,
+      "triangles": 60142,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "78f4451f42fa400c34da2fea40ef5fa5318f44f0dd2669dadcb5a75601abc842"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3021876,
+      "vertices": 95310,
+      "triangles": 60142,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "78f4451f42fa400c34da2fea40ef5fa5318f44f0dd2669dadcb5a75601abc842"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 1291992,
+      "vertices": 95310,
+      "triangles": 60142,
+      "draw_calls": 18,
+      "texture_max_res": 2,
+      "compression": "original",
+      "checksum": "ceaf79a78e44f63286781321ea1f4c5ad6ff2c99804ed7b6904d74512bc46e8c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 461768,
+      "vertices": 83271,
+      "triangles": 46582,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "03ebb13325e3c5c7a53c51bad4379b219c055d2cd210443052d8aca061d48a3e",
+      "repo_file": "assets/architecture/kr_dgk_15110272/kr_dgk_15110272_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_dgk_15110272/kr_dgk_15110272_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 585784,
+      "vertices": 95310,
+      "triangles": 60142,
+      "draw_calls": 18,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "6e666ef8b00110b517bcba888ea9456e17327e9b5b58325c189464c39309b17d",
+      "repo_file": "assets/architecture/kr_dgk_15110272/kr_dgk_15110272_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_dgk_15110272/kr_dgk_15110272_web.glb"
+    }
+  }
+}
