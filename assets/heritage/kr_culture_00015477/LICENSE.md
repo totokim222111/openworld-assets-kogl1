@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `kr_culture_00015477`
-- **Asset Name**: Korea Culture 3D Asset (00015477) - 제주목관아 - 귤림당 (제주목관아 - 귤림당)
+- **Asset Name**: Jeju Mokgwana — Gyullimdang Pavilion (Joseon Heritage) (제주목관아 귤림당 (조선 전통 누정))
 - **Original Author / Creator**: 한국문화정보원 (KCISA) / 문화체육관광부
 - **Provider / Institution**: 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)
 - **Original Source URL**: https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000015477&pageNo=1&category=D01

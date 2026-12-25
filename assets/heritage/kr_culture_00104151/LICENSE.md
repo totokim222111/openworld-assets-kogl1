@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `kr_culture_00104151`
-- **Asset Name**: Korea Culture 3D (00104151) - M4A3E8 셔먼 (M4A3E8 셔먼)
+- **Asset Name**: M4A3E8 Sherman Medium Tank (3D Measured Scan) (M4A3E8 셔먼 전차 (실측 3D 스캔))
 - **Original Author / Creator**: 한국문화정보원 (KCISA) / 문화체육관광부
 - **Provider / Institution**: 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)
 - **Original Source URL**: https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104151&pageNo=1&category=0000007656

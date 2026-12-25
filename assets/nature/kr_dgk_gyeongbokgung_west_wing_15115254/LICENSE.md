@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `kr_dgk_gyeongbokgung_west_wing_15115254`
-- **Asset Name**: Korea Heritage Gyeongbokgung West Wing 15115254 (15115254) (국가유산청_경복궁 함화당서행각 실측모델링)
+- **Asset Name**: Gyeongbokgung Palace — Hamhwadang West Corridor (3D Scan) (경복궁 함화당 서행각 실측모델링)
 - **Original Author / Creator**: 국가유산청
 - **Provider / Institution**: 국가유산청 / 공공데이터포털 (data.go.kr)
 - **Original Source URL**: https://www.data.go.kr/data/15115254/fileData.do

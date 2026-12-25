@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `kr_culture_00020962`
-- **Asset Name**: Korea Culture 3D Asset (00020962) - 수원화성행궁-거중기 (수원화성행궁-거중기)
+- **Asset Name**: Suwon Hwaseong Geojunggi (Joseon Pulley Crane) (수원화성행궁 거중기 (정약용 설계))
 - **Original Author / Creator**: 한국문화정보원 (KCISA) / 문화체육관광부
 - **Provider / Institution**: 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)
 - **Original Source URL**: https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000020962&pageNo=1&category=D01

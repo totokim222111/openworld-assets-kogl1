@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `kr_dgk_sajikdan_15115297`
-- **Asset Name**: Korea Heritage Sajikdan 15115297 (15115297) (국가유산청_사직단 대문 실측모델링)
+- **Asset Name**: Sajikdan Royal Altar — Main Gate (3D Measured Scan) (사직단 대문 실측모델링 (사적))
 - **Original Author / Creator**: 국가유산청
 - **Provider / Institution**: 국가유산청 / 공공데이터포털 (data.go.kr)
 - **Original Source URL**: https://www.data.go.kr/data/15115297/fileData.do

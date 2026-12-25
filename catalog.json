@@ -3,8 +3,8 @@
   "license_bucket": "kogl1",
   "license_summary": "대한민국 공공누리 제1유형 (KOGL Type 1: 출처표시). 출처표시·변형 사실 고지·비보증 준수 조건으로 상업적 이용, 가공, 웹·게임·VR 배포 및 재배포 가능.",
   "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
-  "generated_at": "2026-12-25T06:03:43Z",
-  "total_assets": 490,
+  "generated_at": "2026-12-25T06:25:14Z",
+  "total_assets": 485,
   "assets": [
     {
       "asset_id": "kr_culture_00004908",
@@ -8161,8 +8161,8 @@
     },
     {
       "asset_id": "kr_culture_00015477",
-      "name": "Korea Culture 3D Asset (00015477) - 제주목관아 - 귤림당",
-      "name_ko": "제주목관아 - 귤림당",
+      "name": "Jeju Mokgwana — Gyullimdang Pavilion (Joseon Heritage)",
+      "name_ko": "제주목관아 귤림당 (조선 전통 누정)",
       "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D asset (제주목관아 - 귤림당, ID: DCM00000000000015477).",
       "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 3D 데이터에셋 (제주목관아 - 귤림당, ID: DCM00000000000015477).",
       "category": "heritage",
@@ -10266,8 +10266,8 @@
     },
     {
       "asset_id": "kr_culture_00020962",
-      "name": "Korea Culture 3D Asset (00020962) - 수원화성행궁-거중기",
-      "name_ko": "수원화성행궁-거중기",
+      "name": "Suwon Hwaseong Geojunggi (Joseon Pulley Crane)",
+      "name_ko": "수원화성행궁 거중기 (정약용 설계)",
       "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D asset (수원화성행궁-거중기, ID: DCM00000000000020962).",
       "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 3D 데이터에셋 (수원화성행궁-거중기, ID: DCM00000000000020962).",
       "category": "heritage",
@@ -34153,8 +34153,8 @@
     },
     {
       "asset_id": "kr_culture_00104084",
-      "name": "Korea Culture 3D (00104084) - 국가등록문화재 순종황후어차(純宗皇后御車)",
-      "name_ko": "국가등록문화재 순종황후어차(純宗皇后御車)",
+      "name": "Empress Sunjong's 1919 Imperial Daimler Motorcar",
+      "name_ko": "국가등록문화재 순종황후어차 (1919 다임러)",
       "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D resource (국가등록문화재 순종황후어차(純宗皇后御車), ID: DCM00000000000104084).",
       "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 3D 에셋 (국가등록문화재 순종황후어차(純宗皇后御車), ID: DCM00000000000104084).",
       "category": "vehicle",
@@ -34300,158 +34300,6 @@
           "checksum": "d9b587ea22589c7beb23397f6ff6ea2b9d258447a684752e048b288d39299269",
           "repo_file": "assets/vehicle/kr_culture_00104084/kr_culture_00104084_web.glb",
           "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/kr_culture_00104084/kr_culture_00104084_web.glb"
-        }
-      }
-    },
-    {
-      "asset_id": "kr_culture_00104123",
-      "name": "Korea Culture 3D (00104123) - 강철비 정우성 의상",
-      "name_ko": "강철비 정우성 의상",
-      "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D resource (실감형3D: 강철비 정우성 의상, ID: DCM00000000000104123).",
-      "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 실감형3D (강철비 정우성 의상, ID: DCM00000000000104123).",
-      "category": "prop",
-      "subcategory": "korean_culture_3d",
-      "asset_tier": "S",
-      "country": "KR",
-      "region": "Asia",
-      "location": "Republic of Korea",
-      "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
-      "author": "한국문화정보원 (KCISA) / 문화체육관광부",
-      "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104123&pageNo=1&category=0000007656",
-      "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104123&pageNo=1&category=0000007656",
-      "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
-      "license_bucket": "kogl1",
-      "license_grade": "GREEN",
-      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
-      "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104123) - 강철비 정우성 의상'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104123&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
-      "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104123) - 강철비 정우성 의상'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104123&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
-      "rights": {
-        "free_download": "allowed",
-        "commercial_use": "allowed",
-        "modification": "allowed",
-        "youtube_monetization": "allowed",
-        "commercial_game": "allowed",
-        "web_distribution": "allowed",
-        "redistribution": "allowed",
-        "derived_redistribution": "allowed",
-        "ai_training": "allowed",
-        "attribution_required": "allowed",
-        "share_alike_required": "denied"
-      },
-      "geometry": {
-        "format": "FBX/OBJ/ZIP",
-        "vertices": 16638,
-        "triangles": 29463,
-        "materials": 1,
-        "texture_resolution": 2048,
-        "has_texture": true,
-        "has_pbr": true,
-        "has_animation": false,
-        "bounding_box": {
-          "min": [
-            -6.0758,
-            0,
-            -1.487
-          ],
-          "max": [
-            6.0758,
-            16.3747,
-            1.487
-          ],
-          "size": [
-            12.1517,
-            16.3747,
-            2.974
-          ],
-          "unit": "m"
-        },
-        "real_world_scale": true,
-        "quality_score": 100.0,
-        "game_ready_score": 100.0
-      },
-      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,512,521 B (29,463 tris) -> WEB 220,432 B (14,999 tris, meshopt) / VR 93,740 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
-      "original_checksum_sha256": "a3b6555c7f9a6fbabe598d1aa64bb52b12a043458cf71129eea8bf79ea27d0d0",
-      "downloaded_at": "2026-12-21T14:16:38Z",
-      "verified_at": "2026-12-21T14:16:38Z",
-      "tags": [
-        "korea",
-        "kogl1",
-        "culture-portal",
-        "kcisa",
-        "공공누리",
-        "대한민국",
-        "문화포털",
-        "prop",
-        "00104123"
-      ],
-      "preview_image": "assets/prop/kr_culture_00104123/preview.png",
-      "turntable_image": "assets/prop/kr_culture_00104123/turntable.png",
-      "variants": {
-        "COLLISION": {
-          "format": "GLB",
-          "file_size": 15276,
-          "vertices": 444,
-          "triangles": 587,
-          "draw_calls": 1,
-          "texture_max_res": 0,
-          "compression": "none",
-          "checksum": "c7d663871ea82790adcb324d624ceb69790cc02b6c4f3045ca3197fcf630331a",
-          "repo_file": "assets/prop/kr_culture_00104123/kr_culture_00104123_collision.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104123/kr_culture_00104123_collision.glb"
-        },
-        "DESKTOP": {
-          "format": "GLB",
-          "file_size": 850596,
-          "vertices": 16638,
-          "triangles": 29463,
-          "draw_calls": 1,
-          "texture_max_res": 2048,
-          "compression": "none",
-          "checksum": "84774e0ad3064e58431ff589bb071e9db2f57ca8500ad2e8b326eea85cd80323"
-        },
-        "MASTER": {
-          "format": "GLB",
-          "file_size": 17517404,
-          "vertices": 16638,
-          "triangles": 29463,
-          "draw_calls": 1,
-          "texture_max_res": 2048,
-          "compression": "none",
-          "checksum": "0d682a7aca2105b62d1155303b5f048865ae6859ba0c7823db2fe36e55cb7cbb"
-        },
-        "SOURCE": {
-          "format": "ZIP",
-          "file_size": 12512521,
-          "vertices": 16638,
-          "triangles": 29463,
-          "draw_calls": 1,
-          "texture_max_res": 2048,
-          "compression": "original",
-          "checksum": "a3b6555c7f9a6fbabe598d1aa64bb52b12a043458cf71129eea8bf79ea27d0d0"
-        },
-        "VR": {
-          "format": "GLB",
-          "file_size": 93740,
-          "vertices": 3289,
-          "triangles": 5000,
-          "draw_calls": 1,
-          "texture_max_res": 512,
-          "compression": "meshopt",
-          "checksum": "d47219f9bac18b1beadf4fc8338b46fef8f164486db341d474d8ad6a6a086d53",
-          "repo_file": "assets/prop/kr_culture_00104123/kr_culture_00104123_vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104123/kr_culture_00104123_vr.glb"
-        },
-        "WEB": {
-          "format": "GLB",
-          "file_size": 220432,
-          "vertices": 8784,
-          "triangles": 14999,
-          "draw_calls": 1,
-          "texture_max_res": 1024,
-          "compression": "meshopt",
-          "checksum": "6182a158b31f8b0d71d41239f597a1537d0641f97d304cbf47f2758cb6e413d9",
-          "repo_file": "assets/prop/kr_culture_00104123/kr_culture_00104123_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104123/kr_culture_00104123_web.glb"
         }
       }
     },
@@ -34760,617 +34608,9 @@
       }
     },
     {
-      "asset_id": "kr_culture_00104127",
-      "name": "Korea Culture 3D (00104127) - 사도 송강호 의상",
-      "name_ko": "사도 송강호 의상",
-      "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D resource (실감형3D: 사도 송강호 의상, ID: DCM00000000000104127).",
-      "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 실감형3D (사도 송강호 의상, ID: DCM00000000000104127).",
-      "category": "prop",
-      "subcategory": "korean_culture_3d",
-      "asset_tier": "S",
-      "country": "KR",
-      "region": "Asia",
-      "location": "Republic of Korea",
-      "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
-      "author": "한국문화정보원 (KCISA) / 문화체육관광부",
-      "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104127&pageNo=1&category=0000007656",
-      "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104127&pageNo=1&category=0000007656",
-      "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
-      "license_bucket": "kogl1",
-      "license_grade": "GREEN",
-      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
-      "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104127) - 사도 송강호 의상'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104127&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
-      "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104127) - 사도 송강호 의상'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104127&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
-      "rights": {
-        "free_download": "allowed",
-        "commercial_use": "allowed",
-        "modification": "allowed",
-        "youtube_monetization": "allowed",
-        "commercial_game": "allowed",
-        "web_distribution": "allowed",
-        "redistribution": "allowed",
-        "derived_redistribution": "allowed",
-        "ai_training": "allowed",
-        "attribution_required": "allowed",
-        "share_alike_required": "denied"
-      },
-      "geometry": {
-        "format": "FBX/OBJ/ZIP",
-        "vertices": 12266,
-        "triangles": 18408,
-        "materials": 1,
-        "texture_resolution": 4096,
-        "has_texture": true,
-        "has_pbr": true,
-        "has_animation": false,
-        "bounding_box": {
-          "min": [
-            -5.8226,
-            0,
-            -1.9924
-          ],
-          "max": [
-            5.8226,
-            15.5945,
-            1.9924
-          ],
-          "size": [
-            11.6452,
-            15.5945,
-            3.9848
-          ],
-          "unit": "m"
-        },
-        "real_world_scale": true,
-        "quality_score": 100.0,
-        "game_ready_score": 100.0
-      },
-      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 43,309,041 B (18,408 tris) -> WEB 230,048 B (15,000 tris, meshopt) / VR 101,964 B (4,999 tris, 1 drawcalls) + COLLISION mesh.",
-      "original_checksum_sha256": "db84a87f0791344dc595d8ff0c795ee62812ce10f2e52117807e1fbed03c304d",
-      "downloaded_at": "2026-12-21T14:15:23Z",
-      "verified_at": "2026-12-21T14:15:23Z",
-      "tags": [
-        "korea",
-        "kogl1",
-        "culture-portal",
-        "kcisa",
-        "공공누리",
-        "대한민국",
-        "문화포털",
-        "prop",
-        "00104127"
-      ],
-      "preview_image": "assets/prop/kr_culture_00104127/preview.png",
-      "turntable_image": "assets/prop/kr_culture_00104127/turntable.png",
-      "variants": {
-        "COLLISION": {
-          "format": "GLB",
-          "file_size": 54340,
-          "vertices": 1873,
-          "triangles": 1376,
-          "draw_calls": 1,
-          "texture_max_res": 0,
-          "compression": "none",
-          "checksum": "7d266620592d344503db2d97f7cda531612efc5529d778cb0a48bd5af6d77019",
-          "repo_file": "assets/prop/kr_culture_00104127/kr_culture_00104127_collision.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104127/kr_culture_00104127_collision.glb"
-        },
-        "DESKTOP": {
-          "format": "GLB",
-          "file_size": 728764,
-          "vertices": 12266,
-          "triangles": 18408,
-          "draw_calls": 1,
-          "texture_max_res": 2048,
-          "compression": "none",
-          "checksum": "a4751b210f895614fe3089873005363625ac83b3247afe8a26ce2903c617e6d0"
-        },
-        "MASTER": {
-          "format": "GLB",
-          "file_size": 67726324,
-          "vertices": 12266,
-          "triangles": 18408,
-          "draw_calls": 1,
-          "texture_max_res": 4096,
-          "compression": "none",
-          "checksum": "cc6711557e696563405197e2e5b4f94f0a2725f21858d6a8eacf4aab7e79b266"
-        },
-        "SOURCE": {
-          "format": "ZIP",
-          "file_size": 43309041,
-          "vertices": 12266,
-          "triangles": 18408,
-          "draw_calls": 1,
-          "texture_max_res": 4096,
-          "compression": "original",
-          "checksum": "db84a87f0791344dc595d8ff0c795ee62812ce10f2e52117807e1fbed03c304d"
-        },
-        "VR": {
-          "format": "GLB",
-          "file_size": 101964,
-          "vertices": 4277,
-          "triangles": 4999,
-          "draw_calls": 1,
-          "texture_max_res": 512,
-          "compression": "meshopt",
-          "checksum": "08792387f67054d9c6c35409b7a3d051b4a86a05f3992ea22ba7102b1b85bb7f",
-          "repo_file": "assets/prop/kr_culture_00104127/kr_culture_00104127_vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104127/kr_culture_00104127_vr.glb"
-        },
-        "WEB": {
-          "format": "GLB",
-          "file_size": 230048,
-          "vertices": 10364,
-          "triangles": 15000,
-          "draw_calls": 1,
-          "texture_max_res": 1024,
-          "compression": "meshopt",
-          "checksum": "bb332c891c2d39aebd0aaabbb2b249d6bc10413c4dacfb086fc2db588cd6141a",
-          "repo_file": "assets/prop/kr_culture_00104127/kr_culture_00104127_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104127/kr_culture_00104127_web.glb"
-        }
-      }
-    },
-    {
-      "asset_id": "kr_culture_00104131",
-      "name": "Korea Culture 3D (00104131) - 스캔들 이미숙 의상",
-      "name_ko": "스캔들 이미숙 의상",
-      "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D resource (실감형3D: 스캔들 이미숙 의상, ID: DCM00000000000104131).",
-      "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 실감형3D (스캔들 이미숙 의상, ID: DCM00000000000104131).",
-      "category": "prop",
-      "subcategory": "korean_culture_3d",
-      "asset_tier": "S",
-      "country": "KR",
-      "region": "Asia",
-      "location": "Republic of Korea",
-      "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
-      "author": "한국문화정보원 (KCISA) / 문화체육관광부",
-      "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104131&pageNo=1&category=0000007656",
-      "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104131&pageNo=1&category=0000007656",
-      "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
-      "license_bucket": "kogl1",
-      "license_grade": "GREEN",
-      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
-      "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104131) - 스캔들 이미숙 의상'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104131&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
-      "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104131) - 스캔들 이미숙 의상'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104131&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
-      "rights": {
-        "free_download": "allowed",
-        "commercial_use": "allowed",
-        "modification": "allowed",
-        "youtube_monetization": "allowed",
-        "commercial_game": "allowed",
-        "web_distribution": "allowed",
-        "redistribution": "allowed",
-        "derived_redistribution": "allowed",
-        "ai_training": "allowed",
-        "attribution_required": "allowed",
-        "share_alike_required": "denied"
-      },
-      "geometry": {
-        "format": "FBX/OBJ/ZIP",
-        "vertices": 17604,
-        "triangles": 29850,
-        "materials": 1,
-        "texture_resolution": 4096,
-        "has_texture": true,
-        "has_pbr": true,
-        "has_animation": false,
-        "bounding_box": {
-          "min": [
-            -9.2579,
-            0,
-            -2.7325
-          ],
-          "max": [
-            9.2579,
-            16.5934,
-            2.7325
-          ],
-          "size": [
-            18.5158,
-            16.5934,
-            5.4651
-          ],
-          "unit": "m"
-        },
-        "real_world_scale": true,
-        "quality_score": 100.0,
-        "game_ready_score": 100.0
-      },
-      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 14,043,148 B (29,850 tris) -> WEB 242,408 B (14,998 tris, meshopt) / VR 95,880 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
-      "original_checksum_sha256": "70b6690df0d1cbc77e4915c0282a4cf6f537b1ff123caa02ee3b6219272ab28b",
-      "downloaded_at": "2026-12-21T14:14:43Z",
-      "verified_at": "2026-12-21T14:14:43Z",
-      "tags": [
-        "korea",
-        "kogl1",
-        "culture-portal",
-        "kcisa",
-        "공공누리",
-        "대한민국",
-        "문화포털",
-        "prop",
-        "00104131"
-      ],
-      "preview_image": "assets/prop/kr_culture_00104131/preview.png",
-      "turntable_image": "assets/prop/kr_culture_00104131/turntable.png",
-      "variants": {
-        "COLLISION": {
-          "format": "GLB",
-          "file_size": 20032,
-          "vertices": 625,
-          "triangles": 596,
-          "draw_calls": 1,
-          "texture_max_res": 0,
-          "compression": "none",
-          "checksum": "af43dcf2da0febd47a808f177a91c7a746a19e8e13480706af65a1f9ac24a935",
-          "repo_file": "assets/prop/kr_culture_00104131/kr_culture_00104131_collision.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104131/kr_culture_00104131_collision.glb"
-        },
-        "DESKTOP": {
-          "format": "GLB",
-          "file_size": 1496508,
-          "vertices": 17604,
-          "triangles": 29850,
-          "draw_calls": 1,
-          "texture_max_res": 2048,
-          "compression": "none",
-          "checksum": "18100b72e04264d582fa1605d1f6a85fc2d4403379965bf51c8a7488352343f9"
-        },
-        "MASTER": {
-          "format": "GLB",
-          "file_size": 14417856,
-          "vertices": 17604,
-          "triangles": 29850,
-          "draw_calls": 1,
-          "texture_max_res": 4096,
-          "compression": "none",
-          "checksum": "be34e972211451c3b704d2591e3e80650b812c53edead11d9da868836e8cba42"
-        },
-        "SOURCE": {
-          "format": "ZIP",
-          "file_size": 14043148,
-          "vertices": 17604,
-          "triangles": 29850,
-          "draw_calls": 1,
-          "texture_max_res": 4096,
-          "compression": "original",
-          "checksum": "70b6690df0d1cbc77e4915c0282a4cf6f537b1ff123caa02ee3b6219272ab28b"
-        },
-        "VR": {
-          "format": "GLB",
-          "file_size": 95880,
-          "vertices": 3635,
-          "triangles": 5000,
-          "draw_calls": 1,
-          "texture_max_res": 512,
-          "compression": "meshopt",
-          "checksum": "bc367997befe1abf4ca84347531301788bfa967cac4dca2e31d841acbc6ea14e",
-          "repo_file": "assets/prop/kr_culture_00104131/kr_culture_00104131_vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104131/kr_culture_00104131_vr.glb"
-        },
-        "WEB": {
-          "format": "GLB",
-          "file_size": 242408,
-          "vertices": 9498,
-          "triangles": 14998,
-          "draw_calls": 1,
-          "texture_max_res": 1024,
-          "compression": "meshopt",
-          "checksum": "e3985cdd5e2bf1fe5b2d5305709d8a97a5cd4c9ec14e0467295a4a3b7114380b",
-          "repo_file": "assets/prop/kr_culture_00104131/kr_culture_00104131_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104131/kr_culture_00104131_web.glb"
-        }
-      }
-    },
-    {
-      "asset_id": "kr_culture_00104141",
-      "name": "Korea Culture 3D (00104141) - 친구 장동건 의상",
-      "name_ko": "친구 장동건 의상",
-      "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D resource (실감형3D: 친구 장동건 의상, ID: DCM00000000000104141).",
-      "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 실감형3D (친구 장동건 의상, ID: DCM00000000000104141).",
-      "category": "prop",
-      "subcategory": "korean_culture_3d",
-      "asset_tier": "S",
-      "country": "KR",
-      "region": "Asia",
-      "location": "Republic of Korea",
-      "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
-      "author": "한국문화정보원 (KCISA) / 문화체육관광부",
-      "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104141&pageNo=1&category=0000007656",
-      "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104141&pageNo=1&category=0000007656",
-      "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
-      "license_bucket": "kogl1",
-      "license_grade": "GREEN",
-      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
-      "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104141) - 친구 장동건 의상'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104141&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
-      "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104141) - 친구 장동건 의상'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104141&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
-      "rights": {
-        "free_download": "allowed",
-        "commercial_use": "allowed",
-        "modification": "allowed",
-        "youtube_monetization": "allowed",
-        "commercial_game": "allowed",
-        "web_distribution": "allowed",
-        "redistribution": "allowed",
-        "derived_redistribution": "allowed",
-        "ai_training": "allowed",
-        "attribution_required": "allowed",
-        "share_alike_required": "denied"
-      },
-      "geometry": {
-        "format": "FBX/OBJ/ZIP",
-        "vertices": 47678,
-        "triangles": 23950,
-        "materials": 1,
-        "texture_resolution": 2048,
-        "has_texture": true,
-        "has_pbr": true,
-        "has_animation": false,
-        "bounding_box": {
-          "min": [
-            -4.2192,
-            0,
-            -1.4966
-          ],
-          "max": [
-            4.2192,
-            16.2661,
-            1.4966
-          ],
-          "size": [
-            8.4385,
-            16.2661,
-            2.9931
-          ],
-          "unit": "m"
-        },
-        "real_world_scale": true,
-        "quality_score": 100.0,
-        "game_ready_score": 100.0
-      },
-      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 55,148,303 B (23,950 tris) -> WEB 215,024 B (15,000 tris, meshopt) / VR 98,392 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
-      "original_checksum_sha256": "8c254b030ea4f1f3049179b35c9f13270e56e749a257e057e1c0c221c69e5b74",
-      "downloaded_at": "2026-12-21T14:13:29Z",
-      "verified_at": "2026-12-21T14:13:29Z",
-      "tags": [
-        "korea",
-        "kogl1",
-        "culture-portal",
-        "kcisa",
-        "공공누리",
-        "대한민국",
-        "문화포털",
-        "prop",
-        "00104141"
-      ],
-      "preview_image": "assets/prop/kr_culture_00104141/preview.png",
-      "turntable_image": "assets/prop/kr_culture_00104141/turntable.png",
-      "variants": {
-        "COLLISION": {
-          "format": "GLB",
-          "file_size": 30700,
-          "vertices": 1028,
-          "triangles": 820,
-          "draw_calls": 1,
-          "texture_max_res": 0,
-          "compression": "none",
-          "checksum": "5ceb32e2ce2c60fab9151e2ce5a29035f4546cfef88a85efd1bd3bc7513a8ecb",
-          "repo_file": "assets/prop/kr_culture_00104141/kr_culture_00104141_collision.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104141/kr_culture_00104141_collision.glb"
-        },
-        "DESKTOP": {
-          "format": "GLB",
-          "file_size": 1723376,
-          "vertices": 47678,
-          "triangles": 23950,
-          "draw_calls": 1,
-          "texture_max_res": 2048,
-          "compression": "none",
-          "checksum": "79dcef6b5b38fc8e502e875da6b0a2fcfdba3b6033d27c335a6b9289c987cb35"
-        },
-        "MASTER": {
-          "format": "GLB",
-          "file_size": 18477616,
-          "vertices": 47678,
-          "triangles": 23950,
-          "draw_calls": 1,
-          "texture_max_res": 2048,
-          "compression": "none",
-          "checksum": "ed87ea1a356778131402bc4d323e45a7ac1daf71e35565ffaa0bbaa73bc4403f"
-        },
-        "SOURCE": {
-          "format": "ZIP",
-          "file_size": 55148303,
-          "vertices": 47678,
-          "triangles": 23950,
-          "draw_calls": 1,
-          "texture_max_res": 2048,
-          "compression": "original",
-          "checksum": "8c254b030ea4f1f3049179b35c9f13270e56e749a257e057e1c0c221c69e5b74"
-        },
-        "VR": {
-          "format": "GLB",
-          "file_size": 98392,
-          "vertices": 4335,
-          "triangles": 5000,
-          "draw_calls": 1,
-          "texture_max_res": 512,
-          "compression": "meshopt",
-          "checksum": "23d850866339c8f5a199457e1fda4a0a8b7480dcf30058af01ebd3e679ba1626",
-          "repo_file": "assets/prop/kr_culture_00104141/kr_culture_00104141_vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104141/kr_culture_00104141_vr.glb"
-        },
-        "WEB": {
-          "format": "GLB",
-          "file_size": 215024,
-          "vertices": 9967,
-          "triangles": 15000,
-          "draw_calls": 1,
-          "texture_max_res": 1024,
-          "compression": "meshopt",
-          "checksum": "f3640ba862ffcfe7b97ddd1c68ef8ba2793c5a4d78dd667c7d86adf7854faca3",
-          "repo_file": "assets/prop/kr_culture_00104141/kr_culture_00104141_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104141/kr_culture_00104141_web.glb"
-        }
-      }
-    },
-    {
-      "asset_id": "kr_culture_00104146",
-      "name": "Korea Culture 3D (00104146) - 만추 현빈 의상",
-      "name_ko": "만추 현빈 의상",
-      "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D resource (실감형3D: 만추 현빈 의상, ID: DCM00000000000104146).",
-      "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 실감형3D (만추 현빈 의상, ID: DCM00000000000104146).",
-      "category": "prop",
-      "subcategory": "korean_culture_3d",
-      "asset_tier": "S",
-      "country": "KR",
-      "region": "Asia",
-      "location": "Republic of Korea",
-      "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
-      "author": "한국문화정보원 (KCISA) / 문화체육관광부",
-      "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104146&pageNo=1&category=0000007656",
-      "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104146&pageNo=1&category=0000007656",
-      "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
-      "license_bucket": "kogl1",
-      "license_grade": "GREEN",
-      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
-      "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104146) - 만추 현빈 의상'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104146&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
-      "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104146) - 만추 현빈 의상'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104146&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
-      "rights": {
-        "free_download": "allowed",
-        "commercial_use": "allowed",
-        "modification": "allowed",
-        "youtube_monetization": "allowed",
-        "commercial_game": "allowed",
-        "web_distribution": "allowed",
-        "redistribution": "allowed",
-        "derived_redistribution": "allowed",
-        "ai_training": "allowed",
-        "attribution_required": "allowed",
-        "share_alike_required": "denied"
-      },
-      "geometry": {
-        "format": "FBX/OBJ/ZIP",
-        "vertices": 15530,
-        "triangles": 19154,
-        "materials": 1,
-        "texture_resolution": 4096,
-        "has_texture": true,
-        "has_pbr": true,
-        "has_animation": false,
-        "bounding_box": {
-          "min": [
-            -6.1077,
-            0,
-            -1.5455
-          ],
-          "max": [
-            6.1077,
-            16.3341,
-            1.5455
-          ],
-          "size": [
-            12.2153,
-            16.3341,
-            3.0909
-          ],
-          "unit": "m"
-        },
-        "real_world_scale": true,
-        "quality_score": 100.0,
-        "game_ready_score": 100.0
-      },
-      "optimization_notes": "Normalized (meter-scale preserved); SOURCE 13,332,822 B (19,154 tris) -> WEB 267,852 B (14,975 tris, meshopt) / VR 130,640 B (5,570 tris, 1 drawcalls) + COLLISION mesh.",
-      "original_checksum_sha256": "b6892420b35d6828776181a9ff790c9edc4371e7876a0231bff764016924dc9a",
-      "downloaded_at": "2026-12-21T14:12:38Z",
-      "verified_at": "2026-12-21T14:12:38Z",
-      "tags": [
-        "korea",
-        "kogl1",
-        "culture-portal",
-        "kcisa",
-        "공공누리",
-        "대한민국",
-        "문화포털",
-        "prop",
-        "00104146"
-      ],
-      "preview_image": "assets/prop/kr_culture_00104146/preview.png",
-      "turntable_image": "assets/prop/kr_culture_00104146/turntable.png",
-      "variants": {
-        "COLLISION": {
-          "format": "GLB",
-          "file_size": 172272,
-          "vertices": 5843,
-          "triangles": 5097,
-          "draw_calls": 1,
-          "texture_max_res": 0,
-          "compression": "none",
-          "checksum": "fcd7f9fb0c3801cd48a32d2a36decd7b9f8e286ef4ff069169ed196ea7938846",
-          "repo_file": "assets/prop/kr_culture_00104146/kr_culture_00104146_collision.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104146/kr_culture_00104146_collision.glb"
-        },
-        "DESKTOP": {
-          "format": "GLB",
-          "file_size": 1136980,
-          "vertices": 15530,
-          "triangles": 19154,
-          "draw_calls": 1,
-          "texture_max_res": 2048,
-          "compression": "none",
-          "checksum": "d6fca6c7be2318c002c2c692f7cc8ecbe0ba5355b3892748a229fbf2080a44ba"
-        },
-        "MASTER": {
-          "format": "GLB",
-          "file_size": 13671188,
-          "vertices": 15530,
-          "triangles": 19154,
-          "draw_calls": 1,
-          "texture_max_res": 4096,
-          "compression": "none",
-          "checksum": "91b7ef5758c28ef75e0b84591e72916351b6170a3a23c566f85e74450d91adc5"
-        },
-        "SOURCE": {
-          "format": "ZIP",
-          "file_size": 13332822,
-          "vertices": 15530,
-          "triangles": 19154,
-          "draw_calls": 1,
-          "texture_max_res": 4096,
-          "compression": "original",
-          "checksum": "b6892420b35d6828776181a9ff790c9edc4371e7876a0231bff764016924dc9a"
-        },
-        "VR": {
-          "format": "GLB",
-          "file_size": 130640,
-          "vertices": 6505,
-          "triangles": 5570,
-          "draw_calls": 1,
-          "texture_max_res": 512,
-          "compression": "meshopt",
-          "checksum": "74a7719cb214b1401146aad80b55d3513453b5148e9640e7d7066d52c7026b92",
-          "repo_file": "assets/prop/kr_culture_00104146/kr_culture_00104146_vr.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104146/kr_culture_00104146_vr.glb"
-        },
-        "WEB": {
-          "format": "GLB",
-          "file_size": 267852,
-          "vertices": 12427,
-          "triangles": 14975,
-          "draw_calls": 1,
-          "texture_max_res": 1024,
-          "compression": "meshopt",
-          "checksum": "9b38758e11f8bdf63993596ad2ebc03d85ebcab7bde2c1dd624cf8deb3825505",
-          "repo_file": "assets/prop/kr_culture_00104146/kr_culture_00104146_web.glb",
-          "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104146/kr_culture_00104146_web.glb"
-        }
-      }
-    },
-    {
       "asset_id": "kr_culture_00104151",
-      "name": "Korea Culture 3D (00104151) - M4A3E8 셔먼",
-      "name_ko": "M4A3E8 셔먼",
+      "name": "M4A3E8 Sherman Medium Tank (3D Measured Scan)",
+      "name_ko": "M4A3E8 셔먼 전차 (실측 3D 스캔)",
       "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D resource (실감형3D: M4A3E8 셔먼, ID: DCM00000000000104151).",
       "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 실감형3D (M4A3E8 셔먼, ID: DCM00000000000104151).",
       "category": "heritage",
@@ -43165,8 +42405,8 @@
     },
     {
       "asset_id": "kr_dgk_gyeongbokgung_west_wing_15115254",
-      "name": "Korea Heritage Gyeongbokgung West Wing 15115254 (15115254)",
-      "name_ko": "국가유산청_경복궁 함화당서행각 실측모델링",
+      "name": "Gyeongbokgung Palace — Hamhwadang West Corridor (3D Scan)",
+      "name_ko": "경복궁 함화당 서행각 실측모델링",
       "description": "Official Republic of Korea public 3D measured scan from 국가유산청 via data.go.kr (ID 15115254). Original title: 국가유산청_경복궁 함화당서행각 실측모델링.",
       "description_ko": "국가유산청 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국가유산청_경복궁 함화당서행각 실측모델링, ID: 15115254).",
       "category": "nature",
@@ -43777,8 +43017,8 @@
     },
     {
       "asset_id": "kr_dgk_sajikdan_15115297",
-      "name": "Korea Heritage Sajikdan 15115297 (15115297)",
-      "name_ko": "국가유산청_사직단 대문 실측모델링",
+      "name": "Sajikdan Royal Altar — Main Gate (3D Measured Scan)",
+      "name_ko": "사직단 대문 실측모델링 (사적)",
       "description": "Official Republic of Korea public 3D measured scan from 국가유산청 via data.go.kr (ID 15115297). Original title: 국가유산청_사직단 대문 실측모델링.",
       "description_ko": "국가유산청 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국가유산청_사직단 대문 실측모델링, ID: 15115297).",
       "category": "nature",
@@ -45433,8 +44673,8 @@
     },
     {
       "asset_id": "khs_gyeongbokgung_gwanghwamun_woldae",
-      "name": "Gyeongbokgung Gwanghwamun Woldae Terrace Complex",
-      "name_ko": "경복궁 광화문 월대 일원",
+      "name": "Gyeongbokgung Palace — Gwanghwamun Gate & Woldae Terrace",
+      "name_ko": "경복궁 광화문 및 월대 일원",
       "description": "Measured 3D architectural complex of Gwanghwamun Woldae royal stone terrace and balustrades at Gyeongbokgung Palace (Korea Heritage Service, KOGL Type 1).",
       "description_ko": "경복궁 광화문 앞 어도·월대·석난간 일원 실측 3D 건축 모델 (국가유산청, 공공누리 제1유형).",
       "category": "heritage",
@@ -45583,7 +44823,7 @@
     },
     {
       "asset_id": "khs_gyeongbokgung_gyeonghoeru",
-      "name": "Gyeongbokgung Palace Gyeonghoeru Pavilion (National Treasure)",
+      "name": "Gyeongbokgung Palace — Gyeonghoeru Pavilion (National Treasure)",
       "name_ko": "국보 경복궁 경회루",
       "description": "Measured 3D architectural model of National Treasure Gyeonghoeru, the two-story royal banquet pavilion over a lotus pond at Gyeongbokgung Palace (Korea Heritage Service, KOGL Type 1).",
       "description_ko": "국보 경복궁 경회루 2층 누각 실측 3D 건축 모델 (국가유산청, 공공누리 제1유형).",
@@ -46036,8 +45276,8 @@
     },
     {
       "asset_id": "kr_culture_00104148",
-      "name": "Korea Culture 3D (00104148) - 미카3 증기기관차 161호",
-      "name_ko": "미카3 증기기관차 161호",
+      "name": "Mika3-161 Steam Locomotive (Registered Heritage)",
+      "name_ko": "미카3 증기기관차 161호 (국가등록문화재)",
       "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D resource (실감형3D: 미카3 증기기관차 161호, ID: DCM00000000000104148).",
       "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 실감형3D (미카3 증기기관차 161호, ID: DCM00000000000104148).",
       "category": "vehicle",
@@ -46340,8 +45580,8 @@
     },
     {
       "asset_id": "kr_culture_00104150",
-      "name": "Korea Culture 3D (00104150) - 문화역서울284",
-      "name_ko": "문화역서울284",
+      "name": "Culture Station Seoul 284 (Historic Seoul Station)",
+      "name_ko": "문화역서울284 (구 서울역사)",
       "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D resource (실감형3D: 문화역서울284, ID: DCM00000000000104150).",
       "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 실감형3D (문화역서울284, ID: DCM00000000000104150).",
       "category": "architecture",
@@ -58036,8 +57276,8 @@
     },
     {
       "asset_id": "kr_dgk_jongmyo_yeongnyeongjeon_15114584",
-      "name": "Korea Heritage Jongmyo Yeongnyeongjeon 15114584 (15114584)",
-      "name_ko": "국가유산청_종묘 영녕전 실측모델링",
+      "name": "Jongmyo Royal Shrine — Yeongnyeongjeon Hall (UNESCO 3D Scan)",
+      "name_ko": "종묘 영녕전 실측모델링 (유네스코 세계유산)",
       "description": "Official Republic of Korea public 3D measured scan from 국가유산청 via data.go.kr (ID 15114584). Original title: 국가유산청_종묘 영녕전 실측모델링.",
       "description_ko": "국가유산청 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국가유산청_종묘 영녕전 실측모델링, ID: 15114584).",
       "category": "nature",
@@ -58644,8 +57884,8 @@
     },
     {
       "asset_id": "kr_culture_00104083",
-      "name": "Korea Culture 3D (00104083) - 국가등록문화재 순종어차(純宗御車)",
-      "name_ko": "국가등록문화재 순종어차(純宗御車)",
+      "name": "Emperor Sunjong's 1918 Imperial Cadillac Motorcar",
+      "name_ko": "국가등록문화재 순종어차 (1918 캐딜락)",
       "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D resource (국가등록문화재 순종어차(純宗御車), ID: DCM00000000000104083).",
       "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 3D 에셋 (국가등록문화재 순종어차(純宗御車), ID: DCM00000000000104083).",
       "category": "vehicle",
@@ -60012,8 +59252,8 @@
     },
     {
       "asset_id": "kr_culture_00104129",
-      "name": "Korea Culture 3D (00104129) - 1973년 10회 조선일보영화상 여우조연상 최정민",
-      "name_ko": "1973년 10회 조선일보영화상 여우조연상 최정민",
+      "name": "1973 10th Chosun Ilbo Film Award Trophy (Best Supporting Actress)",
+      "name_ko": "1973년 제10회 조선일보영화상 여우조연상 트로피",
       "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D resource (실감형3D: 1973년 10회 조선일보영화상 여우조연상 최정민, ID: DCM00000000000104129).",
       "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 실감형3D (1973년 10회 조선일보영화상 여우조연상 최정민, ID: DCM00000000000104129).",
       "category": "heritage",
@@ -62140,8 +61380,8 @@
     },
     {
       "asset_id": "kr_culture_00104147",
-      "name": "Korea Culture 3D (00104147) - 제3회 핑크리봉상 트로피(1968년) 편곡상 이철혁",
-      "name_ko": "제3회 핑크리봉상 트로피(1968년) 편곡상 이철혁",
+      "name": "1968 3rd Pink Ribbon Film Award Trophy (Best Arrangement)",
+      "name_ko": "1968년 제3회 핑크리봉상 편곡상 트로피",
       "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D resource (실감형3D: 제3회 핑크리봉상 트로피(1968년) 편곡상 이철혁, ID: DCM00000000000104147).",
       "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 실감형3D (제3회 핑크리봉상 트로피(1968년) 편곡상 이철혁, ID: DCM00000000000104147).",
       "category": "prop",
@@ -71414,8 +70654,8 @@
     },
     {
       "asset_id": "kr_dgk_changdeokgung_injeongjeon_jeongj_15114624",
-      "name": "Korea Heritage Changdeokgung Injeongjeon Jeongj 15114624 (15114624)",
-      "name_ko": "국가유산청_창덕궁 인정전 실측모델링",
+      "name": "Changdeokgung Palace — Injeongjeon Hall (UNESCO 3D Scan)",
+      "name_ko": "창덕궁 인정전 실측모델링 (국보)",
       "description": "Official Republic of Korea public 3D measured scan from 국가유산청 via data.go.kr (ID 15114624). Original title: 국가유산청_창덕궁 인정전 실측모델링.",
       "description_ko": "국가유산청 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국가유산청_창덕궁 인정전 실측모델링, ID: 15114624).",
       "category": "nature",
@@ -72173,8 +71413,8 @@
     },
     {
       "asset_id": "kr_dgk_heunginjimun_15114594",
-      "name": "Korea Heritage Heunginjimun 15114594 (15114594)",
-      "name_ko": "국가유산청_흥인지문 실측모델링",
+      "name": "Heunginjimun (Dongdaemun) Fortress Gate & Wall (3D Scan)",
+      "name_ko": "흥인지문(동대문) 실측모델링 (보물 제1호)",
       "description": "Official Republic of Korea public 3D measured scan from 국가유산청 via data.go.kr (ID 15114594). Original title: 국가유산청_흥인지문 실측모델링.",
       "description_ko": "국가유산청 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국가유산청_흥인지문 실측모델링, ID: 15114594).",
       "category": "nature",

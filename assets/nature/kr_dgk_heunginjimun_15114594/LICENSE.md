@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `kr_dgk_heunginjimun_15114594`
-- **Asset Name**: Korea Heritage Heunginjimun 15114594 (15114594) (국가유산청_흥인지문 실측모델링)
+- **Asset Name**: Heunginjimun (Dongdaemun) Fortress Gate & Wall (3D Scan) (흥인지문(동대문) 실측모델링 (보물 제1호))
 - **Original Author / Creator**: 국가유산청
 - **Provider / Institution**: 국가유산청 / 공공데이터포털 (data.go.kr)
 - **Original Source URL**: https://www.data.go.kr/data/15114594/fileData.do

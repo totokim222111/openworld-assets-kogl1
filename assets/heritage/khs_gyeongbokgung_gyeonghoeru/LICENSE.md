@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `khs_gyeongbokgung_gyeonghoeru`
-- **Asset Name**: Gyeongbokgung Palace Gyeonghoeru Pavilion (National Treasure) (국보 경복궁 경회루)
+- **Asset Name**: Gyeongbokgung Palace — Gyeonghoeru Pavilion (National Treasure) (국보 경복궁 경회루)
 - **Original Author / Creator**: 국가유산청 (Korea Heritage Service)
 - **Provider / Institution**: 대한민국 국가유산청 (Korea Heritage Service)
 - **Original Source URL**: https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207324387057553

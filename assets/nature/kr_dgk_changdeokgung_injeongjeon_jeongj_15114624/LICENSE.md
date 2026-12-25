@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `kr_dgk_changdeokgung_injeongjeon_jeongj_15114624`
-- **Asset Name**: Korea Heritage Changdeokgung Injeongjeon Jeongj 15114624 (15114624) (국가유산청_창덕궁 인정전 실측모델링)
+- **Asset Name**: Changdeokgung Palace — Injeongjeon Hall (UNESCO 3D Scan) (창덕궁 인정전 실측모델링 (국보))
 - **Original Author / Creator**: 국가유산청
 - **Provider / Institution**: 국가유산청 / 공공데이터포털 (data.go.kr)
 - **Original Source URL**: https://www.data.go.kr/data/15114624/fileData.do

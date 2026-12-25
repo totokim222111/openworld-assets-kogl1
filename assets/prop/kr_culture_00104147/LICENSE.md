@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `kr_culture_00104147`
-- **Asset Name**: Korea Culture 3D (00104147) - 제3회 핑크리봉상 트로피(1968년) 편곡상 이철혁 (제3회 핑크리봉상 트로피(1968년) 편곡상 이철혁)
+- **Asset Name**: 1968 3rd Pink Ribbon Film Award Trophy (Best Arrangement) (1968년 제3회 핑크리봉상 편곡상 트로피)
 - **Original Author / Creator**: 한국문화정보원 (KCISA) / 문화체육관광부
 - **Provider / Institution**: 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)
 - **Original Source URL**: https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104147&pageNo=1&category=0000007656

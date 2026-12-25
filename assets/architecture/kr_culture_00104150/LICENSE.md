@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `kr_culture_00104150`
-- **Asset Name**: Korea Culture 3D (00104150) - 문화역서울284 (문화역서울284)
+- **Asset Name**: Culture Station Seoul 284 (Historic Seoul Station) (문화역서울284 (구 서울역사))
 - **Original Author / Creator**: 한국문화정보원 (KCISA) / 문화체육관광부
 - **Provider / Institution**: 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)
 - **Original Source URL**: https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104150&pageNo=1&category=0000007656

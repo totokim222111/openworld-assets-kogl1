@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `kr_dgk_jongmyo_yeongnyeongjeon_15114584`
-- **Asset Name**: Korea Heritage Jongmyo Yeongnyeongjeon 15114584 (15114584) (국가유산청_종묘 영녕전 실측모델링)
+- **Asset Name**: Jongmyo Royal Shrine — Yeongnyeongjeon Hall (UNESCO 3D Scan) (종묘 영녕전 실측모델링 (유네스코 세계유산))
 - **Original Author / Creator**: 국가유산청
 - **Provider / Institution**: 국가유산청 / 공공데이터포털 (data.go.kr)
 - **Original Source URL**: https://www.data.go.kr/data/15114584/fileData.do

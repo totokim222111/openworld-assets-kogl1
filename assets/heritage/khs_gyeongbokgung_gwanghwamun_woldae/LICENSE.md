@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `khs_gyeongbokgung_gwanghwamun_woldae`
-- **Asset Name**: Gyeongbokgung Gwanghwamun Woldae Terrace Complex (경복궁 광화문 월대 일원)
+- **Asset Name**: Gyeongbokgung Palace — Gwanghwamun Gate & Woldae Terrace (경복궁 광화문 및 월대 일원)
 - **Original Author / Creator**: 국가유산청 (Korea Heritage Service)
 - **Provider / Institution**: 대한민국 국가유산청 (Korea Heritage Service)
 - **Original Source URL**: https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084136100041

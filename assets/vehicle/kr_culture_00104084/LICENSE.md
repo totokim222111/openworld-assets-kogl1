@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `kr_culture_00104084`
-- **Asset Name**: Korea Culture 3D (00104084) - 국가등록문화재 순종황후어차(純宗皇后御車) (국가등록문화재 순종황후어차(純宗皇后御車))
+- **Asset Name**: Empress Sunjong's 1919 Imperial Daimler Motorcar (국가등록문화재 순종황후어차 (1919 다임러))
 - **Original Author / Creator**: 한국문화정보원 (KCISA) / 문화체육관광부
 - **Provider / Institution**: 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)
 - **Original Source URL**: https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104084&pageNo=1&category=0000007656
