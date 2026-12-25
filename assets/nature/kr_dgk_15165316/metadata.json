@@ -91,9 +91,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "40ab4ee8c94f4e8a38b200b0d2cd2752eb90930d2f0e8dca1a45fb3ec9a965bb",
-      "repo_file": "assets/nature/kr_dgk_15165316/kr_dgk_15165316_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_15165316/kr_dgk_15165316_collision.glb"
+      "checksum": "40ab4ee8c94f4e8a38b200b0d2cd2752eb90930d2f0e8dca1a45fb3ec9a965bb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -133,9 +131,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "4271e4224060cded32e0ffe940bf4e5c7ab0d3f8faaddc657f6a2fae9f506afd",
-      "repo_file": "assets/nature/kr_dgk_15165316/kr_dgk_15165316_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_15165316/kr_dgk_15165316_vr.glb"
+      "checksum": "4271e4224060cded32e0ffe940bf4e5c7ab0d3f8faaddc657f6a2fae9f506afd"
     },
     "WEB": {
       "format": "GLB",
@@ -145,9 +141,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "meshopt",
-      "checksum": "7c69c0112322a9e6d663bf409fd0f00c38bbc6c605fde774c3de7356d1d9f5cc",
-      "repo_file": "assets/nature/kr_dgk_15165316/kr_dgk_15165316_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_15165316/kr_dgk_15165316_web.glb"
+      "checksum": "7c69c0112322a9e6d663bf409fd0f00c38bbc6c605fde774c3de7356d1d9f5cc"
     }
   }
 }

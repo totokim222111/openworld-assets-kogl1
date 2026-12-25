@@ -91,9 +91,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "7ca2c6c65c0b48f53711874a78bfc8b5f19c5555b8b2d97de29f710572e03174",
-      "repo_file": "assets/nature/kr_dgk_changgyeonggung_15114546/kr_dgk_changgyeonggung_15114546_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_changgyeonggung_15114546/kr_dgk_changgyeonggung_15114546_collision.glb"
+      "checksum": "7ca2c6c65c0b48f53711874a78bfc8b5f19c5555b8b2d97de29f710572e03174"
     },
     "DESKTOP": {
       "format": "GLB",

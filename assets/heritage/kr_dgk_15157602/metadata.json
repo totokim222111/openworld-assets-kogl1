@@ -1,0 +1,146 @@
+{
+  "asset_id": "kr_dgk_15157602",
+  "name": "Suwon Hwaseong Haenggung Uhwagan Royal Guesthouse",
+  "name_ko": "수원 화성행궁 우화관 3D 실측 (공공누리 제1유형)",
+  "description": "Official Republic of Korea KOGL Type 1 3D scan (경기도 수원시_화성행궁 우화관 3D 디지털데이터, data.go.kr 15157602).",
+  "description_ko": "경기도 수원시 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (경기도 수원시_화성행궁 우화관 3D 디지털데이터).",
+  "category": "heritage",
+  "subcategory": "korean_architecture",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "경기도 수원시 / 공공데이터포털 (data.go.kr)",
+  "author": "경기도 수원시",
+  "source_url": "https://www.data.go.kr/data/15157602/fileData.do",
+  "original_download_url": "https://www.data.go.kr/data/15157602/fileData.do",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '경기도 수원시 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage — 경기도 수원시_화성행궁 우화관 3D 디지털데이터'(경기도 수원시)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15157602/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '경기도 수원시 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage — 경기도 수원시_화성행궁 우화관 3D 디지털데이터'(경기도 수원시)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15157602/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 538026,
+    "triangles": 360000,
+    "materials": 30,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -20.4109,
+        0,
+        -7.5936
+      ],
+      "max": [
+        20.4109,
+        10.6458,
+        7.5936
+      ],
+      "size": [
+        40.8217,
+        10.6458,
+        15.1872
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 196,433,605 B (360,000 tris) -> WEB 12,256,016 B (149,595 tris, meshopt) / VR 9,103,808 B (132,257 tris, 30 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f73efd0ae2ff31e6ef29622885136996b53974cf22ad8860ab7ca442213980e4",
+  "downloaded_at": "2026-12-25T19:25:40Z",
+  "verified_at": "2026-12-25T19:25:40Z",
+  "tags": [
+    "korea",
+    "kogl1",
+    "heritage",
+    "data-go-kr",
+    "공공누리",
+    "15157602"
+  ],
+  "preview_image": "assets/heritage/kr_dgk_15157602/preview.png",
+  "turntable_image": "assets/heritage/kr_dgk_15157602/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7740344,
+      "vertices": 257721,
+      "triangles": 129495,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ea28747d1962a7aac24d7c22947ad88b4479936fce3c52ff04904c0054b79db0"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 27179372,
+      "vertices": 463476,
+      "triangles": 307879,
+      "draw_calls": 30,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "54a1d1312b930147428aa16339c2db5d932c45286fea43cd0925608e5654b5ce"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 140922536,
+      "vertices": 538026,
+      "triangles": 360000,
+      "draw_calls": 30,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "886baf4d0f968c9c19f43d61c2c57c8107d5c7f45b54885e38a5eedde9c364a3"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 196433605,
+      "vertices": 538026,
+      "triangles": 360000,
+      "draw_calls": 30,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "f73efd0ae2ff31e6ef29622885136996b53974cf22ad8860ab7ca442213980e4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 9103808,
+      "vertices": 267005,
+      "triangles": 132257,
+      "draw_calls": 30,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ab70a45afcfa1c14ea3282216b4ea85cf4fde99df9e0e16a3e12fc8f25411051",
+      "repo_file": "assets/heritage/kr_dgk_15157602/kr_dgk_15157602_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/kr_dgk_15157602/kr_dgk_15157602_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 12256016,
+      "vertices": 290918,
+      "triangles": 149595,
+      "draw_calls": 30,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "47168301fac7bdb9ea705e5d4efd1fd511528d45e9cf6899effc05808fe95dd3",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/kr_dgk_15157602_web.glb"
+    }
+  }
+}

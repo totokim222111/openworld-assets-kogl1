@@ -91,9 +91,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "a8b01f44f0f55aaf9fb7a681d0cfcd096264b3352047c0b17c71af1bb88210d4",
-      "repo_file": "assets/nature/kr_dgk_changdeokgung_15114673/kr_dgk_changdeokgung_15114673_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_changdeokgung_15114673/kr_dgk_changdeokgung_15114673_collision.glb"
+      "checksum": "a8b01f44f0f55aaf9fb7a681d0cfcd096264b3352047c0b17c71af1bb88210d4"
     },
     "DESKTOP": {
       "format": "GLB",

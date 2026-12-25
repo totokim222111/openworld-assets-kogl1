@@ -1,0 +1,149 @@
+{
+  "asset_id": "kr_culture_00021155",
+  "name": "Korea Culture 3D Asset (00021155) - 홍천물걸리 석조비로자나불좌상(보 542)",
+  "name_ko": "홍천물걸리 석조비로자나불좌상(보 542)",
+  "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D asset (홍천물걸리 석조비로자나불좌상(보 542), ID: DCM00000000000021155).",
+  "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 3D 데이터에셋 (홍천물걸리 석조비로자나불좌상(보 542), ID: DCM00000000000021155).",
+  "category": "furniture",
+  "subcategory": "korean_heritage_3d",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
+  "author": "한국문화정보원 (KCISA) / 문화체육관광부",
+  "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021155&pageNo=1&category=D01",
+  "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021155&pageNo=1&category=D01",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021155) - 홍천물걸리 석조비로자나불좌상(보 542)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021155&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021155) - 홍천물걸리 석조비로자나불좌상(보 542)'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021155&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/OBJ/ZIP",
+    "vertices": 17127,
+    "triangles": 29999,
+    "materials": 1,
+    "texture_resolution": 1,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -8.8678,
+        0,
+        -8.508
+      ],
+      "max": [
+        8.8678,
+        26.2304,
+        8.508
+      ],
+      "size": [
+        17.7356,
+        26.2304,
+        17.0161
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,131,664 B (29,999 tris) -> WEB 277,088 B (20,000 tris, meshopt) / VR 98,304 B (5,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e44ba84444025a5502f6879084cefc5aff0270976ea6d549ebe6f1628059358c",
+  "downloaded_at": "2026-12-25T20:12:04Z",
+  "verified_at": "2026-12-25T20:12:04Z",
+  "tags": [
+    "korea",
+    "kogl1",
+    "culture-portal",
+    "kcisa",
+    "공공누리",
+    "대한민국",
+    "furniture",
+    "00021155"
+  ],
+  "preview_image": "assets/furniture/kr_culture_00021155/preview.png",
+  "turntable_image": "assets/furniture/kr_culture_00021155/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12508,
+      "vertices": 327,
+      "triangles": 598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a16259b721e54f33a6924456ca576e12e2e8d5a2f73555b8f306d688331f33d9"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1278148,
+      "vertices": 17127,
+      "triangles": 29999,
+      "draw_calls": 1,
+      "texture_max_res": 1,
+      "compression": "none",
+      "checksum": "fc27fdd4d039ec50574e3b4b95404f792bd018c929e6cf6098162c07d922dd0e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1278008,
+      "vertices": 17127,
+      "triangles": 29999,
+      "draw_calls": 1,
+      "texture_max_res": 1,
+      "compression": "none",
+      "checksum": "afe7ebe6da98ea7101456c93b8e9ec0b33ce816ede00bf4702ba04025b88900f"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 11131664,
+      "vertices": 17127,
+      "triangles": 29999,
+      "draw_calls": 1,
+      "texture_max_res": 1,
+      "compression": "original",
+      "checksum": "e44ba84444025a5502f6879084cefc5aff0270976ea6d549ebe6f1628059358c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 98304,
+      "vertices": 3868,
+      "triangles": 5999,
+      "draw_calls": 1,
+      "texture_max_res": 1,
+      "compression": "meshopt",
+      "checksum": "1cc875367978e0ba2c8bdced202411776edefe957da4c0b3e1d1e4545813bfa5",
+      "repo_file": "assets/furniture/kr_culture_00021155/kr_culture_00021155_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/furniture/kr_culture_00021155/kr_culture_00021155_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 277088,
+      "vertices": 11475,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 1,
+      "compression": "meshopt",
+      "checksum": "fd1f83e786a4f1a4d994966aa75bb9dc8e5a962dc85824880a9ebda1bce864d4",
+      "repo_file": "assets/furniture/kr_culture_00021155/kr_culture_00021155_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/furniture/kr_culture_00021155/kr_culture_00021155_web.glb"
+    }
+  }
+}

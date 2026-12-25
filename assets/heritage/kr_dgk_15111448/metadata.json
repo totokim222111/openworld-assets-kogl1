@@ -1,0 +1,147 @@
+{
+  "asset_id": "kr_dgk_15111448",
+  "name": "Korea Heritage — 인천광역시 서해구_녹청자박물관_유구활용파일_OBJ",
+  "name_ko": "인천광역시 서해구_녹청자박물관_유구활용파일_OBJ",
+  "description": "Official Republic of Korea KOGL Type 1 3D scan (인천광역시 서해구_녹청자박물관_유구활용파일_OBJ, data.go.kr 15111448).",
+  "description_ko": "인천광역시 서해구 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (인천광역시 서해구_녹청자박물관_유구활용파일_OBJ).",
+  "category": "heritage",
+  "subcategory": "korean_architecture",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "인천광역시 서해구 / 공공데이터포털 (data.go.kr)",
+  "author": "인천광역시 서해구",
+  "source_url": "https://www.data.go.kr/data/15111448/fileData.do",
+  "original_download_url": "https://www.data.go.kr/data/15111448/fileData.do",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '인천광역시 서해구 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage — 인천광역시 서해구_녹청자박물관_유구활용파일_OBJ'(인천광역시 서해구)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15111448/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '인천광역시 서해구 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage — 인천광역시 서해구_녹청자박물관_유구활용파일_OBJ'(인천광역시 서해구)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15111448/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 61668,
+    "triangles": 110368,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -799.152,
+        0,
+        -1774.2536
+      ],
+      "max": [
+        799.152,
+        846.0955,
+        1774.2536
+      ],
+      "size": [
+        1598.304,
+        846.0955,
+        3548.5072
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 56,964,039 B (110,368 tris) -> WEB 1,638,920 B (90,000 tris, meshopt) / VR 487,112 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8fb147038a3efd10c7c8c95ed22e3fef6353d21ebb3e811736be6c9c867d686f",
+  "downloaded_at": "2026-12-25T20:59:55Z",
+  "verified_at": "2026-12-25T20:59:55Z",
+  "tags": [
+    "korea",
+    "kogl1",
+    "heritage",
+    "data-go-kr",
+    "공공누리",
+    "15111448"
+  ],
+  "preview_image": "assets/heritage/kr_dgk_15111448/preview.png",
+  "turntable_image": "assets/heritage/kr_dgk_15111448/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 43672,
+      "vertices": 1218,
+      "triangles": 2206,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "afc9472fb570e7ad55b8e2c7cb97c9020fbe6295036ba21b87677ef3b3d5bc56"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5810560,
+      "vertices": 61668,
+      "triangles": 110368,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "56a25092f987b683ae0b0f836e738735d17e0efbe01c9e6e8d173ff4fb417b33"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 27788200,
+      "vertices": 61668,
+      "triangles": 110368,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "74cd160740810dbf18cb7773b7e9609dd88ffe730a099b42df62828eb33476e2"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 56964039,
+      "vertices": 61668,
+      "triangles": 110368,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "8fb147038a3efd10c7c8c95ed22e3fef6353d21ebb3e811736be6c9c867d686f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 487112,
+      "vertices": 21069,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6650f7add875e2a7e9d63a482d67df0126236357b531454f5bb1a90ad36bf0d8",
+      "repo_file": "assets/heritage/kr_dgk_15111448/kr_dgk_15111448_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/kr_dgk_15111448/kr_dgk_15111448_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1638920,
+      "vertices": 51027,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "68f435efb902789dae6aaea7fddf4e98913fb4118afc3123c3b2a7297079ffc5",
+      "repo_file": "assets/heritage/kr_dgk_15111448/kr_dgk_15111448_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/kr_dgk_15111448/kr_dgk_15111448_web.glb"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `kr_culture_00104125`
-- **Asset Name**: Korea Culture 3D (00104125) - 묘덕의상 (묘덕의상)
+- **Asset Name**: Goryeo Noblewoman Myodeok Ceremonial Robe (Cheongju Early Printing Museum) (고려시대 귀족 묘덕 의상 (청주고인쇄박물관))
 - **Original Author / Creator**: 한국문화정보원 (KCISA) / 문화체육관광부
 - **Provider / Institution**: 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)
 - **Original Source URL**: https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104125&pageNo=1&category=0000007656

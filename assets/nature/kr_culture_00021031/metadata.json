@@ -1,0 +1,149 @@
+{
+  "asset_id": "kr_culture_00021031",
+  "name": "Korea Culture 3D Asset (00021031) - 수원화성행궁-느티나무_1",
+  "name_ko": "수원화성행궁-느티나무_1",
+  "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D asset (수원화성행궁-느티나무_1, ID: DCM00000000000021031).",
+  "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 3D 데이터에셋 (수원화성행궁-느티나무_1, ID: DCM00000000000021031).",
+  "category": "nature",
+  "subcategory": "korean_heritage_3d",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)",
+  "author": "한국문화정보원 (KCISA) / 문화체육관광부",
+  "source_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021031&pageNo=1&category=D01",
+  "original_download_url": "https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021031&pageNo=1&category=D01",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021031) - 수원화성행궁-느티나무_1'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021031&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00021031) - 수원화성행궁-느티나무_1'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000021031&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX/OBJ/ZIP",
+    "vertices": 96564,
+    "triangles": 85980,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -5.2518,
+        0,
+        -5.0925
+      ],
+      "max": [
+        5.2518,
+        11.3955,
+        5.0925
+      ],
+      "size": [
+        10.5037,
+        11.3955,
+        10.185
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 88,871,442 B (85,980 tris) -> WEB 2,232,584 B (46,320 tris, meshopt) / VR 1,502,820 B (36,875 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dd965f36e923cb078f32f238ca796a23d449d9dd57ead607d6158dd92c078d32",
+  "downloaded_at": "2026-12-25T18:43:48Z",
+  "verified_at": "2026-12-25T18:43:48Z",
+  "tags": [
+    "korea",
+    "kogl1",
+    "culture-portal",
+    "kcisa",
+    "공공누리",
+    "대한민국",
+    "nature",
+    "00021031"
+  ],
+  "preview_image": "assets/nature/kr_culture_00021031/preview.png",
+  "turntable_image": "assets/nature/kr_culture_00021031/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 196668,
+      "vertices": 6867,
+      "triangles": 5125,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "420c0a32e46febc9332af45d7ffb4507fa0483ef21365ca7550c75759ecdce9a"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 8007768,
+      "vertices": 96564,
+      "triangles": 85980,
+      "draw_calls": 8,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b3dad49157fb104a2ad59ef35964ccb09e16a873f1e939a35e01c8dab71b2d1f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 28479044,
+      "vertices": 96564,
+      "triangles": 85980,
+      "draw_calls": 8,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1367f87452466364a49352c28c92030a2bb4952ed4c82644805fa394d7308479"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 88871442,
+      "vertices": 96564,
+      "triangles": 85980,
+      "draw_calls": 8,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "dd965f36e923cb078f32f238ca796a23d449d9dd57ead607d6158dd92c078d32"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1502820,
+      "vertices": 53136,
+      "triangles": 36875,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f42893d7493060681975176a6c08f4ca0bcf2c32522f2581936c3cf984176dc7",
+      "repo_file": "assets/nature/kr_culture_00021031/kr_culture_00021031_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_culture_00021031/kr_culture_00021031_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2232584,
+      "vertices": 58618,
+      "triangles": 46320,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "877eed6f9de8d7a53534d0fc8a2fca302760fd94e14207c71416f8d159dbf229",
+      "repo_file": "assets/nature/kr_culture_00021031/kr_culture_00021031_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_culture_00021031/kr_culture_00021031_web.glb"
+    }
+  }
+}

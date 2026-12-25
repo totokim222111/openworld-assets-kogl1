@@ -1,7 +1,7 @@
 {
   "asset_id": "kr_culture_00104125",
-  "name": "Korea Culture 3D (00104125) - 묘덕의상",
-  "name_ko": "묘덕의상",
+  "name": "Goryeo Noblewoman Myodeok Ceremonial Robe (Cheongju Early Printing Museum)",
+  "name_ko": "고려시대 귀족 묘덕 의상 (청주고인쇄박물관)",
   "description": "Official Republic of Korea KCISA/MCST Culture Portal KOGL Type 1 3D resource (실감형3D: 묘덕의상, ID: DCM00000000000104125).",
   "description_ko": "한국문화정보원 문화포털 개방 공공누리 제1유형 실감형3D (묘덕의상, ID: DCM00000000000104125).",
   "category": "prop",
@@ -90,9 +90,7 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "8a4a3f044b17b4f0e6da1e0b15d21e06d7e0720679936425d59679d077640782",
-      "repo_file": "assets/prop/kr_culture_00104125/kr_culture_00104125_collision.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104125/kr_culture_00104125_collision.glb"
+      "checksum": "8a4a3f044b17b4f0e6da1e0b15d21e06d7e0720679936425d59679d077640782"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -132,9 +130,7 @@
       "draw_calls": 2,
       "texture_max_res": 512,
       "compression": "meshopt",
-      "checksum": "145fc6b568e115bf85ba90d6618be8e47c7bb8b3636617c86e4bcd2f5337f0d2",
-      "repo_file": "assets/prop/kr_culture_00104125/kr_culture_00104125_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104125/kr_culture_00104125_vr.glb"
+      "checksum": "145fc6b568e115bf85ba90d6618be8e47c7bb8b3636617c86e4bcd2f5337f0d2"
     },
     "WEB": {
       "format": "GLB",
@@ -144,9 +140,7 @@
       "draw_calls": 5,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "6f7f7080bc90137d4c14985186930bd55b96b20f8f1de0f588282c84229f811f",
-      "repo_file": "assets/prop/kr_culture_00104125/kr_culture_00104125_web.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/prop/kr_culture_00104125/kr_culture_00104125_web.glb"
+      "checksum": "6f7f7080bc90137d4c14985186930bd55b96b20f8f1de0f588282c84229f811f"
     }
   }
 }
