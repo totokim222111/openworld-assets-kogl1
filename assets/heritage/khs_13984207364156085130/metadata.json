@@ -1,0 +1,151 @@
+{
+  "asset_id": "khs_13984207364156085130",
+  "name": "Gyeongbokgung Jagyeongjeon Ten Symbols of Longevity Chimney (Treasure No. 810)",
+  "name_ko": "경복궁 자경전 십장생 굴뚝 (보물 제810호)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경복궁 자경전 십장생 굴뚝 (보물) (조선시대 궁궐문화 / 건조물, ID: 13984207364156085130).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 궁궐문화 · 건조물 · 경복궁 자경전 십장생 굴뚝 (보물)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "경복궁 자경전 십장생굴뚝",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207364156085130",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207364156085130",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 자경전 십장생 굴뚝 (보물) (경복궁 자경전 십장생굴뚝)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207364156085130 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 자경전 십장생 굴뚝 (보물) (경복궁 자경전 십장생굴뚝)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207364156085130 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 14728,
+    "triangles": 23220,
+    "materials": 2,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.1052,
+        0,
+        -0.7086
+      ],
+      "max": [
+        2.1052,
+        2.1072,
+        0.7086
+      ],
+      "size": [
+        4.2104,
+        2.1072,
+        1.4173
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 62,404,692 B (23,220 tris) -> WEB 1,170,032 B (23,220 tris, meshopt) / VR 431,056 B (23,220 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d553d13186b89f62853392c09f296b747e7d9daed541da0f9005719118c3b075",
+  "downloaded_at": "2026-12-26T02:51:48Z",
+  "verified_at": "2026-12-26T02:51:48Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 궁궐문화",
+    "건조물",
+    "경복궁 자경전 십장생굴뚝",
+    "13984207364156085130"
+  ],
+  "preview_image": "assets/heritage/khs_13984207364156085130/preview.png",
+  "turntable_image": "assets/heritage/khs_13984207364156085130/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31984,
+      "vertices": 909,
+      "triangles": 1498,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "00324d6d603e3182a0c4b11a8b0a8d72eabdc4cac663035b6675a533635b9a20"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3600168,
+      "vertices": 14728,
+      "triangles": 23220,
+      "draw_calls": 2,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "b7fd44e014497b936f786c497b2006b94994ebcd92ac38063bc951e1c2c69203"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 31797260,
+      "vertices": 14728,
+      "triangles": 23220,
+      "draw_calls": 2,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "f33e79468bf3407c796a77f028465196e2694d65540654e76ac8d5ef7a808d47"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 62404692,
+      "vertices": 14728,
+      "triangles": 23220,
+      "draw_calls": 2,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "d553d13186b89f62853392c09f296b747e7d9daed541da0f9005719118c3b075"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 431056,
+      "vertices": 14728,
+      "triangles": 23220,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "64f8bc23ca0003c8ae1a526c663c0badfaf62bcfa81e34d2cb2a0e32a82d7d15",
+      "repo_file": "assets/heritage/khs_13984207364156085130/khs_13984207364156085130_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984207364156085130/khs_13984207364156085130_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1170032,
+      "vertices": 14728,
+      "triangles": 23220,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "6b8c5227ec836494135b7ab7fe8da0553ceb8d01dcd69287054ec35dcc8df2d5",
+      "repo_file": "assets/heritage/khs_13984207364156085130/khs_13984207364156085130_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984207364156085130/khs_13984207364156085130_web.glb"
+    }
+  }
+}

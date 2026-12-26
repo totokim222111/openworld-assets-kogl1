@@ -1,0 +1,151 @@
+{
+  "asset_id": "khs_13984209350941227523",
+  "name": "Silla Saddle Flaps with Iridescent Jewel Beetle Wings",
+  "name_ko": "비단벌레 장식 죽제 말다래 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 비단벌레 장식 죽제 말다래 (신라왕경) (신라왕경 / 소품, ID: 13984209350941227523).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 비단벌레 장식 죽제 말다래 (신라왕경)).",
+  "category": "nature",
+  "subcategory": "소품",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "비단벌레 장식 죽제(竹製) 말다래",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209350941227523",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209350941227523",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 비단벌레 장식 죽제 말다래 (신라왕경) (비단벌레 장식 죽제(竹製) 말다래)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209350941227523 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 비단벌레 장식 죽제 말다래 (신라왕경) (비단벌레 장식 죽제(竹製) 말다래)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209350941227523 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 9941,
+    "triangles": 16127,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5436,
+        0,
+        -0.0227
+      ],
+      "max": [
+        0.5436,
+        0.5037,
+        0.0227
+      ],
+      "size": [
+        1.0872,
+        0.5037,
+        0.0454
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 300,844,723 B (16,127 tris) -> WEB 566,272 B (16,127 tris, meshopt) / VR 152,456 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ab0b8b49950dab0ad87b39eb64126da55d2f406da54e938036caf4941e5d4504",
+  "downloaded_at": "2026-12-26T03:30:02Z",
+  "verified_at": "2026-12-26T03:30:02Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "비단벌레 장식 죽제(竹製) 말다래",
+    "13984209350941227523"
+  ],
+  "preview_image": "assets/nature/khs_13984209350941227523/preview.png",
+  "turntable_image": "assets/nature/khs_13984209350941227523/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21820,
+      "vertices": 709,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a696e7394b80d2bf1965f73f07237363cbb76af53ad4460ea9735493dd47882b"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1045856,
+      "vertices": 9941,
+      "triangles": 16127,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "bd4bb235b4bfff970900971f1310dc6bf9611d7286efbc3417dd81884dea7d69"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5781596,
+      "vertices": 9941,
+      "triangles": 16127,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "daf9b3c6805af270b3c6ecf0379880d4208bd2ed15929b42bc18e2e47b04c5de"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 300844723,
+      "vertices": 9941,
+      "triangles": 16127,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "ab0b8b49950dab0ad87b39eb64126da55d2f406da54e938036caf4941e5d4504"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 152456,
+      "vertices": 7610,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "88e4504ba5700ba4eeae0bdc44ed17a7639b8ba97d2a8f4dce86e1cc9516c516",
+      "repo_file": "assets/nature/khs_13984209350941227523/khs_13984209350941227523_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/khs_13984209350941227523/khs_13984209350941227523_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 566272,
+      "vertices": 9941,
+      "triangles": 16127,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8089f698e033eb8ab290911412a340a406d9282f5cdfa3527907f0d0d84ffff1",
+      "repo_file": "assets/nature/khs_13984209350941227523/khs_13984209350941227523_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/khs_13984209350941227523/khs_13984209350941227523_web.glb"
+    }
+  }
+}

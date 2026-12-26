@@ -1,0 +1,151 @@
+{
+  "asset_id": "khs_13928228084589100102",
+  "name": "Taean Mado Shipwreck No. 1 (Goryeo Cargo Ship)",
+  "name_ko": "태안해저유물 마도1호선 (고려 침몰선)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 태안해저유물 마도1호선 (고려 침몰선) (해양유산 전통선박 / 건조물, ID: 13928228084589100102).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (해양유산 전통선박 · 건조물 · 태안해저유물 마도1호선 (고려 침몰선)).",
+  "category": "vehicle",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "태안해저유물",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084589100102",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084589100102",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 태안해저유물 마도1호선 (고려 침몰선)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084589100102 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 태안해저유물 마도1호선 (고려 침몰선)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084589100102 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 268221,
+    "triangles": 373437,
+    "materials": 10,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.1288,
+        0,
+        -8.4642
+      ],
+      "max": [
+        4.1288,
+        14.2134,
+        8.4642
+      ],
+      "size": [
+        8.2576,
+        14.2134,
+        16.9285
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 645,986,487 B (373,437 tris) -> WEB 5,359,004 B (68,741 tris, meshopt) / VR 1,733,788 B (47,098 tris, 8 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4abdfb76beb447ae72ce5c2d447c7a7153075eaca44a56da0d7d121f4adf6a9f",
+  "downloaded_at": "2026-12-26T02:33:35Z",
+  "verified_at": "2026-12-26T02:33:35Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "해양유산 전통선박",
+    "건조물",
+    "태안해저유물",
+    "13928228084589100102"
+  ],
+  "preview_image": "assets/vehicle/khs_13928228084589100102/preview.png",
+  "turntable_image": "assets/vehicle/khs_13928228084589100102/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 1759896,
+      "vertices": 64228,
+      "triangles": 36204,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e93bd376d72257b6c6f1ae9338811dcc94eb5f6fb51bdae8bc835d908d28b936"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 22312780,
+      "vertices": 135948,
+      "triangles": 138181,
+      "draw_calls": 12,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "4f21d65bfe535eccf67ae8ef6987bba0ccfbbe56803a93b6c204f9aed43043b2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 190663568,
+      "vertices": 268221,
+      "triangles": 373437,
+      "draw_calls": 12,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "0683c9d81b6869e4f0f892aee76aab413c19f39e32bd2202fe590ce960adc4d6"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 645986487,
+      "vertices": 268221,
+      "triangles": 373437,
+      "draw_calls": 12,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "4abdfb76beb447ae72ce5c2d447c7a7153075eaca44a56da0d7d121f4adf6a9f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1733788,
+      "vertices": 75387,
+      "triangles": 47098,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c24c65a8547289f235e84e9ee34c545035574ed816abe9e7870aa2d487601c35",
+      "repo_file": "assets/vehicle/khs_13928228084589100102/khs_13928228084589100102_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/khs_13928228084589100102/khs_13928228084589100102_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 5359004,
+      "vertices": 92603,
+      "triangles": 68741,
+      "draw_calls": 12,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "259b71ff35c4f64fb838b3355f2ded576cd71cf99baad386941980f97730e36e",
+      "repo_file": "assets/vehicle/khs_13928228084589100102/khs_13928228084589100102_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/khs_13928228084589100102/khs_13928228084589100102_web.glb"
+    }
+  }
+}

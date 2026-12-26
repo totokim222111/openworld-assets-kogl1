@@ -1,0 +1,151 @@
+{
+  "asset_id": "khs_13928228086821100405",
+  "name": "Goryeo Celadon Maebyeong Vase with Lotus Design (Treasure No. 1784)",
+  "name_ko": "청자 음각연화절지문 매병 (보물 제1784호) (청자 음각연화절지문 매병 및 죽찰)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 청자 음각연화절지문 매병 (보물 제1784호) (해양유산 전통선박 / 소품, ID: 13928228086821100405).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (해양유산 전통선박 · 소품 · 청자 음각연화절지문 매병 (보물 제1784호)).",
+  "category": "vehicle",
+  "subcategory": "소품",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "청자 음각연화절지문 매병 및 죽찰",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228086821100405",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228086821100405",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 청자 음각연화절지문 매병 (보물 제1784호) (청자 음각연화절지문 매병 및 죽찰)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228086821100405 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 청자 음각연화절지문 매병 (보물 제1784호) (청자 음각연화절지문 매병 및 죽찰)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228086821100405 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 1923,
+    "triangles": 3540,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1216,
+        0,
+        -0.1216
+      ],
+      "max": [
+        0.1216,
+        0.3859,
+        0.1216
+      ],
+      "size": [
+        0.2431,
+        0.3859,
+        0.2431
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,033,187 B (3,540 tris) -> WEB 101,972 B (3,540 tris, meshopt) / VR 80,096 B (3,540 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3eba850c68a4a28139ebf67f6d0afc5d17a22697b902b919173a61cced23ef69",
+  "downloaded_at": "2026-12-26T04:29:15Z",
+  "verified_at": "2026-12-26T04:29:15Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "해양유산 전통선박",
+    "소품",
+    "청자 음각연화절지문 매병 및 죽찰",
+    "13928228086821100405"
+  ],
+  "preview_image": "assets/vehicle/khs_13928228086821100405/preview.png",
+  "turntable_image": "assets/vehicle/khs_13928228086821100405/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15672,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "de9f793364d7bebe991d4595fa14ef811d006e6c9e259a4142c9ff907bf529ca"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 153388,
+      "vertices": 1923,
+      "triangles": 3540,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e500e7770514b4a4a491abc782a28e717a842136f12309c570f55b98c30ac67e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1096924,
+      "vertices": 1923,
+      "triangles": 3540,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3866792a529ba556e6309f264d649ddff272e6ecfa735927c1fcf02e7b28e756"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 4033187,
+      "vertices": 1923,
+      "triangles": 3540,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "3eba850c68a4a28139ebf67f6d0afc5d17a22697b902b919173a61cced23ef69"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 80096,
+      "vertices": 1923,
+      "triangles": 3540,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9381272c9aead04935d47a00fae61f35b5ba5f4ec55d94863459821d8ee938a8",
+      "repo_file": "assets/vehicle/khs_13928228086821100405/khs_13928228086821100405_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/khs_13928228086821100405/khs_13928228086821100405_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 101972,
+      "vertices": 1923,
+      "triangles": 3540,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "dcb69e4098875c21933e2e806a3765c8faf059253cd28ea698d8823064da3453",
+      "repo_file": "assets/vehicle/khs_13928228086821100405/khs_13928228086821100405_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/khs_13928228086821100405/khs_13928228086821100405_web.glb"
+    }
+  }
+}

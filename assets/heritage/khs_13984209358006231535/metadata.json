@@ -1,0 +1,151 @@
+{
+  "asset_id": "khs_13984209358006231535",
+  "name": "Hwangnyongsa Gilt-Bronze Phoenix Padlock",
+  "name_ko": "황룡사지 금동봉황장식 자물쇠",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 황룡사지 금동봉황장식 자물쇠 (신라왕경 / 소품, ID: 13984209358006231535).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 황룡사지 금동봉황장식 자물쇠).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "황룡사지 금동봉황장식자물쇠",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209358006231535",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209358006231535",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 황룡사지 금동봉황장식 자물쇠 (황룡사지 금동봉황장식자물쇠)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209358006231535 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 황룡사지 금동봉황장식 자물쇠 (황룡사지 금동봉황장식자물쇠)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209358006231535 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 363507,
+    "triangles": 720000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0389,
+        0,
+        -0.0162
+      ],
+      "max": [
+        0.0389,
+        0.0533,
+        0.0162
+      ],
+      "size": [
+        0.0777,
+        0.0533,
+        0.0325
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 138,421,267 B (720,000 tris) -> WEB 2,960,976 B (89,998 tris, meshopt) / VR 706,744 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0c6d6475e25f944df2db21b73af5aef7666ab2716d6d630f9e88fe71dc6f06d9",
+  "downloaded_at": "2026-12-26T03:29:59Z",
+  "verified_at": "2026-12-26T03:29:59Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "황룡사지 금동봉황장식자물쇠",
+    "13984209358006231535"
+  ],
+  "preview_image": "assets/heritage/khs_13984209358006231535/preview.png",
+  "turntable_image": "assets/heritage/khs_13984209358006231535/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 260508,
+      "vertices": 7202,
+      "triangles": 14400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2ec43b607ec535d8700aceedf2f950a3e14b5d012e32036a494527c8eba62572"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 18672464,
+      "vertices": 152855,
+      "triangles": 300000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "049d8f7e17ace3a1ecd15d84d17c8bd9a633c87e18fbf2d8549aa0b84d903fd7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 73612128,
+      "vertices": 363507,
+      "triangles": 720000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "32199f4683add79f0f39a222a2f8c1e8fad27768b060bae02d2c626c6e7ecb97"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 138421267,
+      "vertices": 363507,
+      "triangles": 720000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "0c6d6475e25f944df2db21b73af5aef7666ab2716d6d630f9e88fe71dc6f06d9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 706744,
+      "vertices": 18647,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5c31966aadd3a91ecd7412facef88ebef60228f77af871435c3a7610d81e0d1a",
+      "repo_file": "assets/heritage/khs_13984209358006231535/khs_13984209358006231535_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209358006231535/khs_13984209358006231535_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2960976,
+      "vertices": 46870,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "471836212f2f14bdbf91b2d446a2588cbab1a99e53c61eb918abb56a24048974",
+      "repo_file": "assets/heritage/khs_13984209358006231535/khs_13984209358006231535_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209358006231535/khs_13984209358006231535_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "khs_13928228084143100042",
+  "name": "Seoul Gyedong Baeryeom Traditional Hanok (Inner Quarters)",
+  "name_ko": "서울 계동 배렴 가옥 안채",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 서울 계동 배렴 가옥 안채 (조선시대 생활문화 / 건조물, ID: 13928228084143100042).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 생활문화 · 건조물 · 서울 계동 배렴 가옥 안채).",
+  "category": "vehicle",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "서울 계동 배렴 가옥",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084143100042",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084143100042",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 서울 계동 배렴 가옥 안채'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084143100042 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 서울 계동 배렴 가옥 안채'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084143100042 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 143126,
+    "triangles": 120164,
+    "materials": 16,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -6.5876,
+        0,
+        -5.5714
+      ],
+      "max": [
+        6.5876,
+        5.1551,
+        5.5714
+      ],
+      "size": [
+        13.1751,
+        5.1551,
+        11.1428
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 479,755,210 B (120,164 tris) -> WEB 9,339,984 B (52,746 tris, meshopt) / VR 3,036,220 B (51,007 tris, 16 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e95b96f79b6c26c451d71eccf6620fd44c46407091e178d2ce3cd1c2b31de3e3",
+  "downloaded_at": "2026-12-26T03:32:40Z",
+  "verified_at": "2026-12-26T03:32:40Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 생활문화",
+    "건조물",
+    "서울 계동 배렴 가옥",
+    "13928228084143100042"
+  ],
+  "preview_image": "assets/vehicle/khs_13928228084143100042/preview.png",
+  "turntable_image": "assets/vehicle/khs_13928228084143100042/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 2346072,
+      "vertices": 76176,
+      "triangles": 43053,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9452d0a14c822427d814d05feaca57df3dc80117e5ea2104f14f14ced60a1920"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 23345868,
+      "vertices": 113056,
+      "triangles": 97538,
+      "draw_calls": 70,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "040ed7e149d174b89470d9dfc0e6d019ce3d95f7153a2aa4d8643d380469a842"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 169555236,
+      "vertices": 113056,
+      "triangles": 97538,
+      "draw_calls": 70,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "5f3c14714d041bab15c23798329744d30c9d0d5220bc3d6cb74f4aceb62779cf"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 479755210,
+      "vertices": 143126,
+      "triangles": 120164,
+      "draw_calls": 107,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "e95b96f79b6c26c451d71eccf6620fd44c46407091e178d2ce3cd1c2b31de3e3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3036220,
+      "vertices": 90822,
+      "triangles": 51007,
+      "draw_calls": 16,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0be2fe058a1426eb0a04a8174de62368e7f3a9e41d1fd6333005a5afd70932fc",
+      "repo_file": "assets/vehicle/khs_13928228084143100042/khs_13928228084143100042_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/khs_13928228084143100042/khs_13928228084143100042_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 9339984,
+      "vertices": 80944,
+      "triangles": 52746,
+      "draw_calls": 70,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "089e3a9003d9f9f502d10926c4615a6389bb4d27fc453484489cc588c99fe609",
+      "repo_file": "assets/vehicle/khs_13928228084143100042/khs_13928228084143100042_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/khs_13928228084143100042/khs_13928228084143100042_web.glb"
+    }
+  }
+}

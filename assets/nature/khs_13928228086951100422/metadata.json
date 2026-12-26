@@ -1,0 +1,149 @@
+{
+  "asset_id": "khs_13928228086951100422",
+  "name": "Mudeungsan Columnar Basalt Joints (Natural Monument)",
+  "name_ko": "무등산 주상절리대 (천연기념물 제465호)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 무등산 주상절리대 (천연기념물 제465호) (우리나라 자연유산 / 지구과학 기념물, ID: 13928228086951100422).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (우리나라 자연유산 · 지구과학 기념물 · 무등산 주상절리대 (천연기념물 제465호)).",
+  "category": "nature",
+  "subcategory": "지구과학 기념물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "무등산 주상절리대",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228086951100422",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228086951100422",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 무등산 주상절리대 (천연기념물 제465호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228086951100422 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 무등산 주상절리대 (천연기념물 제465호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228086951100422 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 964368,
+    "triangles": 359998,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -48.6657,
+        0,
+        -26.2789
+      ],
+      "max": [
+        48.6657,
+        30.2458,
+        26.2789
+      ],
+      "size": [
+        97.3314,
+        30.2458,
+        52.5577
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 70.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 197,049,219 B (359,998 tris) -> WEB 12,014,416 B (354,582 tris, meshopt) / VR 11,846,568 B (354,582 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7fba0f4259d3e05c776132fcc0b7b1f2a5de17bb2bd73bb7e72fc7466dae2904",
+  "downloaded_at": "2026-12-26T03:37:54Z",
+  "verified_at": "2026-12-26T03:37:54Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "우리나라 자연유산",
+    "지구과학 기념물",
+    "무등산 주상절리대",
+    "13928228086951100422"
+  ],
+  "preview_image": "assets/nature/khs_13928228086951100422/preview.png",
+  "turntable_image": "assets/nature/khs_13928228086951100422/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 26917444,
+      "vertices": 944684,
+      "triangles": 353652,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2c0f470bf5afd3f0781b7b8bba738eca62986f3434b942a37aeb6f9dd696f9db"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 35964952,
+      "vertices": 956141,
+      "triangles": 354582,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f050d25a02f500ff0f3cbb68f1908e996295e40fb9a59f1e3cbc6d5dc0f68b3f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 65359168,
+      "vertices": 964368,
+      "triangles": 359998,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "5c05d617d46af7a39f1e83d757c005343e71d722acfca959ff995a9afeb9877a"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 197049219,
+      "vertices": 964368,
+      "triangles": 359998,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "7fba0f4259d3e05c776132fcc0b7b1f2a5de17bb2bd73bb7e72fc7466dae2904"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 11846568,
+      "vertices": 956141,
+      "triangles": 354582,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b60d77dafbe6cadd45306f33b4d7fff47a885c0ee8f353e5542eb371e43fa552",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13928228086951100422_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 12014416,
+      "vertices": 956141,
+      "triangles": 354582,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ee868dac97e6da6f58ba547002e68fa558b2ef9189d8c355f744e8ce16402ccd",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13928228086951100422_web.glb"
+    }
+  }
+}

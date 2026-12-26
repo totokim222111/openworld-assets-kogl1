@@ -1,0 +1,150 @@
+{
+  "asset_id": "khs_13984857819976004364",
+  "name": "Gyeongju Sacheonwangsa Five-Story Wooden Pagoda (Silla Capital)",
+  "name_ko": "경주 사천왕사지 목탑 (신라왕경) (경주 사천왕사지(목탑))",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경주 사천왕사지 목탑 (신라왕경) (신라왕경 / 건조물, ID: 13984857819976004364).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 건조물 · 경주 사천왕사지 목탑 (신라왕경)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "경주 사천왕사지(목탑)",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857819976004364",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857819976004364",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 사천왕사지 목탑 (신라왕경) (경주 사천왕사지(목탑))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857819976004364 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 사천왕사지 목탑 (신라왕경) (경주 사천왕사지(목탑))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857819976004364 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 621490,
+    "triangles": 391312,
+    "materials": 18,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -7.165,
+        0,
+        -7.165
+      ],
+      "max": [
+        7.165,
+        29.7001,
+        7.165
+      ],
+      "size": [
+        14.33,
+        29.7001,
+        14.33
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,105,057,291 B (391,312 tris) -> WEB 18,321,708 B (186,365 tris, meshopt) / VR 8,268,008 B (182,446 tris, 18 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fc209b8d61a49ab715f590a523ea476aeab5a1d9fe0fa9579b1f35431fb50a52",
+  "downloaded_at": "2026-12-26T04:22:42Z",
+  "verified_at": "2026-12-26T04:22:42Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "건조물",
+    "경주 사천왕사지(목탑)",
+    "13984857819976004364"
+  ],
+  "preview_image": "assets/heritage/khs_13984857819976004364/preview.png",
+  "turntable_image": "assets/heritage/khs_13984857819976004364/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10217032,
+      "vertices": 350233,
+      "triangles": 150853,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6b8373f2433a9abe54dccfa076937e2735c9d9ab48253619a5328be1be7a9170"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 33029616,
+      "vertices": 532916,
+      "triangles": 308170,
+      "draw_calls": 25,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c65e3c726aa81d6553c1dca56865d925568f5dfe946b5624bdc59eaa35c01aaf"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 172546196,
+      "vertices": 621490,
+      "triangles": 391312,
+      "draw_calls": 25,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a91ac4b6770197e52e8c4c46e2f5a7f8befc36941b619c05956513b2fcb60e9f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1105057291,
+      "vertices": 621490,
+      "triangles": 391312,
+      "draw_calls": 25,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "fc209b8d61a49ab715f590a523ea476aeab5a1d9fe0fa9579b1f35431fb50a52"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 8268008,
+      "vertices": 411607,
+      "triangles": 182446,
+      "draw_calls": 18,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a1039230f4753ca5b93920def95a091582518758e9404e73e244d841ac8551c6",
+      "repo_file": "assets/heritage/khs_13984857819976004364/khs_13984857819976004364_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857819976004364/khs_13984857819976004364_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 18321708,
+      "vertices": 415652,
+      "triangles": 186365,
+      "draw_calls": 25,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "c3529ab346808c506d41470c03567d99ed058e7997794d413580b63e188422a8",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13984857819976004364_web.glb"
+    }
+  }
+}

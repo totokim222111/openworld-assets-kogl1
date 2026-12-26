@@ -129,9 +129,7 @@
       "draw_calls": 13,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "ed11177d31b0418a44293c2edfc13e989ce9096e015c8beea8953a5a4de0d3ba",
-      "repo_file": "assets/heritage/kr_culture_00015490/kr_culture_00015490_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/kr_culture_00015490/kr_culture_00015490_vr.glb"
+      "checksum": "ed11177d31b0418a44293c2edfc13e989ce9096e015c8beea8953a5a4de0d3ba"
     },
     "WEB": {
       "format": "GLB",

@@ -1,0 +1,151 @@
+{
+  "asset_id": "khs_13984857852864015584",
+  "name": "Cheomseongdae Observatory (National Treasure No. 31)",
+  "name_ko": "첨성대 (국보 제31호)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 첨성대 (국보 제31호) (신라왕경 / 소품, ID: 13984857852864015584).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 첨성대 (국보 제31호)).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "첨성대",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857852864015584",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857852864015584",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 첨성대 (국보 제31호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857852864015584 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 첨성대 (국보 제31호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857852864015584 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 54595,
+    "triangles": 101803,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.9102,
+        0,
+        -2.9186
+      ],
+      "max": [
+        2.9102,
+        10.0181,
+        2.9186
+      ],
+      "size": [
+        5.8204,
+        10.0181,
+        5.8371
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,063,295,768 B (101,803 tris) -> WEB 1,634,284 B (89,995 tris, meshopt) / VR 1,029,112 B (34,986 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3cd05aeed0f477e76d7a7cb20c6605ef02647407ee62e50dcfa253655e95aaa1",
+  "downloaded_at": "2026-12-26T04:15:57Z",
+  "verified_at": "2026-12-26T04:15:57Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "첨성대",
+    "13984857852864015584"
+  ],
+  "preview_image": "assets/heritage/khs_13984857852864015584/preview.png",
+  "turntable_image": "assets/heritage/khs_13984857852864015584/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 52720,
+      "vertices": 1638,
+      "triangles": 2033,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4c453f5ae7aa8199350916511c3476f3843238afaa2a9aee8114ed6646637337"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3242416,
+      "vertices": 54595,
+      "triangles": 101803,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e2b3b34adfd1ad59ca9e53bfc0555d8c45f85fed89774d4c967b11e382ccda35"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 8075460,
+      "vertices": 54595,
+      "triangles": 101803,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ee338aa544a5d9fc9e04519bcb07ae7aa30d0cb02891b78fc1bfdc5e3d121a39"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1063295768,
+      "vertices": 54595,
+      "triangles": 101803,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "3cd05aeed0f477e76d7a7cb20c6605ef02647407ee62e50dcfa253655e95aaa1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1029112,
+      "vertices": 20105,
+      "triangles": 34986,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "aad7bab110148db516ded0c8d6917535b6654cc0ee33bc89b8fc87fdf5ce6979",
+      "repo_file": "assets/heritage/khs_13984857852864015584/khs_13984857852864015584_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857852864015584/khs_13984857852864015584_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1634284,
+      "vertices": 48595,
+      "triangles": 89995,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2bfd4b07fc5cb9dba2ffcc76f639483a6940bf2a8f6a17b873558f155607e319",
+      "repo_file": "assets/heritage/khs_13984857852864015584/khs_13984857852864015584_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857852864015584/khs_13984857852864015584_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "khs_13984209341976222632",
+  "name": "Hwangnyongsa Temple Roof Ridge Finial (Chimi)",
+  "name_ko": "황룡사지 발굴 치미",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 황룡사지 발굴 치미 (신라왕경 / 소품, ID: 13984209341976222632).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 황룡사지 발굴 치미).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "황룡사지 발굴 치미",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209341976222632",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209341976222632",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 황룡사지 발굴 치미'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209341976222632 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 황룡사지 발굴 치미'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209341976222632 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 17538,
+    "triangles": 33260,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5512,
+        0,
+        -0.7137
+      ],
+      "max": [
+        0.5512,
+        1.8764,
+        0.7137
+      ],
+      "size": [
+        1.1024,
+        1.8764,
+        1.4275
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 356,449,480 B (33,260 tris) -> WEB 867,852 B (33,260 tris, meshopt) / VR 760,300 B (33,260 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "25b1229cce954605dac0ef569164426bbe33ab940e246b88874c7fe3ef544ced",
+  "downloaded_at": "2026-12-26T02:48:50Z",
+  "verified_at": "2026-12-26T02:48:50Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "황룡사지 발굴 치미",
+    "13984209341976222632"
+  ],
+  "preview_image": "assets/heritage/khs_13984209341976222632/preview.png",
+  "turntable_image": "assets/heritage/khs_13984209341976222632/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28264,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "484182653169358d6491e51c4f2e6b02fd4375a2345afc40bb5b5a84baa7bfb2"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1421568,
+      "vertices": 17538,
+      "triangles": 33260,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "201deb6b681654f2b3a2c16c5da70b5eeac94ecfd0237102df93acb1c132687b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4791784,
+      "vertices": 17538,
+      "triangles": 33260,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9348ad678516d09c0ad65f48ef0818b3b36141f1ec54eccee4cad7a33c3b1c78"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 356449480,
+      "vertices": 17538,
+      "triangles": 33260,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "25b1229cce954605dac0ef569164426bbe33ab940e246b88874c7fe3ef544ced"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 760300,
+      "vertices": 17538,
+      "triangles": 33260,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8e9b54374a248bdb5f14366161980586d8c5e7655bf109ad5e98b0d3aa3098b2",
+      "repo_file": "assets/heritage/khs_13984209341976222632/khs_13984209341976222632_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209341976222632/khs_13984209341976222632_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 867852,
+      "vertices": 17538,
+      "triangles": 33260,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c1fce03b1d996e919d4be1b098cac149350d36c1ee6a7cceb2608dc34abe2fe8",
+      "repo_file": "assets/heritage/khs_13984209341976222632/khs_13984209341976222632_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209341976222632/khs_13984209341976222632_web.glb"
+    }
+  }
+}

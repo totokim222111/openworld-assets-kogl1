@@ -1,0 +1,149 @@
+{
+  "asset_id": "khs_13984207342002069923",
+  "name": "Gyeongbokgung Sujeongjeon Royal Hall (Treasure No. 1760)",
+  "name_ko": "경복궁 수정전 (보물)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경복궁 수정전 (보물) (조선시대 궁궐문화 / 건조물, ID: 13984207342002069923).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 궁궐문화 · 건조물 · 경복궁 수정전 (보물)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "경복궁 수정전",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207342002069923",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207342002069923",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 수정전 (보물)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207342002069923 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 수정전 (보물)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207342002069923 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 1023963,
+    "triangles": 354985,
+    "materials": 54,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -14.9238,
+        0,
+        -16.6362
+      ],
+      "max": [
+        14.9238,
+        14.2349,
+        16.6362
+      ],
+      "size": [
+        29.8476,
+        14.2349,
+        33.2723
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 600,543,066 B (354,985 tris) -> WEB 48,994,760 B (347,767 tris, meshopt) / VR 19,243,620 B (347,767 tris, 54 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "491d5f17aff976d3a29f342d507fee0bb15a7fcb89e483c126486ec531fb24dc",
+  "downloaded_at": "2026-12-26T03:57:09Z",
+  "verified_at": "2026-12-26T03:57:09Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 궁궐문화",
+    "건조물",
+    "경복궁 수정전",
+    "13984207342002069923"
+  ],
+  "preview_image": "assets/heritage/khs_13984207342002069923/preview.png",
+  "turntable_image": "assets/heritage/khs_13984207342002069923/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28077844,
+      "vertices": 996806,
+      "triangles": 346106,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "195a3bcb9611f69b9abf58305ffe7cd42c85eede264871892eac98ab5aecba86"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 73128060,
+      "vertices": 1011581,
+      "triangles": 350721,
+      "draw_calls": 54,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c23403b82976394348cfaf2435961b2e670eeb7a44c06383e98cb2487ccc13c3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 401644924,
+      "vertices": 1023963,
+      "triangles": 354985,
+      "draw_calls": 54,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d1410bb66d972918f2547f59ce755b09a808ef06e08722dc42044c58c4b17053"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 600543066,
+      "vertices": 1023963,
+      "triangles": 354985,
+      "draw_calls": 54,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "491d5f17aff976d3a29f342d507fee0bb15a7fcb89e483c126486ec531fb24dc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 19243620,
+      "vertices": 1002719,
+      "triangles": 347767,
+      "draw_calls": 54,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "79ca80c6a6241af914880961a211c2dff39e0b2cd04c9969a7e62a254f575eb2",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13984207342002069923_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 48994760,
+      "vertices": 1002719,
+      "triangles": 347767,
+      "draw_calls": 54,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "4b4f06819a5d7e04782c44a8e090228ee1b2c5d48e9496ede47311002e996a43",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13984207342002069923_web.glb"
+    }
+  }
+}

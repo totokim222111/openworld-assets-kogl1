@@ -1,0 +1,150 @@
+{
+  "asset_id": "khs_13984206767862012236",
+  "name": "Namhansanseong Jisudang Pond Pavilion (UNESCO)",
+  "name_ko": "남한산성 지수당",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 남한산성 지수당 (조선시대 정치국방 / 건조물, ID: 13984206767862012236).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 정치국방 · 건조물 · 남한산성 지수당).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "지수당",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206767862012236",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206767862012236",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 남한산성 지수당'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206767862012236 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 남한산성 지수당'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206767862012236 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 56673,
+    "triangles": 46786,
+    "materials": 15,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -5.3124,
+        0,
+        -5.0158
+      ],
+      "max": [
+        5.3124,
+        7.5993,
+        5.0158
+      ],
+      "size": [
+        10.6248,
+        7.5993,
+        10.0315
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 70.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 159,608,189 B (46,786 tris) -> WEB 16,637,600 B (46,786 tris, meshopt) / VR 5,346,452 B (79,020 tris, 15 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "341226b8716048b136d8996a15a1fe53dc5561088e2aa1869d68d691a3ed3812",
+  "downloaded_at": "2026-12-26T03:25:42Z",
+  "verified_at": "2026-12-26T03:25:42Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 정치국방",
+    "건조물",
+    "지수당",
+    "13984206767862012236"
+  ],
+  "preview_image": "assets/heritage/khs_13984206767862012236/preview.png",
+  "turntable_image": "assets/heritage/khs_13984206767862012236/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 1244184,
+      "vertices": 45714,
+      "triangles": 24306,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dd1a666ce695109f9900ac61df4e8f7b54a6347fef9264fb6fc0bada0f66bbd0"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 18075724,
+      "vertices": 56673,
+      "triangles": 46786,
+      "draw_calls": 37,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "5fc169ffcd55f653bb1f24f21ec960fe4efe747d920046a9f0fb5642a5e49c18"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 126122096,
+      "vertices": 56673,
+      "triangles": 46786,
+      "draw_calls": 37,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "2b206b4ce86cc674c294e37813b3e3b0bd1a8ae4bc1ba27e4c9d4527b3f4f589"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 159608189,
+      "vertices": 56673,
+      "triangles": 46786,
+      "draw_calls": 37,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "341226b8716048b136d8996a15a1fe53dc5561088e2aa1869d68d691a3ed3812"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 5346452,
+      "vertices": 101036,
+      "triangles": 79020,
+      "draw_calls": 15,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "31d8a1f6f489f5bf14da0b2d72c484403a049ababbe8819a285daca853c4ec04",
+      "repo_file": "assets/heritage/khs_13984206767862012236/khs_13984206767862012236_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984206767862012236/khs_13984206767862012236_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 16637600,
+      "vertices": 56673,
+      "triangles": 46786,
+      "draw_calls": 37,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "1d795192ee9b5d114f6a5dd0617c549680da64d1b66719aec55b0b2b3de0ebdc",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13984206767862012236_web.glb"
+    }
+  }
+}

@@ -127,9 +127,7 @@
       "draw_calls": 30,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "ab70a45afcfa1c14ea3282216b4ea85cf4fde99df9e0e16a3e12fc8f25411051",
-      "repo_file": "assets/heritage/kr_dgk_15157602/kr_dgk_15157602_vr.glb",
-      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/kr_dgk_15157602/kr_dgk_15157602_vr.glb"
+      "checksum": "ab70a45afcfa1c14ea3282216b4ea85cf4fde99df9e0e16a3e12fc8f25411051"
     },
     "WEB": {
       "format": "GLB",

@@ -1,0 +1,151 @@
+{
+  "asset_id": "khs_13930303291473017520",
+  "name": "Korean Jewel Beetle Chrysochroa fulgidissima (Natural Monument)",
+  "name_ko": "천연기념물 비단벌레",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 천연기념물 비단벌레 (우리나라 자연유산 / 생물과학 기념물, ID: 13930303291473017520).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (우리나라 자연유산 · 생물과학 기념물 · 천연기념물 비단벌레).",
+  "category": "nature",
+  "subcategory": "생물과학 기념물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "비단벌레",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930303291473017520",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930303291473017520",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 천연기념물 비단벌레'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930303291473017520 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 천연기념물 비단벌레'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930303291473017520 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 37762,
+    "triangles": 63504,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -13.2064,
+        0,
+        -2.6618
+      ],
+      "max": [
+        13.2064,
+        20.6953,
+        2.6618
+      ],
+      "size": [
+        26.4128,
+        20.6953,
+        5.3236
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 58,182,704 B (63,504 tris) -> WEB 737,156 B (34,999 tris, meshopt) / VR 286,580 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c730df56dae57b3ea9ec6fb6d6d764cd4ac4901095da5976ab814deef9f23cd8",
+  "downloaded_at": "2026-12-26T03:43:13Z",
+  "verified_at": "2026-12-26T03:43:13Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "우리나라 자연유산",
+    "생물과학 기념물",
+    "비단벌레",
+    "13930303291473017520"
+  ],
+  "preview_image": "assets/nature/khs_13930303291473017520/preview.png",
+  "turntable_image": "assets/nature/khs_13930303291473017520/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 26348,
+      "vertices": 743,
+      "triangles": 1233,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e3c1f43444c8af38545600713741fe6622eb7ff26adf46cd42158fb85873129d"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3356704,
+      "vertices": 37762,
+      "triangles": 63504,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5a8d3fa8e05a54180fc111c1fb9f893f17450e71c5ec68b7be4d7c6525756c86"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 44401268,
+      "vertices": 37762,
+      "triangles": 63504,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "9dce7a38012df04cb233da65eee67f43b6e3447f5ecde2a5c2f51ae4abb11c5a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 58182704,
+      "vertices": 37762,
+      "triangles": 63504,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "c730df56dae57b3ea9ec6fb6d6d764cd4ac4901095da5976ab814deef9f23cd8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 286580,
+      "vertices": 8647,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c49683f0bebcd20a829b1b6d2a48585591aed156ef1c172014b476edfade0799",
+      "repo_file": "assets/nature/khs_13930303291473017520/khs_13930303291473017520_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/khs_13930303291473017520/khs_13930303291473017520_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 737156,
+      "vertices": 22127,
+      "triangles": 34999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "39b5d54e9ae7721db76332b3e713cf78c6fe517f971f7f11aeff52add14c29e1",
+      "repo_file": "assets/nature/khs_13930303291473017520/khs_13930303291473017520_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/khs_13930303291473017520/khs_13930303291473017520_web.glb"
+    }
+  }
+}

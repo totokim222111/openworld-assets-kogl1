@@ -1,0 +1,151 @@
+{
+  "asset_id": "khs_13999892018232193366",
+  "name": "Jeju Yongmeori Coast Volcanic Tuff Cliff (Natural Monument)",
+  "name_ko": "제주 사계리 용머리 화산쇄설층 절벽 (천연기념물)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 제주 사계리 용머리 화산쇄설층 절벽 (천연기념물) (우리나라 자연유산 / 지구과학 기념물, ID: 13999892018232193366).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (우리나라 자연유산 · 지구과학 기념물 · 제주 사계리 용머리 화산쇄설층 절벽 (천연기념물)).",
+  "category": "nature",
+  "subcategory": "지구과학 기념물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "제주 사계리 용머리 화산쇄설층",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999892018232193366",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999892018232193366",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 제주 사계리 용머리 화산쇄설층 절벽 (천연기념물)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999892018232193366 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 제주 사계리 용머리 화산쇄설층 절벽 (천연기념물)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999892018232193366 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 327115,
+    "triangles": 360000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -24.5081,
+        0,
+        -23.5581
+      ],
+      "max": [
+        24.5081,
+        45.6807,
+        23.5581
+      ],
+      "size": [
+        49.0163,
+        45.6807,
+        47.1162
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 464,965,877 B (360,000 tris) -> WEB 2,054,976 B (83,278 tris, meshopt) / VR 1,775,084 B (83,317 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bb56e3b37e4068de47d87d908c35b8e5b18964f0a982872760681bc10f75c74c",
+  "downloaded_at": "2026-12-26T04:31:01Z",
+  "verified_at": "2026-12-26T04:31:01Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "우리나라 자연유산",
+    "지구과학 기념물",
+    "제주 사계리 용머리 화산쇄설층",
+    "13999892018232193366"
+  ],
+  "preview_image": "assets/nature/khs_13999892018232193366/preview.png",
+  "turntable_image": "assets/nature/khs_13999892018232193366/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 133924,
+      "vertices": 3732,
+      "triangles": 7199,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "17c6b0c01b8b142912ecba6e59c86dd3530297d1c93cdd020963fc9d8513331d"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6891804,
+      "vertices": 133235,
+      "triangles": 99996,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8487e0bebcff6c680ad1f8575c6a84c235c7f37fcc115b377eff82fafd8ae580"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 28676756,
+      "vertices": 327115,
+      "triangles": 360000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "60963a09be59df2497dc932ad0feb7218f08bb71997f3e87659703eb3dff147f"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 464965877,
+      "vertices": 327115,
+      "triangles": 360000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "bb56e3b37e4068de47d87d908c35b8e5b18964f0a982872760681bc10f75c74c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1775084,
+      "vertices": 117453,
+      "triangles": 83317,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d26da84438e6f360fd4c616eeb727ab5a471eba4bdc01ba57f6f9f1ab2993f26",
+      "repo_file": "assets/nature/khs_13999892018232193366/khs_13999892018232193366_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/khs_13999892018232193366/khs_13999892018232193366_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2054976,
+      "vertices": 117425,
+      "triangles": 83278,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2ca3671fd9be9996ec60bc70ae466f5059783477bc6ee964982221a21b151d64",
+      "repo_file": "assets/nature/khs_13999892018232193366/khs_13999892018232193366_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/khs_13999892018232193366/khs_13999892018232193366_web.glb"
+    }
+  }
+}

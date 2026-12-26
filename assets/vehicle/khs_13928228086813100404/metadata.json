@@ -1,0 +1,151 @@
+{
+  "asset_id": "khs_13928228086813100404",
+  "name": "Goryeo Celadon Incense Burner with Lion-Shaped Lid",
+  "name_ko": "청자 사자형뚜껑 향로 (보물)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 청자 사자형뚜껑 향로 (보물) (해양유산 전통선박 / 소품, ID: 13928228086813100404).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (해양유산 전통선박 · 소품 · 청자 사자형뚜껑 향로 (보물)).",
+  "category": "vehicle",
+  "subcategory": "소품",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "청자 사자형뚜껑 향로",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228086813100404",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228086813100404",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 청자 사자형뚜껑 향로 (보물)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228086813100404 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 청자 사자형뚜껑 향로 (보물)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228086813100404 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 44290,
+    "triangles": 81774,
+    "materials": 2,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1492,
+        0,
+        -0.1229
+      ],
+      "max": [
+        0.1492,
+        0.4336,
+        0.1229
+      ],
+      "size": [
+        0.2984,
+        0.4336,
+        0.2458
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,758,230 B (81,774 tris) -> WEB 481,164 B (44,998 tris, meshopt) / VR 237,032 B (17,997 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "333483ed05293597522bbf9221b503958433488ba6d868babab02c54b1369850",
+  "downloaded_at": "2026-12-26T02:33:45Z",
+  "verified_at": "2026-12-26T02:33:45Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "해양유산 전통선박",
+    "소품",
+    "청자 사자형뚜껑 향로",
+    "13928228086813100404"
+  ],
+  "preview_image": "assets/vehicle/khs_13928228086813100404/preview.png",
+  "turntable_image": "assets/vehicle/khs_13928228086813100404/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 30544,
+      "vertices": 814,
+      "triangles": 1632,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c06fb11141447b9f6da6d8aa5bf4613b2cd79bb97803707f7b8426f5ad88ebf4"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1998420,
+      "vertices": 44290,
+      "triangles": 81774,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "871a696ac81dd61d3ceadd309865ce0ade8d13db07a48230a7c15a55f521e3fd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5255856,
+      "vertices": 44290,
+      "triangles": 81774,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b3ae479222ac8cad714d190f903f49087ef4c2111876c740f2828ac0b5478a19"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 9758230,
+      "vertices": 44290,
+      "triangles": 81774,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "333483ed05293597522bbf9221b503958433488ba6d868babab02c54b1369850"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 237032,
+      "vertices": 10782,
+      "triangles": 17997,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e1dbb539ba0e8437e60fa793ef6e8a9b516d8c0b44f5d32325bb0d0a5ef1269a",
+      "repo_file": "assets/vehicle/khs_13928228086813100404/khs_13928228086813100404_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/khs_13928228086813100404/khs_13928228086813100404_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 481164,
+      "vertices": 25388,
+      "triangles": 44998,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "11e8fb1575881937516dde2a1463729b9ebf5bb272dcb318598c48e49d6a5516",
+      "repo_file": "assets/vehicle/khs_13928228086813100404/khs_13928228086813100404_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/khs_13928228086813100404/khs_13928228086813100404_web.glb"
+    }
+  }
+}

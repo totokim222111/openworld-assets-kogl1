@@ -1,0 +1,151 @@
+{
+  "asset_id": "khs_13984209342670223083",
+  "name": "Gilt-Bronze Pensive Bodhisattva (National Treasure No. 83)",
+  "name_ko": "금동반가사유상 (국보 제83호)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 금동반가사유상 (국보 제83호) (신라왕경 / 소품, ID: 13984209342670223083).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 금동반가사유상 (국보 제83호)).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "금동반가사유상",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209342670223083",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209342670223083",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동반가사유상 (국보 제83호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209342670223083 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동반가사유상 (국보 제83호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209342670223083 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 19805,
+    "triangles": 36376,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2043,
+        0,
+        -0.2321
+      ],
+      "max": [
+        0.2043,
+        0.9016,
+        0.2321
+      ],
+      "size": [
+        0.4086,
+        0.9016,
+        0.4641
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,509,869,892 B (36,376 tris) -> WEB 669,524 B (36,376 tris, meshopt) / VR 571,964 B (34,556 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "949b6eaf0ec323cc749dbe42ff38fc16afaf0048610f3c3a6425ddf7a88086ab",
+  "downloaded_at": "2026-12-26T03:29:28Z",
+  "verified_at": "2026-12-26T03:29:28Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "금동반가사유상",
+    "13984209342670223083"
+  ],
+  "preview_image": "assets/heritage/khs_13984209342670223083/preview.png",
+  "turntable_image": "assets/heritage/khs_13984209342670223083/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28844,
+      "vertices": 776,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "674bfd5c00b9097120f10060e05849518304d8cc5b2dd7e37993f3e797ae27f9"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1217224,
+      "vertices": 19805,
+      "triangles": 36376,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3f1301afabe34254972cfbdca8703867f9cbf79e3b2399ed9c578603e05a743c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4804948,
+      "vertices": 19805,
+      "triangles": 36376,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "32be21bd74a77686e46370970e7252a2985ef6491d818ac290b3382e882740b7"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1509869892,
+      "vertices": 19805,
+      "triangles": 36376,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "949b6eaf0ec323cc749dbe42ff38fc16afaf0048610f3c3a6425ddf7a88086ab"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 571964,
+      "vertices": 18821,
+      "triangles": 34556,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "68576c5210d5a24af058ac2ce9189efbb1640955bda4ef694ba26403250bf443",
+      "repo_file": "assets/heritage/khs_13984209342670223083/khs_13984209342670223083_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209342670223083/khs_13984209342670223083_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 669524,
+      "vertices": 19805,
+      "triangles": 36376,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "42ec5a85d82c184486f3602ac073f201ef1505e00513754f96b92abba7a132f1",
+      "repo_file": "assets/heritage/khs_13984209342670223083/khs_13984209342670223083_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209342670223083/khs_13984209342670223083_web.glb"
+    }
+  }
+}

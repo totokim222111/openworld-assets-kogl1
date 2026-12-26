@@ -1,0 +1,151 @@
+{
+  "asset_id": "khs_13930304035303019075",
+  "name": "Namhae Gacheon Coastal Terraced Rice Paddies (Scenic Site No. 15)",
+  "name_ko": "남해 가천마을 다랑이 논 (명승 제15호)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 남해 가천마을 다랑이 논 (명승 제15호) (우리나라 자연유산 / 자연유산, ID: 13930304035303019075).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (우리나라 자연유산 · 자연유산 · 남해 가천마을 다랑이 논 (명승 제15호)).",
+  "category": "nature",
+  "subcategory": "자연유산",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "남해 가천마을 다랑이 논",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930304035303019075",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930304035303019075",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 남해 가천마을 다랑이 논 (명승 제15호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930304035303019075 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 남해 가천마을 다랑이 논 (명승 제15호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930304035303019075 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 364351,
+    "triangles": 359973,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -68.8652,
+        0,
+        -23.7272
+      ],
+      "max": [
+        68.8652,
+        128.9088,
+        23.7272
+      ],
+      "size": [
+        137.7305,
+        128.9088,
+        47.4545
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 86.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 143,718,475 B (359,973 tris) -> WEB 2,705,320 B (108,544 tris, meshopt) / VR 2,440,612 B (108,560 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3fd0a35062b4f2d32f022e7f548b37559cb7bdee8e2b335071e9b123e2dd4e52",
+  "downloaded_at": "2026-12-26T04:19:34Z",
+  "verified_at": "2026-12-26T04:19:34Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "우리나라 자연유산",
+    "자연유산",
+    "남해 가천마을 다랑이 논",
+    "13930304035303019075"
+  ],
+  "preview_image": "assets/nature/khs_13930304035303019075/preview.png",
+  "turntable_image": "assets/nature/khs_13930304035303019075/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 135068,
+      "vertices": 3794,
+      "triangles": 7137,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ab721b3dd426eaa993f2e59c9c7d3decb0f6de1702d99f8d5915e3a418a01420"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7926276,
+      "vertices": 168097,
+      "triangles": 108546,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d964a14061573611823c3faeff37c25540493a8ea977256d48adf4682acf50db"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 17039224,
+      "vertices": 364351,
+      "triangles": 359973,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b3075f0a07269229c62842165476f92bb963e3e99a4874725aa3f30cb74c27ce"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 143718475,
+      "vertices": 364351,
+      "triangles": 359973,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "3fd0a35062b4f2d32f022e7f548b37559cb7bdee8e2b335071e9b123e2dd4e52"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2440612,
+      "vertices": 168101,
+      "triangles": 108560,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7ca37633664ac16034e13dc1c46da29caf60287beaa2f51230d7b0c450497b01",
+      "repo_file": "assets/nature/khs_13930304035303019075/khs_13930304035303019075_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/khs_13930304035303019075/khs_13930304035303019075_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2705320,
+      "vertices": 168086,
+      "triangles": 108544,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9d8eb0212aacdaf89c20e85f68024f2ab1b9c4dbf26d6d0757886679fd829d8f",
+      "repo_file": "assets/nature/khs_13930304035303019075/khs_13930304035303019075_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/khs_13930304035303019075/khs_13930304035303019075_web.glb"
+    }
+  }
+}

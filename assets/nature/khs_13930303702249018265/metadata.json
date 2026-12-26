@@ -1,0 +1,151 @@
+{
+  "asset_id": "khs_13930303702249018265",
+  "name": "Jeju Seogwipo Sanbangsan Volcanic Lava Dome (Scenic Site)",
+  "name_ko": "제주 서귀포 산방산 (명승)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 제주 서귀포 산방산 (명승) (우리나라 자연유산 / 자연유산, ID: 13930303702249018265).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (우리나라 자연유산 · 자연유산 · 제주 서귀포 산방산 (명승)).",
+  "category": "nature",
+  "subcategory": "자연유산",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "제주 서귀포 산방산",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930303702249018265",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930303702249018265",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 제주 서귀포 산방산 (명승)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930303702249018265 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 제주 서귀포 산방산 (명승)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930303702249018265 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 390008,
+    "triangles": 359721,
+    "materials": 1,
+    "texture_resolution": 8192,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1017.7891,
+        0,
+        -210.0368
+      ],
+      "max": [
+        1017.7891,
+        2237.2972,
+        210.0368
+      ],
+      "size": [
+        2035.5781,
+        2237.2972,
+        420.0736
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 86.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 153,411,265 B (359,721 tris) -> WEB 3,177,952 B (131,485 tris, meshopt) / VR 2,924,412 B (131,493 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eefeeefa4de1b87bc3df39d7d051abba8fb3dbb77f95f03c3aa415bdf71dc8d8",
+  "downloaded_at": "2026-12-26T03:05:21Z",
+  "verified_at": "2026-12-26T03:05:21Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "우리나라 자연유산",
+    "자연유산",
+    "제주 서귀포 산방산",
+    "13930303702249018265"
+  ],
+  "preview_image": "assets/nature/khs_13930303702249018265/preview.png",
+  "turntable_image": "assets/nature/khs_13930303702249018265/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 134488,
+      "vertices": 3759,
+      "triangles": 7185,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8dfe2bbc363f8a218be3b22e816f4a33661e75551852359a8b83d2e851bf1d3b"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10363844,
+      "vertices": 203916,
+      "triangles": 131491,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9effeee1cd2ebfabd12b5a299e95affafd1e69fab91562ba473166a08b77e323"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 41184456,
+      "vertices": 390008,
+      "triangles": 359721,
+      "draw_calls": 1,
+      "texture_max_res": 8192,
+      "compression": "none",
+      "checksum": "5612f0dd9790656f6865baed4254651232ec32328cb8ba09225c745aa6eb821a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 153411265,
+      "vertices": 390008,
+      "triangles": 359721,
+      "draw_calls": 1,
+      "texture_max_res": 8192,
+      "compression": "original",
+      "checksum": "eefeeefa4de1b87bc3df39d7d051abba8fb3dbb77f95f03c3aa415bdf71dc8d8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2924412,
+      "vertices": 203903,
+      "triangles": 131493,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0ad90ef6f2d4cad576363314f37580047d0b6bd02cb47b6cfcbac9d06bd9e163",
+      "repo_file": "assets/nature/khs_13930303702249018265/khs_13930303702249018265_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/khs_13930303702249018265/khs_13930303702249018265_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3177952,
+      "vertices": 203896,
+      "triangles": 131485,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "57bbcfcff79a7fedffb2dacc1a9234f88bd6dfe453b529a32bfe94965bbb8298",
+      "repo_file": "assets/nature/khs_13930303702249018265/khs_13930303702249018265_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/khs_13930303702249018265/khs_13930303702249018265_web.glb"
+    }
+  }
+}
