@@ -1,0 +1,152 @@
+{
+  "asset_id": "khs_13928228084211100051",
+  "name": "Seoul Gye-dong Modern Hanok Courtyard Corridor",
+  "name_ko": "서울 계동 근대 한옥 행각",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 서울 계동 근대 한옥 행각 (조선시대 생활문화 / 건조물, ID: 13928228084211100051).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 생활문화 · 건조물 · 서울 계동 근대 한옥 행각).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "서울 계동 근대 한옥",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084211100051",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084211100051",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 서울 계동 근대 한옥 행각'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084211100051 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 서울 계동 근대 한옥 행각'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084211100051 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 144945,
+    "triangles": 130293,
+    "materials": 14,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -9.3324,
+        0,
+        -5.0556
+      ],
+      "max": [
+        9.3324,
+        4.5002,
+        5.0556
+      ],
+      "size": [
+        18.6648,
+        4.5002,
+        10.1112
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 70.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 557,258,256 B (130,293 tris) -> WEB 12,577,976 B (91,820 tris, meshopt) / VR 3,608,232 B (53,222 tris, 14 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "829fa49534e1703798000b8500aa319a1214ea8dce0125011902820fe3735181",
+  "downloaded_at": "2026-12-26T07:23:35Z",
+  "verified_at": "2026-12-26T07:23:35Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 생활문화",
+    "건조물",
+    "서울 계동 근대 한옥",
+    "13928228084211100051"
+  ],
+  "preview_image": "assets/heritage/khs_13928228084211100051/preview.png",
+  "turntable_image": "assets/heritage/khs_13928228084211100051/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 2339304,
+      "vertices": 75626,
+      "triangles": 43581,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e05fe5901823194ec501e52b2736f5f0b142a2d224f86bf702ea4ed526b3ec45",
+      "repo_file": "assets/heritage/khs_13928228084211100051/khs_13928228084211100051_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084211100051/khs_13928228084211100051_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 16963752,
+      "vertices": 140529,
+      "triangles": 127897,
+      "draw_calls": 34,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d9aa6f80e21a713cf8b3db67571ccb05800b88ad51bc0155df26c595bec7b806"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 82078760,
+      "vertices": 140529,
+      "triangles": 127897,
+      "draw_calls": 34,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "14d8249fce2cfffc7eaf2df62e9ab321ba7dd3318a4dc534fc4e78def3e085d7"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 557258256,
+      "vertices": 144945,
+      "triangles": 130293,
+      "draw_calls": 63,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "829fa49534e1703798000b8500aa319a1214ea8dce0125011902820fe3735181"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3608232,
+      "vertices": 91564,
+      "triangles": 53222,
+      "draw_calls": 14,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ce11c6d73bed8e0bdee8e86f924bebc2ce71b05d0a78302ee870677d8776ec45",
+      "repo_file": "assets/heritage/khs_13928228084211100051/khs_13928228084211100051_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084211100051/khs_13928228084211100051_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 12577976,
+      "vertices": 117115,
+      "triangles": 91820,
+      "draw_calls": 34,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "3023047066e7cf1bcfcc860c8639f55d615e69f85c5651aade6dbf7078ece030",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13928228084211100051_web.glb"
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "asset_id": "khs_13984857815856001532",
+  "name": "Gyeongju Bunhwangsa Southwest Corridor (Silla Capital)",
+  "name_ko": "경주 분황사지 서남회랑 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경주 분황사지 서남회랑 (신라왕경) (신라왕경 / 건조물, ID: 13984857815856001532).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 건조물 · 경주 분황사지 서남회랑 (신라왕경)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "경주 분황사지(서남회랑)",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857815856001532",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857815856001532",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 분황사지 서남회랑 (신라왕경) (경주 분황사지(서남회랑))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857815856001532 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 분황사지 서남회랑 (신라왕경) (경주 분황사지(서남회랑))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857815856001532 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 457798,
+    "triangles": 458002,
+    "materials": 15,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -33.2663,
+        0,
+        -4.7749
+      ],
+      "max": [
+        33.2663,
+        7.601,
+        4.7749
+      ],
+      "size": [
+        66.5326,
+        7.601,
+        9.5497
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 70.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 835,103,278 B (458,002 tris) -> WEB 11,176,652 B (151,134 tris, meshopt) / VR 5,090,500 B (145,762 tris, 15 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d1118be019ffb0d2decbcf156f1d9f3d7cb416f9dbf247ee3fa8d10c0965a356",
+  "downloaded_at": "2026-12-26T08:50:04Z",
+  "verified_at": "2026-12-26T08:50:04Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "건조물",
+    "경주 분황사지(서남회랑)",
+    "13984857815856001532"
+  ],
+  "preview_image": "assets/heritage/khs_13984857815856001532/preview.png",
+  "turntable_image": "assets/heritage/khs_13984857815856001532/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5014016,
+      "vertices": 154024,
+      "triangles": 109685,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c2100fe3d6ff8fe544d5fbbff7cca3b8789676cfa2c3462609b308cfd1496720",
+      "repo_file": "assets/heritage/khs_13984857815856001532/khs_13984857815856001532_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857815856001532/khs_13984857815856001532_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 22121072,
+      "vertices": 344912,
+      "triangles": 303748,
+      "draw_calls": 15,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b5867e616caf1476b4e4b2ae633cad04e7f87ea984a6e94859ff3485ec9eb535"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 126753500,
+      "vertices": 457798,
+      "triangles": 458002,
+      "draw_calls": 15,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "516d026e881438b4af475f245496eb6d00db88ecf5b5e403b4a3e6b3660f690e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 835103278,
+      "vertices": 457798,
+      "triangles": 458002,
+      "draw_calls": 15,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "d1118be019ffb0d2decbcf156f1d9f3d7cb416f9dbf247ee3fa8d10c0965a356"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 5090500,
+      "vertices": 213781,
+      "triangles": 145762,
+      "draw_calls": 15,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "dbd165f4687b1179ec1ed051475874b206cfb571c78c34793624df0a89496a92",
+      "repo_file": "assets/heritage/khs_13984857815856001532/khs_13984857815856001532_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857815856001532/khs_13984857815856001532_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 11176652,
+      "vertices": 219384,
+      "triangles": 151134,
+      "draw_calls": 15,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "a9e05cf1f2d7a1731a504b88f6af41fa1d027dd5bcc4b245669364b6e8457150",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13984857815856001532_web.glb"
+    }
+  }
+}

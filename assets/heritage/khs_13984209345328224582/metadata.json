@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984209345328224582",
+  "name": "Long-Necked Jar with Clay Figurines (National Treasure No. 195)",
+  "name_ko": "토우장식 장경호 (국보 제195호)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 토우장식 장경호 (국보 제195호) (신라왕경 / 소품, ID: 13984209345328224582).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 토우장식 장경호 (국보 제195호)).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "토우장식 장경호(토우를 붙인 항아리)",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209345328224582",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209345328224582",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 토우장식 장경호 (국보 제195호) (토우장식 장경호(토우를 붙인 항아리))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209345328224582 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 토우장식 장경호 (국보 제195호) (토우장식 장경호(토우를 붙인 항아리))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209345328224582 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 9894,
+    "triangles": 16476,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1634,
+        0,
+        -0.1637
+      ],
+      "max": [
+        0.1634,
+        0.3607,
+        0.1637
+      ],
+      "size": [
+        0.3269,
+        0.3607,
+        0.3273
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 449,396,761 B (16,476 tris) -> WEB 776,752 B (16,476 tris, meshopt) / VR 616,876 B (16,476 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7341ca9f2865c8c21154a6548f45c67ea04b48e5fc496cc3d02f71d570956be0",
+  "downloaded_at": "2026-12-26T09:40:32Z",
+  "verified_at": "2026-12-26T09:40:32Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "토우장식 장경호(토우를 붙인 항아리)",
+    "13984209345328224582"
+  ],
+  "preview_image": "assets/heritage/khs_13984209345328224582/preview.png",
+  "turntable_image": "assets/heritage/khs_13984209345328224582/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31652,
+      "vertices": 895,
+      "triangles": 1494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f26225bca52d8b9790e9ce820510b06eca8ae51bf794d2658993801474f739a8",
+      "repo_file": "assets/heritage/khs_13984209345328224582/khs_13984209345328224582_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209345328224582/khs_13984209345328224582_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1035696,
+      "vertices": 9894,
+      "triangles": 16476,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f200a22e7fe51762f44e7f8c15933aede63e519c18d339a3fc411422ba205d7b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5207560,
+      "vertices": 9894,
+      "triangles": 16476,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b73c9de637e41aae1394918fc3a3624aee1f483f944be79a58793bcda8abd954"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 449396761,
+      "vertices": 9894,
+      "triangles": 16476,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "7341ca9f2865c8c21154a6548f45c67ea04b48e5fc496cc3d02f71d570956be0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 616876,
+      "vertices": 9894,
+      "triangles": 16476,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d3bc56d165c984b344412b3e1c565db27b2a8ee79dc3e332d5e04659b31c63f2",
+      "repo_file": "assets/heritage/khs_13984209345328224582/khs_13984209345328224582_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209345328224582/khs_13984209345328224582_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 776752,
+      "vertices": 9894,
+      "triangles": 16476,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "89f896347046ac4e03ff88b3c8388ad2d925b3f5b2cdadc0b3de24e2f47d2ada",
+      "repo_file": "assets/heritage/khs_13984209345328224582/khs_13984209345328224582_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209345328224582/khs_13984209345328224582_web.glb"
+    }
+  }
+}

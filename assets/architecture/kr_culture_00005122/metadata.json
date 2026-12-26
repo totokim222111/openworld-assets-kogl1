@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "f7b25527cc6e9009c3d28c2a7c181ad6824909a5e0319cb74949c7633e8cd652"
+      "checksum": "f7b25527cc6e9009c3d28c2a7c181ad6824909a5e0319cb74949c7633e8cd652",
+      "repo_file": "assets/architecture/kr_culture_00005122/kr_culture_00005122_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00005122/kr_culture_00005122_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 1,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "5763ee9d6cf06838141591061c0ce1e24b1fe0c01bdaca7f0a9604f360a2369e"
+      "checksum": "5763ee9d6cf06838141591061c0ce1e24b1fe0c01bdaca7f0a9604f360a2369e",
+      "repo_file": "assets/architecture/kr_culture_00005122/kr_culture_00005122_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00005122/kr_culture_00005122_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 1,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "0c6cbdf5cb562f6453fbb6ed1fd643a3687f058af36a04b8d62985c0f69e8f75"
+      "checksum": "0c6cbdf5cb562f6453fbb6ed1fd643a3687f058af36a04b8d62985c0f69e8f75",
+      "repo_file": "assets/architecture/kr_culture_00005122/kr_culture_00005122_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00005122/kr_culture_00005122_web.glb"
     }
   }
 }

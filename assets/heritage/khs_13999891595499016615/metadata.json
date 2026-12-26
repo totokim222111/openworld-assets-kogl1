@@ -1,0 +1,152 @@
+{
+  "asset_id": "khs_13999891595499016615",
+  "name": "Jeongeup Kim Myeong-gwan Historic House Inner Study (Ansarangchae)",
+  "name_ko": "정읍 김명관 고택 안사랑채",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 정읍 김명관 고택 안사랑채 (조선시대 생활문화 / 건조물, ID: 13999891595499016615).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 생활문화 · 건조물 · 정읍 김명관 고택 안사랑채).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "정읍 김명관 고택",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891595499016615",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891595499016615",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 정읍 김명관 고택 안사랑채'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891595499016615 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 정읍 김명관 고택 안사랑채'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891595499016615 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 282586,
+    "triangles": 244741,
+    "materials": 14,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -7.7601,
+        0,
+        -4.2909
+      ],
+      "max": [
+        7.7601,
+        6.1314,
+        4.2909
+      ],
+      "size": [
+        15.5202,
+        6.1314,
+        8.5817
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 70.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 210,633,505 B (244,741 tris) -> WEB 11,905,688 B (92,646 tris, meshopt) / VR 4,835,196 B (54,199 tris, 14 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2a7a153f97cd81a75a9fd102ae1c58769f8f9789b7e4f2a4a0133f9d6b142cfb",
+  "downloaded_at": "2026-12-26T07:12:05Z",
+  "verified_at": "2026-12-26T07:12:05Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 생활문화",
+    "건조물",
+    "정읍 김명관 고택",
+    "13999891595499016615"
+  ],
+  "preview_image": "assets/heritage/khs_13999891595499016615/preview.png",
+  "turntable_image": "assets/heritage/khs_13999891595499016615/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 2919960,
+      "vertices": 96352,
+      "triangles": 50525,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d34c038b9d0220d2b4a0de4d70acf6a44cf43d604667ab177c0ea59c382e9877",
+      "repo_file": "assets/heritage/khs_13999891595499016615/khs_13999891595499016615_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13999891595499016615/khs_13999891595499016615_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 21703008,
+      "vertices": 282586,
+      "triangles": 244741,
+      "draw_calls": 14,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ab16439ee7f9548ec925861e5afe45ed9a1a4864b62288c1610dc9ac083a7995"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 107976888,
+      "vertices": 282586,
+      "triangles": 244741,
+      "draw_calls": 14,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ef0fcecedac15b51d51085f35b3add18bcd62b10de0b8b159b04e6fc1b4d328c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 210633505,
+      "vertices": 282586,
+      "triangles": 244741,
+      "draw_calls": 14,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2a7a153f97cd81a75a9fd102ae1c58769f8f9789b7e4f2a4a0133f9d6b142cfb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4835196,
+      "vertices": 102526,
+      "triangles": 54199,
+      "draw_calls": 14,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3f4a9e54da4e5c5365f6cd9938e6726cfe775dc8c6a1a4980a48a32f9a214adc",
+      "repo_file": "assets/heritage/khs_13999891595499016615/khs_13999891595499016615_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13999891595499016615/khs_13999891595499016615_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 11905688,
+      "vertices": 142116,
+      "triangles": 92646,
+      "draw_calls": 14,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "79d5095b0ce30ae949fc4cba255804657aa982f2320578cf9e984cc3963d92ab",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13999891595499016615_web.glb"
+    }
+  }
+}

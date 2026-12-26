@@ -1,0 +1,152 @@
+{
+  "asset_id": "khs_13928228084529100094",
+  "name": "Suncheon Naganeupseong West-Gate Wall House Main Quarters",
+  "name_ko": "순천 낙안읍성 서문성벽집 안채",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 순천 낙안읍성 서문성벽집 안채 (조선시대 생활문화 / 건조물, ID: 13928228084529100094).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 생활문화 · 건조물 · 순천 낙안읍성 서문성벽집 안채).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "순천 낙안읍성 서문성벽집",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084529100094",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084529100094",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 순천 낙안읍성 서문성벽집 안채'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084529100094 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 순천 낙안읍성 서문성벽집 안채'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084529100094 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 182703,
+    "triangles": 255306,
+    "materials": 25,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -6.9987,
+        0,
+        -3.9585
+      ],
+      "max": [
+        6.9987,
+        5.3215,
+        3.9585
+      ],
+      "size": [
+        13.9975,
+        5.3215,
+        7.9171
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 417,300,690 B (255,306 tris) -> WEB 16,209,524 B (79,196 tris, meshopt) / VR 9,129,100 B (127,475 tris, 25 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b6402595dd5f40a2b1bf98dc01df85676124d0ee91948cba482417d360a44ea9",
+  "downloaded_at": "2026-12-26T08:10:37Z",
+  "verified_at": "2026-12-26T08:10:37Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 생활문화",
+    "건조물",
+    "순천 낙안읍성 서문성벽집",
+    "13928228084529100094"
+  ],
+  "preview_image": "assets/heritage/khs_13928228084529100094/preview.png",
+  "turntable_image": "assets/heritage/khs_13928228084529100094/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 1236348,
+      "vertices": 44091,
+      "triangles": 29494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1b584e1e7cc77aae0cc0e6a18c3798442730a883640eeec913fc3b235e5bf31e",
+      "repo_file": "assets/heritage/khs_13928228084529100094/khs_13928228084529100094_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084529100094/khs_13928228084529100094_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 17663096,
+      "vertices": 65374,
+      "triangles": 79196,
+      "draw_calls": 66,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ab618acf14224dfb8a8c3baae09a2273a376e3f092855108e73e5683ae271c4c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 231218952,
+      "vertices": 65374,
+      "triangles": 79196,
+      "draw_calls": 66,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "28d9fd29d6f602f55b855d8cacd9f5d8426a7b17be9a0b54d67c94d123b1a47b"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 417300690,
+      "vertices": 182703,
+      "triangles": 255306,
+      "draw_calls": 181,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "b6402595dd5f40a2b1bf98dc01df85676124d0ee91948cba482417d360a44ea9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 9129100,
+      "vertices": 111099,
+      "triangles": 127475,
+      "draw_calls": 25,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a1ce4258405a7810be17ebf33dbf1a32cb2f91ab6c36ad87c25e12821e89a4f6",
+      "repo_file": "assets/heritage/khs_13928228084529100094/khs_13928228084529100094_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084529100094/khs_13928228084529100094_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 16209524,
+      "vertices": 65374,
+      "triangles": 79196,
+      "draw_calls": 66,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "9f35ed86a5ac8cd384e8727aca3c99d918a7dc35bd5f2818414424b6e8cc4c3f",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13928228084529100094_web.glb"
+    }
+  }
+}

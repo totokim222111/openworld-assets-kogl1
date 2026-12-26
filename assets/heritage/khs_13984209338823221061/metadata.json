@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984209338823221061",
+  "name": "Phoenix-Head Glass Ewer (National Treasure No. 193)",
+  "name_ko": "봉수형(봉황머리) 유리병 (국보 제193호)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 봉수형(봉황머리) 유리병 (국보 제193호) (신라왕경 / 소품, ID: 13984209338823221061).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 봉수형(봉황머리) 유리병 (국보 제193호)).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "봉수형(봉황머리)유리병",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209338823221061",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209338823221061",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 봉수형(봉황머리) 유리병 (국보 제193호) (봉수형(봉황머리)유리병)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209338823221061 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 봉수형(봉황머리) 유리병 (국보 제193호) (봉수형(봉황머리)유리병)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209338823221061 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 14470,
+    "triangles": 24417,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0553,
+        0,
+        -0.0487
+      ],
+      "max": [
+        0.0553,
+        0.249,
+        0.0487
+      ],
+      "size": [
+        0.1106,
+        0.249,
+        0.0973
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 402,548,156 B (24,417 tris) -> WEB 801,972 B (24,417 tris, meshopt) / VR 695,636 B (24,417 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "746b26b775bd55fa9c3a87b153292bf47f9f3e75d5ea0fb4888e9761ab664f99",
+  "downloaded_at": "2026-12-26T09:40:21Z",
+  "verified_at": "2026-12-26T09:40:21Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "봉수형(봉황머리)유리병",
+    "13984209338823221061"
+  ],
+  "preview_image": "assets/heritage/khs_13984209338823221061/preview.png",
+  "turntable_image": "assets/heritage/khs_13984209338823221061/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 38884,
+      "vertices": 1134,
+      "triangles": 1743,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "70aa46d0579b94073841e91cc28bde2616a88693c825cae02e5954acbfef50e8",
+      "repo_file": "assets/heritage/khs_13984209338823221061/khs_13984209338823221061_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209338823221061/khs_13984209338823221061_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1176856,
+      "vertices": 14470,
+      "triangles": 24417,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b06c12f895ab4c33ee5fcc3e25f8e6ba6ea15764d2f2941b329538883666538e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4670580,
+      "vertices": 14470,
+      "triangles": 24417,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9a277384d281e3949501dd89a51f755fef52bb81b1047b700ef828f72bbdbccc"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 402548156,
+      "vertices": 14470,
+      "triangles": 24417,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "746b26b775bd55fa9c3a87b153292bf47f9f3e75d5ea0fb4888e9761ab664f99"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 695636,
+      "vertices": 14470,
+      "triangles": 24417,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8c6b51f988d406c82352829236f8077684a1da0d4caeffdb6b964d95b8a54a3f",
+      "repo_file": "assets/heritage/khs_13984209338823221061/khs_13984209338823221061_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209338823221061/khs_13984209338823221061_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 801972,
+      "vertices": 14470,
+      "triangles": 24417,
+      "draw_calls": 11,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6a135157d2c8b411382d29f982097dbbdf50e189371d188ced8ed10f73330635",
+      "repo_file": "assets/heritage/khs_13984209338823221061/khs_13984209338823221061_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209338823221061/khs_13984209338823221061_web.glb"
+    }
+  }
+}

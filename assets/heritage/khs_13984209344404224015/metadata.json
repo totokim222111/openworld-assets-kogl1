@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984209344404224015",
+  "name": "Gyeongju Inwangdong Temple Site Three-Story East Pagoda (Silla Capital)",
+  "name_ko": "경주 인왕동사지 삼층석탑 동탑 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경주 인왕동사지 삼층석탑 동탑 (신라왕경) (신라왕경 / 소품, ID: 13984209344404224015).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 경주 인왕동사지 삼층석탑 동탑 (신라왕경)).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "인왕동사지 삼층 석탑 (동탑)",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209344404224015",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209344404224015",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 인왕동사지 삼층석탑 동탑 (신라왕경) (인왕동사지 삼층 석탑 (동탑))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209344404224015 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 인왕동사지 삼층석탑 동탑 (신라왕경) (인왕동사지 삼층 석탑 (동탑))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209344404224015 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 182333,
+    "triangles": 360000,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.7033,
+        0,
+        -1.7025
+      ],
+      "max": [
+        1.7033,
+        5.1191,
+        1.7025
+      ],
+      "size": [
+        3.4067,
+        5.1191,
+        3.405
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 91.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 31,430,152 B (360,000 tris) -> WEB 1,289,084 B (89,921 tris, meshopt) / VR 801,688 B (34,993 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "be7e3eebe58d45d13329874dfa1a3c762f6fd980b23fff32945be0ce97d8b1d9",
+  "downloaded_at": "2026-12-26T09:42:06Z",
+  "verified_at": "2026-12-26T09:42:06Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "인왕동사지 삼층 석탑 (동탑)",
+    "13984209344404224015"
+  ],
+  "preview_image": "assets/heritage/khs_13984209344404224015/preview.png",
+  "turntable_image": "assets/heritage/khs_13984209344404224015/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 143124,
+      "vertices": 4114,
+      "triangles": 7200,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "84b235356fdfcf0e974cc9b9686fbe45aec7416a02f6524ffd7a8a7e5df61f1b",
+      "repo_file": "assets/heritage/khs_13984209344404224015/khs_13984209344404224015_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209344404224015/khs_13984209344404224015_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7963788,
+      "vertices": 152071,
+      "triangles": 299996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8c7cef4c442a1d4a2e2f344dedbc1b0c5811e76e68b9fe755c520058a6923036"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13983412,
+      "vertices": 182333,
+      "triangles": 360000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "cc8dac8c7ce9a53f24d20f97613975c1f8d24d9007d3a8d370b91721454f870a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 31430152,
+      "vertices": 182333,
+      "triangles": 360000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "be7e3eebe58d45d13329874dfa1a3c762f6fd980b23fff32945be0ce97d8b1d9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 801688,
+      "vertices": 18656,
+      "triangles": 34993,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1a41235c07d01e702e5ee31481c7fb35ebe9731a3b001d8578570ba9b2e8985a",
+      "repo_file": "assets/heritage/khs_13984209344404224015/khs_13984209344404224015_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209344404224015/khs_13984209344404224015_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1289084,
+      "vertices": 46414,
+      "triangles": 89921,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6bf5d2fbbdf0690a379f4bf62b833a379227f8858437e4a5784bb2de575df2ed",
+      "repo_file": "assets/heritage/khs_13984209344404224015/khs_13984209344404224015_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209344404224015/khs_13984209344404224015_web.glb"
+    }
+  }
+}

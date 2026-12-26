@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984209390957248682",
+  "name": "Silla Capital Clay Brick with Buddha & Pagoda Reliefs",
+  "name_ko": "신라왕경 불상 불탑무늬 벽돌",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 신라왕경 불상 불탑무늬 벽돌 (신라왕경 / 소품, ID: 13984209390957248682).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 신라왕경 불상 불탑무늬 벽돌).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "불상 불탑무늬 벽돌",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209390957248682",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209390957248682",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 신라왕경 불상 불탑무늬 벽돌'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209390957248682 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 신라왕경 불상 불탑무늬 벽돌'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209390957248682 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 361880,
+    "triangles": 720000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0952,
+        0,
+        -0.0741
+      ],
+      "max": [
+        0.0952,
+        0.0805,
+        0.0741
+      ],
+      "size": [
+        0.1904,
+        0.0805,
+        0.1483
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 153,041,151 B (720,000 tris) -> WEB 1,270,528 B (90,000 tris, meshopt) / VR 533,676 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a695c03caf9feb700efef229bd20f3aa327125a5ee72144c43e92ab636dfb2c6",
+  "downloaded_at": "2026-12-26T08:41:00Z",
+  "verified_at": "2026-12-26T08:41:00Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "불상 불탑무늬 벽돌",
+    "13984209390957248682"
+  ],
+  "preview_image": "assets/heritage/khs_13984209390957248682/preview.png",
+  "turntable_image": "assets/heritage/khs_13984209390957248682/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 260412,
+      "vertices": 7202,
+      "triangles": 14400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "62f74f5d7d4f2437d3c7111281615c07543a318bbc48a7259d5cfda398dbebd8",
+      "repo_file": "assets/heritage/khs_13984209390957248682/khs_13984209390957248682_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209390957248682/khs_13984209390957248682_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 9037764,
+      "vertices": 151771,
+      "triangles": 299998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8e1d37523fd5f4cf831ae772cbeb9a6b032a807478e837fca697f02a834f1f88"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 25989460,
+      "vertices": 361880,
+      "triangles": 720000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5c02f737f11d096a9c0954a42ba8a798cee7d1584a808f22a9b1779ec3eb58e6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 153041151,
+      "vertices": 361880,
+      "triangles": 720000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "a695c03caf9feb700efef229bd20f3aa327125a5ee72144c43e92ab636dfb2c6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 533676,
+      "vertices": 18479,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a4e745394fdc5658a18f09d002b5bcf71d31890a5aba9b2328e1a96b4c4b2398",
+      "repo_file": "assets/heritage/khs_13984209390957248682/khs_13984209390957248682_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209390957248682/khs_13984209390957248682_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1270528,
+      "vertices": 46420,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "6b67ca42131c712fd5563dc4cfa7cb09e1d25af616df797eb79d3a3a280f3c11",
+      "repo_file": "assets/heritage/khs_13984209390957248682/khs_13984209390957248682_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209390957248682/khs_13984209390957248682_web.glb"
+    }
+  }
+}

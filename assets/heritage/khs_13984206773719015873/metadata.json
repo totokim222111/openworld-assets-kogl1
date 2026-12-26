@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984206773719015873",
+  "name": "Namhansanseong Fortress Parapet Wall (UNESCO)",
+  "name_ko": "남한산성 여장 (유네스코)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 남한산성 여장 (유네스코) (조선시대 정치국방 / 건조물, ID: 13984206773719015873).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 정치국방 · 건조물 · 남한산성 여장 (유네스코)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "남한산성",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206773719015873",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206773719015873",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 남한산성 여장 (유네스코)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206773719015873 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 남한산성 여장 (유네스코)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206773719015873 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 2642,
+    "triangles": 1766,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2,
+        0,
+        -0.5037
+      ],
+      "max": [
+        2,
+        1.4586,
+        0.5037
+      ],
+      "size": [
+        4,
+        1.4586,
+        1.0074
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 21,101,708 B (1,766 tris) -> WEB 1,136,372 B (1,766 tris, meshopt) / VR 208,872 B (1,766 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1f93237ad87e584735fdeb2b5eaa5dc2b46bc1d419548ecfdf218bd9cf2cc2b7",
+  "downloaded_at": "2026-12-26T09:21:19Z",
+  "verified_at": "2026-12-26T09:21:19Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 정치국방",
+    "건조물",
+    "남한산성",
+    "13984206773719015873"
+  ],
+  "preview_image": "assets/heritage/khs_13984206773719015873/preview.png",
+  "turntable_image": "assets/heritage/khs_13984206773719015873/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 66124,
+      "vertices": 2337,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f44a72100cd3139cabf03ff529c6df59ce9ab0e158e54727a70dc83c3d6b5c8b",
+      "repo_file": "assets/heritage/khs_13984206773719015873/khs_13984206773719015873_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984206773719015873/khs_13984206773719015873_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1196884,
+      "vertices": 2642,
+      "triangles": 1766,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "602ac6159b308dbdee98b84abeea21d820980626fc30f6ebe5488b14402810e0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7770840,
+      "vertices": 2642,
+      "triangles": 1766,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "71bb4a5ce2c1d7aa433d045c835d91da37ac68af04000b4f7055dc61f16d26e4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 21101708,
+      "vertices": 2642,
+      "triangles": 1766,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "1f93237ad87e584735fdeb2b5eaa5dc2b46bc1d419548ecfdf218bd9cf2cc2b7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 208872,
+      "vertices": 2642,
+      "triangles": 1766,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e7fe0341d6cff9b5bd591c02620e01b2c8035c48239b7c76cd9df9b68f2a62bc",
+      "repo_file": "assets/heritage/khs_13984206773719015873/khs_13984206773719015873_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984206773719015873/khs_13984206773719015873_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1136372,
+      "vertices": 2642,
+      "triangles": 1766,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "04e42d09536f78ee3ec04715783e6a0612bd6b90f8b50802785cd092345d32bd",
+      "repo_file": "assets/heritage/khs_13984206773719015873/khs_13984206773719015873_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984206773719015873/khs_13984206773719015873_web.glb"
+    }
+  }
+}

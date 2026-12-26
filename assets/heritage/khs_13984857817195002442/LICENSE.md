@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `khs_13984857817195002442`
-- **Asset Name**: Gyeongju Bunhwangsa Central Main Hall (Silla Capital) (경주 분황사지 창건 중금당 (신라왕경) (경주 분황사지(창건 중금당)))
+- **Asset Name**: Gyeongju Bunhwangsa Central Main Hall (Silla Capital) (경주 분황사지 창건 중금당 (신라왕경))
 - **Original Author / Creator**: 국가유산청 (Korea Heritage Service)
 - **Provider / Institution**: 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)
 - **Original Source URL**: https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857817195002442

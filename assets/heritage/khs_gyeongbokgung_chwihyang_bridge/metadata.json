@@ -92,7 +92,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "0a8841aca5097fb1cff4ac56e2ea3dd60a30a4b341d542efa06b514eeb096991"
+      "checksum": "0a8841aca5097fb1cff4ac56e2ea3dd60a30a4b341d542efa06b514eeb096991",
+      "repo_file": "assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -132,7 +134,9 @@
       "draw_calls": 3,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "4db2a460fa7f1b7cffa2aca6697b535ab78985fe3edcd98891e51195cae87931"
+      "checksum": "4db2a460fa7f1b7cffa2aca6697b535ab78985fe3edcd98891e51195cae87931",
+      "repo_file": "assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -142,7 +146,9 @@
       "draw_calls": 4,
       "texture_max_res": 1536,
       "compression": "meshopt",
-      "checksum": "14ec5e36c1d9cc133989166fb4c9dae4c2a17bacfd1ee93c3822cbb145f8e954"
+      "checksum": "14ec5e36c1d9cc133989166fb4c9dae4c2a17bacfd1ee93c3822cbb145f8e954",
+      "repo_file": "assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_gyeongbokgung_chwihyang_bridge/khs_gyeongbokgung_chwihyang_bridge_web.glb"
     }
   }
 }

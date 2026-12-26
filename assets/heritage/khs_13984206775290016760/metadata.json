@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984206775290016760",
+  "name": "Namhansanseong Fortress Cannon Emplacement (UNESCO)",
+  "name_ko": "남한산성 포좌 (유네스코)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 남한산성 포좌 (유네스코) (조선시대 정치국방 / 건조물, ID: 13984206775290016760).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 정치국방 · 건조물 · 남한산성 포좌 (유네스코)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "남한산성",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206775290016760",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206775290016760",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 남한산성 포좌 (유네스코)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206775290016760 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 남한산성 포좌 (유네스코)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206775290016760 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 11285,
+    "triangles": 6794,
+    "materials": 3,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2,
+        0,
+        -1.8345
+      ],
+      "max": [
+        2,
+        3.9875,
+        1.8345
+      ],
+      "size": [
+        4,
+        3.9875,
+        3.669
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 51,947,075 B (6,794 tris) -> WEB 4,668,736 B (6,794 tris, meshopt) / VR 1,607,404 B (6,794 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b24eb3985a365613c9db0322fbd2d360ca0f101062c6664c73ca228b262374df",
+  "downloaded_at": "2026-12-26T09:21:32Z",
+  "verified_at": "2026-12-26T09:21:32Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 정치국방",
+    "건조물",
+    "남한산성",
+    "13984206775290016760"
+  ],
+  "preview_image": "assets/heritage/khs_13984206775290016760/preview.png",
+  "turntable_image": "assets/heritage/khs_13984206775290016760/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 253216,
+      "vertices": 9225,
+      "triangles": 5102,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "840d6cd4a9942982f2fbeb0318388e4e81c13f2f1454cd8e7cd1b266ab2b9947",
+      "repo_file": "assets/heritage/khs_13984206775290016760/khs_13984206775290016760_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984206775290016760/khs_13984206775290016760_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 4924928,
+      "vertices": 11285,
+      "triangles": 6794,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "209b380c3078f557255676d0e55bd8195564fc6a70ffc75d28b9a3779d2c8c21"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 33623712,
+      "vertices": 11285,
+      "triangles": 6794,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0fd460daa543a760df3bf1e035098684ea09ac44743e13b64c6dcaaa0925c1c2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 51947075,
+      "vertices": 11285,
+      "triangles": 6794,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "b24eb3985a365613c9db0322fbd2d360ca0f101062c6664c73ca228b262374df"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1607404,
+      "vertices": 11285,
+      "triangles": 6794,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "40b22a1da8fa97e826f5d7a96f6fdec24a66132a28c6cb6ae3998da9b25244eb",
+      "repo_file": "assets/heritage/khs_13984206775290016760/khs_13984206775290016760_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984206775290016760/khs_13984206775290016760_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4668736,
+      "vertices": 11285,
+      "triangles": 6794,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "ae5d4d51e2def014fcdbb86c95eb70273a67ad2db9277d262a82be0b2adbe1f8",
+      "repo_file": "assets/heritage/khs_13984206775290016760/khs_13984206775290016760_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984206775290016760/khs_13984206775290016760_web.glb"
+    }
+  }
+}

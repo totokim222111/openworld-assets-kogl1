@@ -1,7 +1,7 @@
 {
   "asset_id": "khs_13928228086821100405",
   "name": "Goryeo Celadon Maebyeong Vase with Lotus Design (Treasure No. 1784)",
-  "name_ko": "청자 음각연화절지문 매병 (보물 제1784호) (청자 음각연화절지문 매병 및 죽찰)",
+  "name_ko": "청자 음각연화절지문 매병 (보물 제1784호)",
   "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 청자 음각연화절지문 매병 (보물 제1784호) (해양유산 전통선박 / 소품, ID: 13928228086821100405).",
   "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (해양유산 전통선박 · 소품 · 청자 음각연화절지문 매병 (보물 제1784호)).",
   "category": "vehicle",
@@ -91,7 +91,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "de9f793364d7bebe991d4595fa14ef811d006e6c9e259a4142c9ff907bf529ca"
+      "checksum": "de9f793364d7bebe991d4595fa14ef811d006e6c9e259a4142c9ff907bf529ca",
+      "repo_file": "assets/vehicle/khs_13928228086821100405/khs_13928228086821100405_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/khs_13928228086821100405/khs_13928228086821100405_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

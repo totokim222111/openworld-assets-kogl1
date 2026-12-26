@@ -1,0 +1,152 @@
+{
+  "asset_id": "khs_13999891691364087865",
+  "name": "Changdeokgung Yeongyeongdang Royal Scholar Residence (Treasure)",
+  "name_ko": "창덕궁 연경당 (보물)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 창덕궁 연경당 (보물) (조선시대 궁궐문화 / 건조물, ID: 13999891691364087865).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 궁궐문화 · 건조물 · 창덕궁 연경당 (보물)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "창덕궁 연경당",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891691364087865",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891691364087865",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 연경당 (보물)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891691364087865 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 연경당 (보물)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891691364087865 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 504522,
+    "triangles": 359996,
+    "materials": 31,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -16.1635,
+        0,
+        -5.4199
+      ],
+      "max": [
+        16.1635,
+        7.2327,
+        5.4199
+      ],
+      "size": [
+        32.3269,
+        7.2327,
+        10.8399
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 787,289,671 B (359,996 tris) -> WEB 32,124,052 B (148,116 tris, meshopt) / VR 8,883,176 B (145,987 tris, 29 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2260a997f007624c090f270b5b48d8f0301ce5df3a42004d7dbebf1a12ba52e1",
+  "downloaded_at": "2026-12-26T07:16:17Z",
+  "verified_at": "2026-12-26T07:16:17Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 궁궐문화",
+    "건조물",
+    "창덕궁 연경당",
+    "13999891691364087865"
+  ],
+  "preview_image": "assets/heritage/khs_13999891691364087865/preview.png",
+  "turntable_image": "assets/heritage/khs_13999891691364087865/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7204612,
+      "vertices": 234684,
+      "triangles": 130914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "90abe02432fe60511873a8255471508f8cbdda9c7e840806b066ecdcfd8159cc",
+      "repo_file": "assets/heritage/khs_13999891691364087865/khs_13999891691364087865_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13999891691364087865/khs_13999891691364087865_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 53906152,
+      "vertices": 450455,
+      "triangles": 299828,
+      "draw_calls": 31,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "6a0ffb9161ad2c5e0ccec3073475232cab2a95dfbe9861ac625d865bbf7aaccd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 352456192,
+      "vertices": 504522,
+      "triangles": 359996,
+      "draw_calls": 31,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "96123aaf38183292db90a12d6757013f618e2fbe1d51f58f86bffbbcb21b33d9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 787289671,
+      "vertices": 504522,
+      "triangles": 359996,
+      "draw_calls": 31,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "2260a997f007624c090f270b5b48d8f0301ce5df3a42004d7dbebf1a12ba52e1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 8883176,
+      "vertices": 278786,
+      "triangles": 145987,
+      "draw_calls": 29,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "74c42cec1338f47d43fadc23d046d4e2480999573b0680003723177406b6752b",
+      "repo_file": "assets/heritage/khs_13999891691364087865/khs_13999891691364087865_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13999891691364087865/khs_13999891691364087865_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 32124052,
+      "vertices": 281504,
+      "triangles": 148116,
+      "draw_calls": 31,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "bbbde6340877954d03d4368d49a29b161cef205cd22e9a641fdca1e62e8b4fda",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13999891691364087865_web.glb"
+    }
+  }
+}

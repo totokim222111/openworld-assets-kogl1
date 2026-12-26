@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984209361600233126",
+  "name": "Gilt-Bronze Octagonal Reliquary Box (Silla Capital)",
+  "name_ko": "금동 팔각 사리 합 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 금동 팔각 사리 합 (신라왕경) (신라왕경 / 소품, ID: 13984209361600233126).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 금동 팔각 사리 합 (신라왕경)).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "금동 팔각 사리 합",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209361600233126",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209361600233126",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동 팔각 사리 합 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209361600233126 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동 팔각 사리 합 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209361600233126 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 27601,
+    "triangles": 50112,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0209,
+        0,
+        -0.0209
+      ],
+      "max": [
+        0.0209,
+        0.0789,
+        0.0209
+      ],
+      "size": [
+        0.0418,
+        0.0789,
+        0.0418
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 48,965,220 B (50,112 tris) -> WEB 1,029,968 B (50,112 tris, meshopt) / VR 523,884 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "73102906e045e4e425ce98d9d9a26570ae1081fdd402c6ff48ce0292571dfbed",
+  "downloaded_at": "2026-12-26T09:18:53Z",
+  "verified_at": "2026-12-26T09:18:53Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "금동 팔각 사리 합",
+    "13984209361600233126"
+  ],
+  "preview_image": "assets/heritage/khs_13984209361600233126/preview.png",
+  "turntable_image": "assets/heritage/khs_13984209361600233126/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27852,
+      "vertices": 738,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "57bd42d42fd04dfb2197b2499c35e5d9ca03e40b969cb9b6a0cc36333a6a9b77",
+      "repo_file": "assets/heritage/khs_13984209361600233126/khs_13984209361600233126_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209361600233126/khs_13984209361600233126_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1852980,
+      "vertices": 27601,
+      "triangles": 50112,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f373ed89098f5b19777cb1f505e5f9d229f1eaa2d8438e76446ffeb8e8563f12"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6505172,
+      "vertices": 27601,
+      "triangles": 50112,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "cc2094ddbaf4ccc8c330c8794c989a50e55e1487b87e9a6b6860c42660d22b46"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 48965220,
+      "vertices": 27601,
+      "triangles": 50112,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "73102906e045e4e425ce98d9d9a26570ae1081fdd402c6ff48ce0292571dfbed"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 523884,
+      "vertices": 19532,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c40354052d59ec75c84b15d506ac6dd42395b52f44f0382280a91b30748b03d6",
+      "repo_file": "assets/heritage/khs_13984209361600233126/khs_13984209361600233126_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209361600233126/khs_13984209361600233126_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1029968,
+      "vertices": 27601,
+      "triangles": 50112,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "ab73b928a213071e0f4c4ee0aeb583d95ee9a571fd49191090c3b59efdd4062b",
+      "repo_file": "assets/heritage/khs_13984209361600233126/khs_13984209361600233126_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209361600233126/khs_13984209361600233126_web.glb"
+    }
+  }
+}

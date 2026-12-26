@@ -1,0 +1,150 @@
+{
+  "asset_id": "khs_13984857816767002107",
+  "name": "Gyeongju Bunhwangsa Original West Main Hall (Silla Capital)",
+  "name_ko": "경주 분황사지 창건 서금당 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경주 분황사지 창건 서금당 (신라왕경) (신라왕경 / 건조물, ID: 13984857816767002107).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 건조물 · 경주 분황사지 창건 서금당 (신라왕경)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "경주 분황사지(창건 서금당)",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857816767002107",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857816767002107",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 분황사지 창건 서금당 (신라왕경) (경주 분황사지(창건 서금당))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857816767002107 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 분황사지 창건 서금당 (신라왕경) (경주 분황사지(창건 서금당))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857816767002107 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 695166,
+    "triangles": 404983,
+    "materials": 19,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -12.3328,
+        0,
+        -11.175
+      ],
+      "max": [
+        12.3328,
+        12.8938,
+        11.175
+      ],
+      "size": [
+        24.6655,
+        12.8938,
+        22.35
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,038,800,432 B (404,983 tris) -> WEB 18,552,268 B (229,434 tris, meshopt) / VR 9,155,704 B (221,792 tris, 19 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5f0a23f8df792734194c36a697364fd988265dd938a2b946b0a172459890f247",
+  "downloaded_at": "2026-12-26T07:42:48Z",
+  "verified_at": "2026-12-26T07:42:48Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "건조물",
+    "경주 분황사지(창건 서금당)",
+    "13984857816767002107"
+  ],
+  "preview_image": "assets/heritage/khs_13984857816767002107/preview.png",
+  "turntable_image": "assets/heritage/khs_13984857816767002107/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14975920,
+      "vertices": 522973,
+      "triangles": 201947,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f65fefeeba1b5fdd603c67ec745ca920728312ff7e64ecb1ad8693541f6b0f53"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 35191708,
+      "vertices": 648461,
+      "triangles": 333446,
+      "draw_calls": 38,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d5d97cbbcd62a3a0a6be1e138a4331c4b2349d0f86c3acca5151b25faae671e1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 177804012,
+      "vertices": 695166,
+      "triangles": 404983,
+      "draw_calls": 38,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "407a9006eb2eb3744758ad5ffdfb465ccdc0ad114c8700ebc513ee9ec78e6a15"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1038800432,
+      "vertices": 695166,
+      "triangles": 404983,
+      "draw_calls": 38,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "5f0a23f8df792734194c36a697364fd988265dd938a2b946b0a172459890f247"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 9155704,
+      "vertices": 560426,
+      "triangles": 221792,
+      "draw_calls": 19,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6737bfc582b0db68aa7faf2014b5c319cb7116041b636344a7b56e7bf84f8801",
+      "repo_file": "assets/heritage/khs_13984857816767002107/khs_13984857816767002107_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857816767002107/khs_13984857816767002107_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 18552268,
+      "vertices": 569014,
+      "triangles": 229434,
+      "draw_calls": 38,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "73436e1e8eeb9b29dda156b90b0fafa5588121cfccb1e87bda2a1b46510b13b8",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13984857816767002107_web.glb"
+    }
+  }
+}

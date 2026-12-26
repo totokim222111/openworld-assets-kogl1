@@ -1,0 +1,152 @@
+{
+  "asset_id": "khs_13984857820578004680",
+  "name": "Gyeongju Sacheonwangsa West Corridor (Silla Capital)",
+  "name_ko": "경주 사천왕사지 서부회랑 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경주 사천왕사지 서부회랑 (신라왕경) (신라왕경 / 건조물, ID: 13984857820578004680).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 건조물 · 경주 사천왕사지 서부회랑 (신라왕경)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "경주 사천왕사지(서부회랑)",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857820578004680",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857820578004680",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 사천왕사지 서부회랑 (신라왕경) (경주 사천왕사지(서부회랑))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857820578004680 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 사천왕사지 서부회랑 (신라왕경) (경주 사천왕사지(서부회랑))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857820578004680 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 571393,
+    "triangles": 461753,
+    "materials": 15,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -18.965,
+        0,
+        -43.1663
+      ],
+      "max": [
+        18.965,
+        6.1375,
+        43.1663
+      ],
+      "size": [
+        37.93,
+        6.1375,
+        86.3326
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 70.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 909,273,996 B (461,753 tris) -> WEB 12,981,316 B (181,579 tris, meshopt) / VR 6,106,304 B (172,164 tris, 15 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6509626fedf1b125021c3e25794a02e8adc51e781fe7102491f0d6b20f2afe66",
+  "downloaded_at": "2026-12-26T09:23:45Z",
+  "verified_at": "2026-12-26T09:23:45Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "건조물",
+    "경주 사천왕사지(서부회랑)",
+    "13984857820578004680"
+  ],
+  "preview_image": "assets/heritage/khs_13984857820578004680/preview.png",
+  "turntable_image": "assets/heritage/khs_13984857820578004680/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9337680,
+      "vertices": 311842,
+      "triangles": 154359,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "360740aaf4edd6f2034ff258e2d64e02879415e624ad533063c0cfec63ff3be5",
+      "repo_file": "assets/heritage/khs_13984857820578004680/khs_13984857820578004680_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857820578004680/khs_13984857820578004680_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 26054216,
+      "vertices": 459059,
+      "triangles": 304120,
+      "draw_calls": 17,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4dab4f9c45cca81c0a67be51a074553802907739f9b28f3c6768a79786e9cb73"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 140330496,
+      "vertices": 571393,
+      "triangles": 461753,
+      "draw_calls": 17,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9d8e2288275b3fb2cb6c453fe1decd815dd8350e84eae849416df19a884f8711"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 909273996,
+      "vertices": 571393,
+      "triangles": 461753,
+      "draw_calls": 17,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "6509626fedf1b125021c3e25794a02e8adc51e781fe7102491f0d6b20f2afe66"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 6106304,
+      "vertices": 350374,
+      "triangles": 172164,
+      "draw_calls": 15,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8d6001576725dbcfa63906fb1a0d8637c81b0323d6e13b793827fb73ecb32dfe",
+      "repo_file": "assets/heritage/khs_13984857820578004680/khs_13984857820578004680_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857820578004680/khs_13984857820578004680_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 12981316,
+      "vertices": 358859,
+      "triangles": 181579,
+      "draw_calls": 17,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "56561d790194f17300f34d4b787711403de62f67794b1b33ce426d74b556a39f",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13984857820578004680_web.glb"
+    }
+  }
+}

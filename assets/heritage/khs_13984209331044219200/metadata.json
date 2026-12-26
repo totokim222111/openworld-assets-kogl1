@@ -1,7 +1,7 @@
 {
   "asset_id": "khs_13984209331044219200",
   "name": "Seobongchong Silla Gold Crown (Treasure No. 339)",
-  "name_ko": "서봉총 금관 (보물 제339호) (서봉총금관)",
+  "name_ko": "서봉총 금관 (보물 제339호)",
   "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 서봉총 금관 (보물 제339호) (신라왕경 / 소품, ID: 13984209331044219200).",
   "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 서봉총 금관 (보물 제339호)).",
   "category": "heritage",
@@ -91,7 +91,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "b2397e75e8985d0c2b4d8d55f039b3c6ed2000046774dde6044fca574030838b"
+      "checksum": "b2397e75e8985d0c2b4d8d55f039b3c6ed2000046774dde6044fca574030838b",
+      "repo_file": "assets/heritage/khs_13984209331044219200/khs_13984209331044219200_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209331044219200/khs_13984209331044219200_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

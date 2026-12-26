@@ -91,7 +91,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "383fb4b92808271c4e294084508a753380c86079bde14dce42a594ecb38bdf07"
+      "checksum": "383fb4b92808271c4e294084508a753380c86079bde14dce42a594ecb38bdf07",
+      "repo_file": "assets/heritage/khs_13984206769870013484/khs_13984206769870013484_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984206769870013484/khs_13984206769870013484_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

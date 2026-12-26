@@ -91,7 +91,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "de23057b5f9e8f6cd796051b2a4dc46aae4503ca06f0ebaba85846ec37156b7e"
+      "checksum": "de23057b5f9e8f6cd796051b2a4dc46aae4503ca06f0ebaba85846ec37156b7e",
+      "repo_file": "assets/nature/kr_dgk_jongmyo_15114578/kr_dgk_jongmyo_15114578_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_jongmyo_15114578/kr_dgk_jongmyo_15114578_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `khs_13984209331044219200`
-- **Asset Name**: Seobongchong Silla Gold Crown (Treasure No. 339) (서봉총 금관 (보물 제339호) (서봉총금관))
+- **Asset Name**: Seobongchong Silla Gold Crown (Treasure No. 339) (서봉총 금관 (보물 제339호))
 - **Original Author / Creator**: 국가유산청 (Korea Heritage Service)
 - **Provider / Institution**: 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)
 - **Original Source URL**: https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209331044219200

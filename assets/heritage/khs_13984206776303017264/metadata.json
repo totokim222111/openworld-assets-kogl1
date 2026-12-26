@@ -1,0 +1,152 @@
+{
+  "asset_id": "khs_13984206776303017264",
+  "name": "Damyang Soswaewon Jewoldang Pavilion (Scenic Site)",
+  "name_ko": "담양 소쇄원 제월당 (명승)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 담양 소쇄원 제월당 (명승) (우리나라 자연유산 / 건조물, ID: 13984206776303017264).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (우리나라 자연유산 · 건조물 · 담양 소쇄원 제월당 (명승)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "담양 소쇄원",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206776303017264",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206776303017264",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 담양 소쇄원 제월당 (명승)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206776303017264 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 담양 소쇄원 제월당 (명승)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206776303017264 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 133679,
+    "triangles": 131796,
+    "materials": 23,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -5.6136,
+        0,
+        -3.5514
+      ],
+      "max": [
+        5.6136,
+        7.2134,
+        3.5514
+      ],
+      "size": [
+        11.2273,
+        7.2134,
+        7.1028
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 224,924,294 B (131,796 tris) -> WEB 15,614,484 B (68,428 tris, meshopt) / VR 7,304,192 B (69,141 tris, 23 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "35b8222e8694cc0790800d8d4561f47303c95eed3fb3e831f2301646bda7a15d",
+  "downloaded_at": "2026-12-26T08:37:20Z",
+  "verified_at": "2026-12-26T08:37:20Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "우리나라 자연유산",
+    "건조물",
+    "담양 소쇄원",
+    "13984206776303017264"
+  ],
+  "preview_image": "assets/heritage/khs_13984206776303017264/preview.png",
+  "turntable_image": "assets/heritage/khs_13984206776303017264/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 803416,
+      "vertices": 29413,
+      "triangles": 16049,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dd9d43177decde803598866fb7e7df5afa6298b7de9d14f34b7d5bcb0253c1aa",
+      "repo_file": "assets/heritage/khs_13984206776303017264/khs_13984206776303017264_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984206776303017264/khs_13984206776303017264_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 17340468,
+      "vertices": 73318,
+      "triangles": 68428,
+      "draw_calls": 46,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8fe246727e98e33d8a8f7e3d1fd98f08095882d265330947490d6a54ad0dcb95"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 134618576,
+      "vertices": 73318,
+      "triangles": 68428,
+      "draw_calls": 46,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a6c403f2430fecc6b77d85e1aa90e3851a7a88ee22da194e911e4eb4ebc26b99"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 224924294,
+      "vertices": 133679,
+      "triangles": 131796,
+      "draw_calls": 117,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "35b8222e8694cc0790800d8d4561f47303c95eed3fb3e831f2301646bda7a15d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7304192,
+      "vertices": 83297,
+      "triangles": 69141,
+      "draw_calls": 23,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "99d392ed93caef4a5713210bbc14db85f16a3bdd5c449c94ae1a8ad413eaaf5d",
+      "repo_file": "assets/heritage/khs_13984206776303017264/khs_13984206776303017264_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984206776303017264/khs_13984206776303017264_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 15614484,
+      "vertices": 73318,
+      "triangles": 68428,
+      "draw_calls": 46,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "2cf90e95571f84d06bc227a4e37cf6d5c6e0861d24c1ca9136437ad06966d69b",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13984206776303017264_web.glb"
+    }
+  }
+}

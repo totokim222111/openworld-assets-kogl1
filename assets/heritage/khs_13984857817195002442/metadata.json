@@ -1,7 +1,7 @@
 {
   "asset_id": "khs_13984857817195002442",
   "name": "Gyeongju Bunhwangsa Central Main Hall (Silla Capital)",
-  "name_ko": "경주 분황사지 창건 중금당 (신라왕경) (경주 분황사지(창건 중금당))",
+  "name_ko": "경주 분황사지 창건 중금당 (신라왕경)",
   "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경주 분황사지 창건 중금당 (신라왕경) (신라왕경 / 건조물, ID: 13984857817195002442).",
   "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 건조물 · 경주 분황사지 창건 중금당 (신라왕경)).",
   "category": "heritage",
@@ -91,7 +91,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "4c0cf56544df471ea99ab0d9c1c716dc9a504e8c93a52519330ac20ce220527a"
+      "checksum": "4c0cf56544df471ea99ab0d9c1c716dc9a504e8c93a52519330ac20ce220527a",
+      "repo_file": "assets/heritage/khs_13984857817195002442/khs_13984857817195002442_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857817195002442/khs_13984857817195002442_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

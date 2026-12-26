@@ -91,7 +91,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "53b28523c787bd1451b2e3eb375a5ac9081344a9e31019f1a043dd7e7e758229"
+      "checksum": "53b28523c787bd1451b2e3eb375a5ac9081344a9e31019f1a043dd7e7e758229",
+      "repo_file": "assets/nature/kr_dgk_changgyeonggung_east_corridor_je_15114544/kr_dgk_changgyeonggung_east_corridor_je_15114544_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_changgyeonggung_east_corridor_je_15114544/kr_dgk_changgyeonggung_east_corridor_je_15114544_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

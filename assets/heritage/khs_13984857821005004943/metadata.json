@@ -1,0 +1,152 @@
+{
+  "asset_id": "khs_13984857821005004943",
+  "name": "Gyeongju Sacheonwangsa Middle Gate (Silla Capital)",
+  "name_ko": "경주 사천왕사지 중문 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경주 사천왕사지 중문 (신라왕경) (신라왕경 / 건조물, ID: 13984857821005004943).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 건조물 · 경주 사천왕사지 중문 (신라왕경)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "경주 사천왕사지(중문)",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857821005004943",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857821005004943",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 사천왕사지 중문 (신라왕경) (경주 사천왕사지(중문))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857821005004943 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 사천왕사지 중문 (신라왕경) (경주 사천왕사지(중문))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857821005004943 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 311204,
+    "triangles": 264487,
+    "materials": 16,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -6.9311,
+        0,
+        -4.7906
+      ],
+      "max": [
+        6.9311,
+        9.3585,
+        4.7906
+      ],
+      "size": [
+        13.8622,
+        9.3585,
+        9.5812
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 972,273,247 B (264,487 tris) -> WEB 12,053,884 B (149,018 tris, meshopt) / VR 4,720,052 B (137,073 tris, 21 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7a7c03d6ccf0a3d45d1b3664401dbf427036dbcd237e09878686e58dc88bd188",
+  "downloaded_at": "2026-12-26T07:39:36Z",
+  "verified_at": "2026-12-26T07:39:36Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "건조물",
+    "경주 사천왕사지(중문)",
+    "13984857821005004943"
+  ],
+  "preview_image": "assets/heritage/khs_13984857821005004943/preview.png",
+  "turntable_image": "assets/heritage/khs_13984857821005004943/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5197776,
+      "vertices": 186092,
+      "triangles": 119021,
+      "draw_calls": 21,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bcf843fce65e62328d6775b04b99dc87474ab6334638c4af5ddec003d9ba99cf",
+      "repo_file": "assets/heritage/khs_13984857821005004943/khs_13984857821005004943_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857821005004943/khs_13984857821005004943_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 21294568,
+      "vertices": 311204,
+      "triangles": 264487,
+      "draw_calls": 21,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d15d8541168decfca4e8a833e73815b12d9ec7fc9863818365beba4aa83576e0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 136912768,
+      "vertices": 311204,
+      "triangles": 264487,
+      "draw_calls": 21,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ee628f9e59eb7746846985f995c370428db5fa306a72c0a2e14a9e32c85489ff"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 972273247,
+      "vertices": 311204,
+      "triangles": 264487,
+      "draw_calls": 21,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "7a7c03d6ccf0a3d45d1b3664401dbf427036dbcd237e09878686e58dc88bd188"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4720052,
+      "vertices": 214106,
+      "triangles": 137073,
+      "draw_calls": 21,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "43f6eb342eb7ff79d3821ff8c3eeeccecc43c0f5439dc65c99e8a93c0e2fd17c",
+      "repo_file": "assets/heritage/khs_13984857821005004943/khs_13984857821005004943_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857821005004943/khs_13984857821005004943_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 12053884,
+      "vertices": 224771,
+      "triangles": 149018,
+      "draw_calls": 21,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "09c1b62635f7d838e82c58f69b8322bc25ee717e8ada7806c1eb93dac40f0b77",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13984857821005004943_web.glb"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "asset_id": "khs_13984857819976004364",
   "name": "Gyeongju Sacheonwangsa Five-Story Wooden Pagoda (Silla Capital)",
-  "name_ko": "경주 사천왕사지 목탑 (신라왕경) (경주 사천왕사지(목탑))",
+  "name_ko": "경주 사천왕사지 목탑 (신라왕경)",
   "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경주 사천왕사지 목탑 (신라왕경) (신라왕경 / 건조물, ID: 13984857819976004364).",
   "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 건조물 · 경주 사천왕사지 목탑 (신라왕경)).",
   "category": "heritage",
@@ -91,7 +91,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "6b8373f2433a9abe54dccfa076937e2735c9d9ab48253619a5328be1be7a9170"
+      "checksum": "6b8373f2433a9abe54dccfa076937e2735c9d9ab48253619a5328be1be7a9170",
+      "repo_file": "assets/heritage/khs_13984857819976004364/khs_13984857819976004364_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857819976004364/khs_13984857819976004364_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

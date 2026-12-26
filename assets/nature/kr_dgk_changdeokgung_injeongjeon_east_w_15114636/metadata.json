@@ -91,7 +91,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "fd2e87c4f6c777d8feb3dad68c6e9c1ba59bc704a1b4c99bcc3155372d41c518"
+      "checksum": "fd2e87c4f6c777d8feb3dad68c6e9c1ba59bc704a1b4c99bcc3155372d41c518",
+      "repo_file": "assets/nature/kr_dgk_changdeokgung_injeongjeon_east_w_15114636/kr_dgk_changdeokgung_injeongjeon_east_w_15114636_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_changdeokgung_injeongjeon_east_w_15114636/kr_dgk_changdeokgung_injeongjeon_east_w_15114636_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

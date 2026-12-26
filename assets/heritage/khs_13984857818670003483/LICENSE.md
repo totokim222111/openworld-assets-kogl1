@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `khs_13984857818670003483`
-- **Asset Name**: Gyeongju Sacheonwangsa Main Buddhist Hall (Geumdang) (경주 사천왕사지 금당 (신라왕경) (경주 사천왕사지(금당)))
+- **Asset Name**: Gyeongju Sacheonwangsa Main Buddhist Hall (Geumdang) (경주 사천왕사지 금당 (신라왕경))
 - **Original Author / Creator**: 국가유산청 (Korea Heritage Service)
 - **Provider / Institution**: 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)
 - **Original Source URL**: https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857818670003483

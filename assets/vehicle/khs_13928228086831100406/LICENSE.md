@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `khs_13928228086831100406`
-- **Asset Name**: Goryeo Inlaid Celadon Maebyeong Vase (Treasure No. 1783) (청자 상감국화모란유로죽문 매병 (보물 제1783호) (청자 상감국화모란유로죽문 매병 및 죽찰))
+- **Asset Name**: Goryeo Inlaid Celadon Maebyeong Vase (Treasure No. 1783) (청자 상감국화모란유로죽문 매병 (보물 제1783호))
 - **Original Author / Creator**: 국가유산청 (Korea Heritage Service)
 - **Provider / Institution**: 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)
 - **Original Source URL**: https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228086831100406

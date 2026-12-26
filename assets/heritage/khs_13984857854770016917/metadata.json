@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984857854770016917",
+  "name": "Gyeongju Nangsan Eleven-Faced Avalokitesvara Statue",
+  "name_ko": "경주 낭산 십일면 관음보살 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경주 낭산 십일면 관음보살 (신라왕경) (신라왕경 / 소품, ID: 13984857854770016917).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 경주 낭산 십일면 관음보살 (신라왕경)).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "낭산 십일면 관음보살",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857854770016917",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857854770016917",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 낭산 십일면 관음보살 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857854770016917 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 낭산 십일면 관음보살 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857854770016917 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 11516,
+    "triangles": 21676,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2844,
+        0,
+        -0.3436
+      ],
+      "max": [
+        0.2844,
+        2.0038,
+        0.3436
+      ],
+      "size": [
+        0.5688,
+        2.0038,
+        0.6871
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 578,739,509 B (21,676 tris) -> WEB 1,107,528 B (21,676 tris, meshopt) / VR 940,804 B (21,676 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "41a5c3845e09b7ffc58cfa0d1c07189d022ba57625a94952f139454a0f29da7c",
+  "downloaded_at": "2026-12-26T09:19:20Z",
+  "verified_at": "2026-12-26T09:19:20Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "낭산 십일면 관음보살",
+    "13984857854770016917"
+  ],
+  "preview_image": "assets/heritage/khs_13984857854770016917/preview.png",
+  "turntable_image": "assets/heritage/khs_13984857854770016917/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28824,
+      "vertices": 775,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "22d8bb6e1e74e141b1b9f7cfa12b6535d9fa2306abc9cd0b47daa85490f4471e",
+      "repo_file": "assets/heritage/khs_13984857854770016917/khs_13984857854770016917_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857854770016917/khs_13984857854770016917_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1424288,
+      "vertices": 11516,
+      "triangles": 21676,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "511bdb88cceb50d4c7e2b859b4473bcb22f55ebd2c4e2f80356bd0405144c3aa"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6032636,
+      "vertices": 11516,
+      "triangles": 21676,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d9f595d2db1912898c8b3bb198feb5513a5975caf0a622dc0106b85f5d330643"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 578739509,
+      "vertices": 11516,
+      "triangles": 21676,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "41a5c3845e09b7ffc58cfa0d1c07189d022ba57625a94952f139454a0f29da7c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 940804,
+      "vertices": 11516,
+      "triangles": 21676,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "262353b9f549c4645e5b5d0b9c07e8204001960b7aea89fed87b6924e61d61f6",
+      "repo_file": "assets/heritage/khs_13984857854770016917/khs_13984857854770016917_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857854770016917/khs_13984857854770016917_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1107528,
+      "vertices": 11516,
+      "triangles": 21676,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4f4084cc5e6716ec7a11e65e117bd431ebc5ba9cca6727ff1d225f8a5604950b",
+      "repo_file": "assets/heritage/khs_13984857854770016917/khs_13984857854770016917_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857854770016917/khs_13984857854770016917_web.glb"
+    }
+  }
+}

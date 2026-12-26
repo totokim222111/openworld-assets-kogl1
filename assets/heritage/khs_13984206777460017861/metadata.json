@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984206777460017861",
+  "name": "Damyang Soswaewon Terraced Flower Garden Hwagye (Scenic Site)",
+  "name_ko": "담양 소쇄원 화계 (명승)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 담양 소쇄원 화계 (명승) (우리나라 자연유산 / 건조물, ID: 13984206777460017861).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (우리나라 자연유산 · 건조물 · 담양 소쇄원 화계 (명승)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "담양 소쇄원",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206777460017861",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206777460017861",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 담양 소쇄원 화계 (명승)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206777460017861 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 담양 소쇄원 화계 (명승)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206777460017861 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 29514,
+    "triangles": 42847,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -7.6153,
+        0,
+        -6.1312
+      ],
+      "max": [
+        7.6153,
+        3.2355,
+        6.1312
+      ],
+      "size": [
+        15.2306,
+        3.2355,
+        12.2624
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 39,555,419 B (42,847 tris) -> WEB 2,353,688 B (23,559 tris, meshopt) / VR 1,470,928 B (42,847 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ef591281e71e5fa9c6b1398b77b9a6848cab6a55b906f9f580b4a9e960805fc3",
+  "downloaded_at": "2026-12-26T08:38:21Z",
+  "verified_at": "2026-12-26T08:38:21Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "우리나라 자연유산",
+    "건조물",
+    "담양 소쇄원",
+    "13984206777460017861"
+  ],
+  "preview_image": "assets/heritage/khs_13984206777460017861/preview.png",
+  "turntable_image": "assets/heritage/khs_13984206777460017861/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 137744,
+      "vertices": 4889,
+      "triangles": 3190,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9432ecd6585047ed14fc308d36d5081b4e30b3d4956bef608c87e2c3a83b640f",
+      "repo_file": "assets/heritage/khs_13984206777460017861/khs_13984206777460017861_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984206777460017861/khs_13984206777460017861_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2633568,
+      "vertices": 16278,
+      "triangles": 23559,
+      "draw_calls": 8,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "66eb1da8b5588c74dfface9fe2d87d63079adccf46756fe02a5a91d3c4db6f7e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 23832672,
+      "vertices": 16278,
+      "triangles": 23559,
+      "draw_calls": 8,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "663663bf169ee350f5c345938d86d2f24ee39ca23d50facc94efe3cbd50ddaf8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 39555419,
+      "vertices": 29514,
+      "triangles": 42847,
+      "draw_calls": 16,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ef591281e71e5fa9c6b1398b77b9a6848cab6a55b906f9f580b4a9e960805fc3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1470928,
+      "vertices": 29514,
+      "triangles": 42847,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "84ac02f7c721a750ee970578d8c84ae38b8528b302e84148702129cd90bcd036",
+      "repo_file": "assets/heritage/khs_13984206777460017861/khs_13984206777460017861_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984206777460017861/khs_13984206777460017861_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2353688,
+      "vertices": 16278,
+      "triangles": 23559,
+      "draw_calls": 8,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "599f7f96199dc19c2d1e98faac26462b5de0301f47927bbab4bfbbbc17eff317",
+      "repo_file": "assets/heritage/khs_13984206777460017861/khs_13984206777460017861_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984206777460017861/khs_13984206777460017861_web.glb"
+    }
+  }
+}

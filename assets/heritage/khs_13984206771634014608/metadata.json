@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984206771634014608",
+  "name": "Namhansanseong First South Bastion (UNESCO)",
+  "name_ko": "남한산성 제1남옹성 (유네스코)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 남한산성 제1남옹성 (유네스코) (조선시대 정치국방 / 건조물, ID: 13984206771634014608).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 정치국방 · 건조물 · 남한산성 제1남옹성 (유네스코)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "남한산성",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206771634014608",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206771634014608",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 남한산성 제1남옹성 (유네스코)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206771634014608 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 남한산성 제1남옹성 (유네스코)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206771634014608 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 141405,
+    "triangles": 86540,
+    "materials": 4,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -19.3766,
+        0,
+        -12.2248
+      ],
+      "max": [
+        19.3766,
+        5.9855,
+        12.2248
+      ],
+      "size": [
+        38.7533,
+        5.9855,
+        24.4497
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 79,308,743 B (86,540 tris) -> WEB 8,844,932 B (86,540 tris, meshopt) / VR 5,974,008 B (152,391 tris, 4 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c4b76c251cb6cb70e5d486d0f2e61bbd3ceb417bfd9e53005d1f15ce82437688",
+  "downloaded_at": "2026-12-26T09:20:33Z",
+  "verified_at": "2026-12-26T09:20:33Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 정치국방",
+    "건조물",
+    "남한산성",
+    "13984206771634014608"
+  ],
+  "preview_image": "assets/heritage/khs_13984206771634014608/preview.png",
+  "turntable_image": "assets/heritage/khs_13984206771634014608/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7945628,
+      "vertices": 259094,
+      "triangles": 143841,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1a63623741ef21a727a724664bc0253b4250835b4839ee42198bd778af02a318",
+      "repo_file": "assets/heritage/khs_13984206771634014608/khs_13984206771634014608_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984206771634014608/khs_13984206771634014608_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 11955340,
+      "vertices": 141405,
+      "triangles": 86540,
+      "draw_calls": 27,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "42616195293076a523176cc95ac895fcf90b8ce447be9bb931ccfc6093450e9d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 57947820,
+      "vertices": 141405,
+      "triangles": 86540,
+      "draw_calls": 27,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "abf27e184d712e384ea833a62cad8287e684a9efe0d940e1f4776f218f1c98cd"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 79308743,
+      "vertices": 141405,
+      "triangles": 86540,
+      "draw_calls": 27,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c4b76c251cb6cb70e5d486d0f2e61bbd3ceb417bfd9e53005d1f15ce82437688"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 5974008,
+      "vertices": 275616,
+      "triangles": 152391,
+      "draw_calls": 4,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e5f9fccf016ec1ec80180d1f6a2446554812c34acaed104005545f9a399f2475",
+      "repo_file": "assets/heritage/khs_13984206771634014608/khs_13984206771634014608_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984206771634014608/khs_13984206771634014608_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8844932,
+      "vertices": 141405,
+      "triangles": 86540,
+      "draw_calls": 27,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "26e651653b8d7fbf9f7bb431c325cf46057d15b3863dd7ca2b17ad352c390bde",
+      "repo_file": "assets/heritage/khs_13984206771634014608/khs_13984206771634014608_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984206771634014608/khs_13984206771634014608_web.glb"
+    }
+  }
+}

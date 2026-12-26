@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13928228084234100054",
+  "name": "Changdeokgung Yeongyeongdang Royal Stables",
+  "name_ko": "창덕궁 연경당 마구간",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 창덕궁 연경당 마구간 (조선시대 생활문화 / 건조물, ID: 13928228084234100054).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 생활문화 · 건조물 · 창덕궁 연경당 마구간).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "창덕궁 연경당",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084234100054",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084234100054",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 연경당 마구간'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084234100054 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 연경당 마구간'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084234100054 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 9616,
+    "triangles": 4808,
+    "materials": 7,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.8524,
+        0,
+        -2.1755
+      ],
+      "max": [
+        4.8524,
+        2.56,
+        2.1755
+      ],
+      "size": [
+        9.7048,
+        2.56,
+        4.351
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 114,257,922 B (4,808 tris) -> WEB 5,498,180 B (1,604 tris, meshopt) / VR 1,326,964 B (4,808 tris, 7 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "168f1cc05cd91e7eefde8a569db02e52999192eb31454636a9b2432712a0d29c",
+  "downloaded_at": "2026-12-26T07:16:39Z",
+  "verified_at": "2026-12-26T07:16:39Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 생활문화",
+    "건조물",
+    "창덕궁 연경당",
+    "13928228084234100054"
+  ],
+  "preview_image": "assets/heritage/khs_13928228084234100054/preview.png",
+  "turntable_image": "assets/heritage/khs_13928228084234100054/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 255412,
+      "vertices": 9446,
+      "triangles": 4582,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "89703c22f84277194798f25e02c7014807324ee216bf89ecc4bc24252bc3f439",
+      "repo_file": "assets/heritage/khs_13928228084234100054/khs_13928228084234100054_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084234100054/khs_13928228084234100054_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5573736,
+      "vertices": 3250,
+      "triangles": 1604,
+      "draw_calls": 7,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "91f192a3150f6200fb6ab5f09083dfb38af848184054dff3e015ad8c36cd8b58"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 48254100,
+      "vertices": 3250,
+      "triangles": 1604,
+      "draw_calls": 7,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "dd9ca6d5ff5363076866dc5b0a6c9b60d641f2b456fa1416a44b239641ff158f"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 114257922,
+      "vertices": 9616,
+      "triangles": 4808,
+      "draw_calls": 19,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "168f1cc05cd91e7eefde8a569db02e52999192eb31454636a9b2432712a0d29c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1326964,
+      "vertices": 9616,
+      "triangles": 4808,
+      "draw_calls": 7,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b1c8ebb2495d5411ff6d60acf2ad92dc9a49e28fdf9615775fb6ef9e47e02d15",
+      "repo_file": "assets/heritage/khs_13928228084234100054/khs_13928228084234100054_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084234100054/khs_13928228084234100054_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 5498180,
+      "vertices": 3250,
+      "triangles": 1604,
+      "draw_calls": 7,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "8657082d54aaf15609c1ed488d4211645f54766034fef4176aa017f03cff49b0",
+      "repo_file": "assets/heritage/khs_13928228084234100054/khs_13928228084234100054_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084234100054/khs_13928228084234100054_web.glb"
+    }
+  }
+}

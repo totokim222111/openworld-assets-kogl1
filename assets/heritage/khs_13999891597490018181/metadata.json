@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13999891597490018181",
+  "name": "Jeongeup Kim Myeong-gwan Historic House Caretaker Cottage 2",
+  "name_ko": "정읍 김명관 고택 호지집2",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 정읍 김명관 고택 호지집2 (조선시대 생활문화 / 건조물, ID: 13999891597490018181).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 생활문화 · 건조물 · 정읍 김명관 고택 호지집2).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "정읍 김명관 고택",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891597490018181",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891597490018181",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 정읍 김명관 고택 호지집2'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891597490018181 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 정읍 김명관 고택 호지집2'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891597490018181 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 28281,
+    "triangles": 31187,
+    "materials": 13,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -3.638,
+        0,
+        -6.4462
+      ],
+      "max": [
+        3.638,
+        5.1416,
+        6.4462
+      ],
+      "size": [
+        7.2761,
+        5.1416,
+        12.8925
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 318,094,824 B (31,187 tris) -> WEB 9,601,164 B (31,187 tris, meshopt) / VR 3,643,460 B (31,187 tris, 12 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c3876f922c37efdec788a0e4cd4c0adbc12b041761604aa419206d4c81996a85",
+  "downloaded_at": "2026-12-26T08:34:00Z",
+  "verified_at": "2026-12-26T08:34:00Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 생활문화",
+    "건조물",
+    "정읍 김명관 고택",
+    "13999891597490018181"
+  ],
+  "preview_image": "assets/heritage/khs_13999891597490018181/preview.png",
+  "turntable_image": "assets/heritage/khs_13999891597490018181/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 239608,
+      "vertices": 8692,
+      "triangles": 4966,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d6f9897f4cc01a1e83f5de426ebb1e91def5e1f5d797dca9b7b11d9b4b6efea1",
+      "repo_file": "assets/heritage/khs_13999891597490018181/khs_13999891597490018181_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13999891597490018181/khs_13999891597490018181_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10315656,
+      "vertices": 28281,
+      "triangles": 31187,
+      "draw_calls": 13,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "69e882e26c6397229fe0070fcdeab01806386b4ccde135a7228357541947fe3e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 94521036,
+      "vertices": 28281,
+      "triangles": 31187,
+      "draw_calls": 13,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2d6adef26df7b8adacf257353c2fa42910385aa65a4629270a0262525d073649"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 318094824,
+      "vertices": 28281,
+      "triangles": 31187,
+      "draw_calls": 13,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c3876f922c37efdec788a0e4cd4c0adbc12b041761604aa419206d4c81996a85"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3643460,
+      "vertices": 28281,
+      "triangles": 31187,
+      "draw_calls": 12,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "34e9b9d035c086a9091e542fdf12fe703dd3ba931a5cd3057367dda40a36e011",
+      "repo_file": "assets/heritage/khs_13999891597490018181/khs_13999891597490018181_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13999891597490018181/khs_13999891597490018181_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 9601164,
+      "vertices": 28281,
+      "triangles": 31187,
+      "draw_calls": 13,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "bbf715eecdfc4c07399bcba67f983d97ab387957fc26943ab545ea2e3ea5126a",
+      "repo_file": "assets/heritage/khs_13999891597490018181/khs_13999891597490018181_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13999891597490018181/khs_13999891597490018181_web.glb"
+    }
+  }
+}

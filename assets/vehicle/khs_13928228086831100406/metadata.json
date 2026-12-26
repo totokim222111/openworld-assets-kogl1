@@ -1,7 +1,7 @@
 {
   "asset_id": "khs_13928228086831100406",
   "name": "Goryeo Inlaid Celadon Maebyeong Vase (Treasure No. 1783)",
-  "name_ko": "청자 상감국화모란유로죽문 매병 (보물 제1783호) (청자 상감국화모란유로죽문 매병 및 죽찰)",
+  "name_ko": "청자 상감국화모란유로죽문 매병 (보물 제1783호)",
   "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 청자 상감국화모란유로죽문 매병 (보물 제1783호) (해양유산 전통선박 / 소품, ID: 13928228086831100406).",
   "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (해양유산 전통선박 · 소품 · 청자 상감국화모란유로죽문 매병 (보물 제1783호)).",
   "category": "vehicle",
@@ -91,7 +91,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "8069b7863761b9499f802fb4572aa9fea16e6e460161d1c6f9a5b119507ed5a2"
+      "checksum": "8069b7863761b9499f802fb4572aa9fea16e6e460161d1c6f9a5b119507ed5a2",
+      "repo_file": "assets/vehicle/khs_13928228086831100406/khs_13928228086831100406_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/khs_13928228086831100406/khs_13928228086831100406_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

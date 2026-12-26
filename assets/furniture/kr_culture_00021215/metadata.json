@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "94e155878525649b3bb7019c58b7088ed2b1553ecc644b848235b3b1148207a6"
+      "checksum": "94e155878525649b3bb7019c58b7088ed2b1553ecc644b848235b3b1148207a6",
+      "repo_file": "assets/furniture/kr_culture_00021215/kr_culture_00021215_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/furniture/kr_culture_00021215/kr_culture_00021215_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
@@ -129,7 +131,9 @@
       "draw_calls": 14,
       "texture_max_res": 512,
       "compression": "meshopt",
-      "checksum": "a1beba7cfdd1bc607b3af39670db777e98c8a5217a82fb059d7a47a766dec345"
+      "checksum": "a1beba7cfdd1bc607b3af39670db777e98c8a5217a82fb059d7a47a766dec345",
+      "repo_file": "assets/furniture/kr_culture_00021215/kr_culture_00021215_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/furniture/kr_culture_00021215/kr_culture_00021215_vr.glb"
     },
     "WEB": {
       "format": "GLB",
@@ -139,7 +143,9 @@
       "draw_calls": 14,
       "texture_max_res": 1024,
       "compression": "meshopt",
-      "checksum": "5ba12bd4c62a77ce6dd0e7ef32551976ba20df271fa8ab6b78eafccc3e29fc41"
+      "checksum": "5ba12bd4c62a77ce6dd0e7ef32551976ba20df271fa8ab6b78eafccc3e29fc41",
+      "repo_file": "assets/furniture/kr_culture_00021215/kr_culture_00021215_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/furniture/kr_culture_00021215/kr_culture_00021215_web.glb"
     }
   }
 }

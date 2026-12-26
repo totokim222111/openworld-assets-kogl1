@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984209347239225624",
+  "name": "Gameunsa West Pagoda Crystal Sarira Bottle (Treasure No. 366)",
+  "name_ko": "감은사지 서 삼층석탑 수정 사리병 (보물 제366호)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 감은사지 서 삼층석탑 수정 사리병 (보물 제366호) (신라왕경 / 소품, ID: 13984209347239225624).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 감은사지 서 삼층석탑 수정 사리병 (보물 제366호)).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "감은사지 서 삼층석탑 수정 사리병",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209347239225624",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209347239225624",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 감은사지 서 삼층석탑 수정 사리병 (보물 제366호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209347239225624 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 감은사지 서 삼층석탑 수정 사리병 (보물 제366호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209347239225624 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 12735,
+    "triangles": 11378,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0071,
+        0,
+        -0.0071
+      ],
+      "max": [
+        0.0071,
+        0.0298,
+        0.0071
+      ],
+      "size": [
+        0.0142,
+        0.0298,
+        0.0142
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 306,132,585 B (11,378 tris) -> WEB 591,152 B (11,378 tris, meshopt) / VR 460,928 B (11,378 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b35208e2e2081d182b9aa9cfd510537b185fc723da76059dcc353153b9433824",
+  "downloaded_at": "2026-12-26T09:42:51Z",
+  "verified_at": "2026-12-26T09:42:51Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "감은사지 서 삼층석탑 수정 사리병",
+    "13984209347239225624"
+  ],
+  "preview_image": "assets/heritage/khs_13984209347239225624/preview.png",
+  "turntable_image": "assets/heritage/khs_13984209347239225624/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 280776,
+      "vertices": 9681,
+      "triangles": 7867,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f7825e2bf33d4d77b1408b1b0960f1d6027c6b4adb90f962b70a5297132d041d",
+      "repo_file": "assets/heritage/khs_13984209347239225624/khs_13984209347239225624_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209347239225624/khs_13984209347239225624_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 855976,
+      "vertices": 12735,
+      "triangles": 11378,
+      "draw_calls": 16,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f84909c5d6be13a5a6d0cc235e0c4acc2e5546bcd44cbd1912816abad1b80395"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4585856,
+      "vertices": 12735,
+      "triangles": 11378,
+      "draw_calls": 16,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "250439bdc3557911e5782e6bdfecf1dbea8f539b67cc5584e26643e585980e90"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 306132585,
+      "vertices": 12735,
+      "triangles": 11378,
+      "draw_calls": 16,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "b35208e2e2081d182b9aa9cfd510537b185fc723da76059dcc353153b9433824"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 460928,
+      "vertices": 12735,
+      "triangles": 11378,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6cbc4359f5eff1f7a09201c29d86ac4f92968d4ed9aad7a3a60518ddb2a6dcc0",
+      "repo_file": "assets/heritage/khs_13984209347239225624/khs_13984209347239225624_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209347239225624/khs_13984209347239225624_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 591152,
+      "vertices": 12735,
+      "triangles": 11378,
+      "draw_calls": 16,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "59589deae85334a628801ee83d1c3be3948b7c78c7770aa39aa7fbd47dd223a6",
+      "repo_file": "assets/heritage/khs_13984209347239225624/khs_13984209347239225624_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209347239225624/khs_13984209347239225624_web.glb"
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "asset_id": "khs_13928228084507100091",
+  "name": "Suncheon Naganeupseong Bamboo-Rafter Folk House",
+  "name_ko": "순천 낙안읍성 대나무 서까래집 안채",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 순천 낙안읍성 대나무 서까래집 안채 (조선시대 생활문화 / 건조물, ID: 13928228084507100091).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 생활문화 · 건조물 · 순천 낙안읍성 대나무 서까래집 안채).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "순천 낙안읍성 대나무 서까래집",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084507100091",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084507100091",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 순천 낙안읍성 대나무 서까래집 안채'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084507100091 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 순천 낙안읍성 대나무 서까래집 안채'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084507100091 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 122438,
+    "triangles": 171264,
+    "materials": 19,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.0323,
+        0,
+        -5.8644
+      ],
+      "max": [
+        4.0323,
+        6.1011,
+        5.8644
+      ],
+      "size": [
+        8.0647,
+        6.1011,
+        11.7289
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 363,361,396 B (171,264 tris) -> WEB 13,123,080 B (90,381 tris, meshopt) / VR 6,864,708 B (91,883 tris, 19 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8ec0010091962d2a2d8dc7a34433ddd5059a7d98e79625aa1ffffade1a56c38c",
+  "downloaded_at": "2026-12-26T07:18:08Z",
+  "verified_at": "2026-12-26T07:18:08Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 생활문화",
+    "건조물",
+    "순천 낙안읍성 대나무 서까래집",
+    "13928228084507100091"
+  ],
+  "preview_image": "assets/heritage/khs_13928228084507100091/preview.png",
+  "turntable_image": "assets/heritage/khs_13928228084507100091/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 1099196,
+      "vertices": 38984,
+      "triangles": 27055,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b0d88daec1dd557b31ae90edcb3db59db7d04ba0075c1d1217a42633d2c35a1c",
+      "repo_file": "assets/heritage/khs_13928228084507100091/khs_13928228084507100091_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084507100091/khs_13928228084507100091_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 14711444,
+      "vertices": 68874,
+      "triangles": 103166,
+      "draw_calls": 48,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d9fe32e0a4c2a43b980148a980d29439920faa638256288c4c6c87aeb4ae5b2f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 182080716,
+      "vertices": 68874,
+      "triangles": 103166,
+      "draw_calls": 48,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c2b2ce963912610585aac951dbfb30026fa9bb8ced42b128b465c00f4bb798f1"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 363361396,
+      "vertices": 122438,
+      "triangles": 171264,
+      "draw_calls": 82,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "8ec0010091962d2a2d8dc7a34433ddd5059a7d98e79625aa1ffffade1a56c38c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 6864708,
+      "vertices": 83131,
+      "triangles": 91883,
+      "draw_calls": 19,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4cec93c52d3f062025520d8435d93a5be763b4c9b87367b0b136def8147ff8bf",
+      "repo_file": "assets/heritage/khs_13928228084507100091/khs_13928228084507100091_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084507100091/khs_13928228084507100091_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 13123080,
+      "vertices": 61414,
+      "triangles": 90381,
+      "draw_calls": 48,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "8c5eb2c0db198d852dc26b7dc7946ab744ee8f70b85cf5dd93011e6b2de3587e",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13928228084507100091_web.glb"
+    }
+  }
+}

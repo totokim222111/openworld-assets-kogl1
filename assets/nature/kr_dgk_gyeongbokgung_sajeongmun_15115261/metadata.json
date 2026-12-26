@@ -91,7 +91,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "f982c67b1e1899dc09c260d01c4260b53a90ad38f4be576fd8057f2dafdd006b"
+      "checksum": "f982c67b1e1899dc09c260d01c4260b53a90ad38f4be576fd8057f2dafdd006b",
+      "repo_file": "assets/nature/kr_dgk_gyeongbokgung_sajeongmun_15115261/kr_dgk_gyeongbokgung_sajeongmun_15115261_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/nature/kr_dgk_gyeongbokgung_sajeongmun_15115261/kr_dgk_gyeongbokgung_sajeongmun_15115261_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",

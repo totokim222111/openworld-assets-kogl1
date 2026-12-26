@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984857853353015910",
+  "name": "Hwangnyongsa Chaljubongi Inner Reliquary Casket (Silla Capital)",
+  "name_ko": "황룡사찰주본기 사리갖춤 내함 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 황룡사찰주본기 사리갖춤 내함 (신라왕경) (신라왕경 / 소품, ID: 13984857853353015910).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 황룡사찰주본기 사리갖춤 내함 (신라왕경)).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "황룡사찰주본기 사리갖춤 내함",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857853353015910",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857853353015910",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 황룡사찰주본기 사리갖춤 내함 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857853353015910 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 황룡사찰주본기 사리갖춤 내함 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857853353015910 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 25059,
+    "triangles": 38146,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4725,
+        0,
+        -0.0043
+      ],
+      "max": [
+        0.4725,
+        0.235,
+        0.0043
+      ],
+      "size": [
+        0.9451,
+        0.235,
+        0.0086
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 657,563,364 B (38,146 tris) -> WEB 838,612 B (38,146 tris, meshopt) / VR 735,732 B (34,992 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "63050ed054d86250248c6d8a66268b98ef9e74670c56fb5bc0a84af127c37bef",
+  "downloaded_at": "2026-12-26T07:34:08Z",
+  "verified_at": "2026-12-26T07:34:08Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "황룡사찰주본기 사리갖춤 내함",
+    "13984857853353015910"
+  ],
+  "preview_image": "assets/heritage/khs_13984857853353015910/preview.png",
+  "turntable_image": "assets/heritage/khs_13984857853353015910/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 56996,
+      "vertices": 1954,
+      "triangles": 1481,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c3cf6354a574fe75eda90f7d9cef6915e96e36c915e4081cf844ed87cf3b8ba9",
+      "repo_file": "assets/heritage/khs_13984857853353015910/khs_13984857853353015910_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857853353015910/khs_13984857853353015910_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1517032,
+      "vertices": 25059,
+      "triangles": 38146,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "14d42e54de17ab57c5a6f161ba373f66f8876194628eff7fe5c13fe86666a752"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6001628,
+      "vertices": 25059,
+      "triangles": 38146,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "cb02c8a50c3dd70819166d2fa8e04fdeecccc5b8e109fa0e1ec0000430ae464e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 657563364,
+      "vertices": 25059,
+      "triangles": 38146,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "63050ed054d86250248c6d8a66268b98ef9e74670c56fb5bc0a84af127c37bef"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 735732,
+      "vertices": 23348,
+      "triangles": 34992,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ae7c8baf9b36f171dbc9b616ccd8c4c0691a675582544c702ad410b60144d747",
+      "repo_file": "assets/heritage/khs_13984857853353015910/khs_13984857853353015910_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857853353015910/khs_13984857853353015910_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 838612,
+      "vertices": 25059,
+      "triangles": 38146,
+      "draw_calls": 8,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "44fa52ffc3d622e6ac5828f8c476ddebc7391dd2a6fc7381c6418cbe1711d32f",
+      "repo_file": "assets/heritage/khs_13984857853353015910/khs_13984857853353015910_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857853353015910/khs_13984857853353015910_web.glb"
+    }
+  }
+}

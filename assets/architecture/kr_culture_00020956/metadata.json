@@ -89,7 +89,9 @@
       "draw_calls": 1,
       "texture_max_res": 0,
       "compression": "none",
-      "checksum": "78ee32c0cd428f0fb3943eb012d2112166b842222d46875e9ae8166656b669b5"
+      "checksum": "78ee32c0cd428f0fb3943eb012d2112166b842222d46875e9ae8166656b669b5",
+      "repo_file": "assets/architecture/kr_culture_00020956/kr_culture_00020956_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_culture_00020956/kr_culture_00020956_collision.glb"
     },
     "DESKTOP": {
       "format": "GLB",
