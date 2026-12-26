@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13999891676817077229",
+  "name": "Changdeokgung Daejojeon Phoenixes Royal Mural (Bonghwangdo)",
+  "name_ko": "창덕궁 대조전 봉황도 (국가등록문화유산)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 창덕궁 대조전 봉황도 (국가등록문화유산) (조선시대 궁궐문화 / 소품, ID: 13999891676817077229).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 궁궐문화 · 소품 · 창덕궁 대조전 봉황도 (국가등록문화유산)).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "창덕궁 대조전 봉황도",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891676817077229",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891676817077229",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 대조전 봉황도 (국가등록문화유산)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891676817077229 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 대조전 봉황도 (국가등록문화유산)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891676817077229 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 24,
+    "triangles": 12,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.8954,
+        0,
+        -0.0245
+      ],
+      "max": [
+        2.8954,
+        2.0038,
+        0.0245
+      ],
+      "size": [
+        5.7908,
+        2.0038,
+        0.049
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 28,398,559 B (12 tris) -> WEB 450,968 B (12 tris, meshopt) / VR 102,892 B (12 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ed44df95a7fb0ed646b2a6acac50e78abf5084a3fa92cb09e572a8eed10478e5",
+  "downloaded_at": "2026-12-26T13:49:25Z",
+  "verified_at": "2026-12-26T13:49:25Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 궁궐문화",
+    "소품",
+    "창덕궁 대조전 봉황도",
+    "13999891676817077229"
+  ],
+  "preview_image": "assets/heritage/khs_13999891676817077229/preview.png",
+  "turntable_image": "assets/heritage/khs_13999891676817077229/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 1792,
+      "vertices": 24,
+      "triangles": 12,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "24889e7477385f896f0898a645fba5bee79f6140007285a2b5038645b6ad6f74",
+      "repo_file": "assets/heritage/khs_13999891676817077229/khs_13999891676817077229_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13999891676817077229/khs_13999891676817077229_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 450476,
+      "vertices": 24,
+      "triangles": 12,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c22482a38fd8878135d375e5cc5076bef5409910d1d5e7d4a4e5c86316a42805"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9901220,
+      "vertices": 24,
+      "triangles": 12,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "dc170510226cbf7673f3a411d020a40d15fd6ace72c942b97e22900251c74774"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 28398559,
+      "vertices": 24,
+      "triangles": 12,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ed44df95a7fb0ed646b2a6acac50e78abf5084a3fa92cb09e572a8eed10478e5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 102892,
+      "vertices": 24,
+      "triangles": 12,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5387a692380da22aeb4b351243aefed84db236a2a386e17904641ba57835da93",
+      "repo_file": "assets/heritage/khs_13999891676817077229/khs_13999891676817077229_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13999891676817077229/khs_13999891676817077229_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 450968,
+      "vertices": 24,
+      "triangles": 12,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "e0c8d9e19a24d23d1e8e0f2d23bfc33f37cf8dc90b6d100c4f87f95b4562c620",
+      "repo_file": "assets/heritage/khs_13999891676817077229/khs_13999891676817077229_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13999891676817077229/khs_13999891676817077229_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "khs_13930303882283018849",
+  "name": "Busan Oryukdo Coastal Islands (Scenic Site No. 24)",
+  "name_ko": "부산 오륙도 (명승 제24호)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 부산 오륙도 (명승 제24호) (우리나라 자연유산 / 자연유산, ID: 13930303882283018849).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (우리나라 자연유산 · 자연유산 · 부산 오륙도 (명승 제24호)).",
+  "category": "nature",
+  "subcategory": "자연유산",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "부산 오륙도",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930303882283018849",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930303882283018849",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 부산 오륙도 (명승 제24호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930303882283018849 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 부산 오륙도 (명승 제24호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930303882283018849 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "OBJ",
+    "vertices": 1048281,
+    "triangles": 359999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -326.2422,
+        0,
+        -38.8119
+      ],
+      "max": [
+        326.2422,
+        1313.2189,
+        38.8119
+      ],
+      "size": [
+        652.4844,
+        1313.2189,
+        77.6238
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 70.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 107,271,695 B (359,999 tris) -> WEB 12,966,856 B (358,969 tris, meshopt) / VR 12,880,204 B (358,969 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "162c09e6c131f6c4ee3b9eff7e76222cd85abcfeeb89b20245daa489d44d71bf",
+  "downloaded_at": "2026-12-26T13:52:12Z",
+  "verified_at": "2026-12-26T13:52:12Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "우리나라 자연유산",
+    "자연유산",
+    "부산 오륙도",
+    "13930303882283018849"
+  ],
+  "preview_image": "assets/nature/khs_13930303882283018849/preview.png",
+  "turntable_image": "assets/nature/khs_13930303882283018849/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 29311132,
+      "vertices": 1041965,
+      "triangles": 358563,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c042d0abf32ea511a120b5ff9371261ce83560f622c5d8a8a9f0df57a6776718"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 38266684,
+      "vertices": 1046514,
+      "triangles": 358969,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a08fd92fa1737b66365cf52d3879c2eecab9aa7da88a053e6f5c974b91423358"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 38339604,
+      "vertices": 1048281,
+      "triangles": 359999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0637fbfa798b4aa0967365b8610d47aea72e0fb9a16be7794eaebfb4bb11c1e2"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 107271695,
+      "vertices": 1048281,
+      "triangles": 359999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "162c09e6c131f6c4ee3b9eff7e76222cd85abcfeeb89b20245daa489d44d71bf"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 12880204,
+      "vertices": 1046514,
+      "triangles": 358969,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7145289dbe3bddebb413f7e7c9ef2d9cb152f2e2af58fc936ad05fb0a728b1a4",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13930303882283018849_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 12966856,
+      "vertices": 1046514,
+      "triangles": 358969,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "232a0a27d74561119221db845d11a46e8f31ab33bb3e79ede75ab5bbd07debb2",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13930303882283018849_web.glb"
+    }
+  }
+}

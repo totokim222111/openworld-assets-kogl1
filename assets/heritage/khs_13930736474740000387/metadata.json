@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13930736474740000387",
+  "name": "Silla Royal Capital White Porcelain Jar",
+  "name_ko": "신라왕경 백자 항아리",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 신라왕경 백자 항아리 (신라왕경 / 소품, ID: 13930736474740000387).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 신라왕경 백자 항아리).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474740000387",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474740000387",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 신라왕경 백자 항아리'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474740000387 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 신라왕경 백자 항아리'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474740000387 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 12411,
+    "triangles": 13200,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0511,
+        0,
+        -0.0511
+      ],
+      "max": [
+        0.0511,
+        0.0949,
+        0.0511
+      ],
+      "size": [
+        0.1021,
+        0.0949,
+        0.1021
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 51,853,182 B (13,200 tris) -> WEB 618,548 B (13,200 tris, meshopt) / VR 291,204 B (13,200 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8e01620b1d2b769bec6e9f42edd15e0ab6e37d41b69387a712cf55b627877e5d",
+  "downloaded_at": "2026-12-26T14:00:50Z",
+  "verified_at": "2026-12-26T14:00:50Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "korea",
+    "13930736474740000387"
+  ],
+  "preview_image": "assets/heritage/khs_13930736474740000387/preview.png",
+  "turntable_image": "assets/heritage/khs_13930736474740000387/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 235492,
+      "vertices": 7875,
+      "triangles": 7538,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e1d3b12d13d0b28052634f51de956d59da436f605ba8671842bc136704c1ef4e",
+      "repo_file": "assets/heritage/khs_13930736474740000387/khs_13930736474740000387_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13930736474740000387/khs_13930736474740000387_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 900436,
+      "vertices": 12411,
+      "triangles": 13200,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2c716aa2618b479277a6c18f8d9990221b6e661420423de9d5deba0ad8a2ec00"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9625100,
+      "vertices": 12411,
+      "triangles": 13200,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f9189d21e19a6106e4583f7c61ce5e811747a8a6551b9ea88e0e05b7c3846e9c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 51853182,
+      "vertices": 12411,
+      "triangles": 13200,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "8e01620b1d2b769bec6e9f42edd15e0ab6e37d41b69387a712cf55b627877e5d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 291204,
+      "vertices": 12411,
+      "triangles": 13200,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "be92c0bf8bdf7b1e6ef39d436158abc9d689b72bb239e76beb3b4482143a9908",
+      "repo_file": "assets/heritage/khs_13930736474740000387/khs_13930736474740000387_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13930736474740000387/khs_13930736474740000387_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 618548,
+      "vertices": 12411,
+      "triangles": 13200,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "022017ddb94898873676d074654e121250231d16797408e2bdf11819b2422fea",
+      "repo_file": "assets/heritage/khs_13930736474740000387/khs_13930736474740000387_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13930736474740000387/khs_13930736474740000387_web.glb"
+    }
+  }
+}

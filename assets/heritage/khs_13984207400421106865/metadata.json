@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984207400421106865",
+  "name": "Gyeongbokgung Royal Banquet Gayageum Zither",
+  "name_ko": "경복궁 연향 가야금",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경복궁 연향 가야금 (조선시대 궁궐문화 / 소품, ID: 13984207400421106865).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 궁궐문화 · 소품 · 경복궁 연향 가야금).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "경복궁",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207400421106865",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207400421106865",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 연향 가야금'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207400421106865 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 연향 가야금'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207400421106865 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 31152,
+    "triangles": 48147,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8106,
+        0,
+        -0.1925
+      ],
+      "max": [
+        0.8106,
+        0.151,
+        0.1925
+      ],
+      "size": [
+        1.6212,
+        0.151,
+        0.385
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 14,378,162 B (48,147 tris) -> WEB 1,565,100 B (48,147 tris, meshopt) / VR 621,444 B (34,975 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3128f507a9e6f88f40858bba294070be54aa508f49af4e8a54b562489a772981",
+  "downloaded_at": "2026-12-26T14:17:02Z",
+  "verified_at": "2026-12-26T14:17:02Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 궁궐문화",
+    "소품",
+    "경복궁",
+    "13984207400421106865"
+  ],
+  "preview_image": "assets/heritage/khs_13984207400421106865/preview.png",
+  "turntable_image": "assets/heritage/khs_13984207400421106865/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 53824,
+      "vertices": 1853,
+      "triangles": 1358,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "459f36c2d4f75d5c2ff55d3e922f625d9b2ac415c8f660fcfab4dff9e9d2c335",
+      "repo_file": "assets/heritage/khs_13984207400421106865/khs_13984207400421106865_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984207400421106865/khs_13984207400421106865_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2412332,
+      "vertices": 31152,
+      "triangles": 48147,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9418411ba0927c6bf23960cbb38aecccef8caa9e8b75c359b9b2e71354745745"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 11812124,
+      "vertices": 31152,
+      "triangles": 48147,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a1d472caafcf26d876fcd4798241cc3be8c675a72df51e3e79aeff29409dee98"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 14378162,
+      "vertices": 31152,
+      "triangles": 48147,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "3128f507a9e6f88f40858bba294070be54aa508f49af4e8a54b562489a772981"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 621444,
+      "vertices": 23444,
+      "triangles": 34975,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0bf59301660a7c2631ce8fb85e93be70b75e7e36f88f67c1a64361f43c114930",
+      "repo_file": "assets/heritage/khs_13984207400421106865/khs_13984207400421106865_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984207400421106865/khs_13984207400421106865_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1565100,
+      "vertices": 31152,
+      "triangles": 48147,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "bac2366856fd540815693300080e8538a0ddf077df28040a3301fcedf195422a",
+      "repo_file": "assets/heritage/khs_13984207400421106865/khs_13984207400421106865_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984207400421106865/khs_13984207400421106865_web.glb"
+    }
+  }
+}

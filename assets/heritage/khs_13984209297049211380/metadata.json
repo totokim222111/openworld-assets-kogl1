@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984209297049211380",
+  "name": "Gyeongju Woljeonggyo Bridge Stone Pier (Silla Capital)",
+  "name_ko": "경주 월정교 교각 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경주 월정교 교각 (신라왕경) (신라왕경 / 건조물, ID: 13984209297049211380).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 건조물 · 경주 월정교 교각 (신라왕경)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "경주 춘양교지와 월정교지(월정교 교각)",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209297049211380",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209297049211380",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 월정교 교각 (신라왕경) (경주 춘양교지와 월정교지(월정교 교각))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209297049211380 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 월정교 교각 (신라왕경) (경주 춘양교지와 월정교지(월정교 교각))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209297049211380 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 82605,
+    "triangles": 61592,
+    "materials": 4,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -21.1089,
+        0,
+        -7.8405
+      ],
+      "max": [
+        21.1089,
+        5.8146,
+        7.8405
+      ],
+      "size": [
+        42.2178,
+        5.8146,
+        15.681
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,199,783,184 B (61,592 tris) -> WEB 3,964,168 B (61,592 tris, meshopt) / VR 1,799,156 B (50,781 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "08cd2cc68b6345368502477d6eb49e9ec27e636864dad6825dd16c8dea4c5a2c",
+  "downloaded_at": "2026-12-26T13:55:30Z",
+  "verified_at": "2026-12-26T13:55:30Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "건조물",
+    "경주 춘양교지와 월정교지(월정교 교각)",
+    "13984209297049211380"
+  ],
+  "preview_image": "assets/heritage/khs_13984209297049211380/preview.png",
+  "turntable_image": "assets/heritage/khs_13984209297049211380/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 2251324,
+      "vertices": 68941,
+      "triangles": 49628,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "619f51dce650cbf5226741e97d53bc9f944d304745c2259bb5d9483ca25d148f",
+      "repo_file": "assets/heritage/khs_13984209297049211380/khs_13984209297049211380_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209297049211380/khs_13984209297049211380_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5857904,
+      "vertices": 82605,
+      "triangles": 61592,
+      "draw_calls": 4,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9e27dd2492fe8d4f306bc18c10769e2268aee9a466b647f3827ce34d6f7030e2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 27198608,
+      "vertices": 82605,
+      "triangles": 61592,
+      "draw_calls": 4,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "95c71fce812b9c2b54477426b9ea2b69d3459af8ad69ee517fb5c17fdb3e9549"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 1199783184,
+      "vertices": 82605,
+      "triangles": 61592,
+      "draw_calls": 4,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "08cd2cc68b6345368502477d6eb49e9ec27e636864dad6825dd16c8dea4c5a2c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1799156,
+      "vertices": 73623,
+      "triangles": 50781,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9761ee54bd039dfb4b83a0edfe2e2d6955682d161f7ecfd2907d63a9c8cf1c61",
+      "repo_file": "assets/heritage/khs_13984209297049211380/khs_13984209297049211380_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209297049211380/khs_13984209297049211380_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3964168,
+      "vertices": 82605,
+      "triangles": 61592,
+      "draw_calls": 4,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "d4ad677748ddc669217e0fac86002e1bd9c8d7ef20da62f18d53a851243f1581",
+      "repo_file": "assets/heritage/khs_13984209297049211380/khs_13984209297049211380_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209297049211380/khs_13984209297049211380_web.glb"
+    }
+  }
+}

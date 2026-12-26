@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984857885691033860",
+  "name": "Gyeongju Tomb of King Naemul Stone Incense Table",
+  "name_ko": "경주 내물왕릉 향로석 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경주 내물왕릉 향로석 (신라왕경) (신라왕경 / 소품, ID: 13984857885691033860).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 경주 내물왕릉 향로석 (신라왕경)).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "내물왕릉 향로석",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857885691033860",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857885691033860",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 내물왕릉 향로석 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857885691033860 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 내물왕릉 향로석 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857885691033860 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 8667,
+    "triangles": 16068,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6507,
+        0,
+        -0.2347
+      ],
+      "max": [
+        0.6507,
+        0.6047,
+        0.2347
+      ],
+      "size": [
+        1.3014,
+        0.6047,
+        0.4694
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 344,593,211 B (16,068 tris) -> WEB 1,144,976 B (16,068 tris, meshopt) / VR 958,564 B (16,068 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bb19a6db0707469cfcd5782662155033874467c0d31d64a8c1127b648b1878c7",
+  "downloaded_at": "2026-12-26T13:54:23Z",
+  "verified_at": "2026-12-26T13:54:23Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "내물왕릉 향로석",
+    "13984857885691033860"
+  ],
+  "preview_image": "assets/heritage/khs_13984857885691033860/preview.png",
+  "turntable_image": "assets/heritage/khs_13984857885691033860/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28276,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f59b2c64dd073f70d842df578b8475f19b638f63ffcf0b9bb20a71aa2d6f0d3f",
+      "repo_file": "assets/heritage/khs_13984857885691033860/khs_13984857885691033860_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857885691033860/khs_13984857885691033860_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1382348,
+      "vertices": 8667,
+      "triangles": 16068,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "476867a132e44b5dff70d15c492b3b290b7aae9d330a19ff738326cf40eac7d5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6522084,
+      "vertices": 8667,
+      "triangles": 16068,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ced3d10618c31a93ed2083787c5bff6a0d6f2cad96404c582140331dfc48fbef"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 344593211,
+      "vertices": 8667,
+      "triangles": 16068,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "bb19a6db0707469cfcd5782662155033874467c0d31d64a8c1127b648b1878c7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 958564,
+      "vertices": 8667,
+      "triangles": 16068,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "de82b6927b57fe3e0d1db601b02c1c48219c61dfedaa5262109f4f3e25ed443b",
+      "repo_file": "assets/heritage/khs_13984857885691033860/khs_13984857885691033860_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857885691033860/khs_13984857885691033860_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1144976,
+      "vertices": 8667,
+      "triangles": 16068,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fe8429db9c76f2e7ff216bfcf7deec6827f7ef55449994ee966706fb357bd5d8",
+      "repo_file": "assets/heritage/khs_13984857885691033860/khs_13984857885691033860_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857885691033860/khs_13984857885691033860_web.glb"
+    }
+  }
+}

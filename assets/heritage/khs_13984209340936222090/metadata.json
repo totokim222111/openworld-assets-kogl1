@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984209340936222090",
+  "name": "Smile of Silla — Gyeongju Human-Faced Roof-End Tile (Treasure No. 2010)",
+  "name_ko": "경주 얼굴무늬 수막새 (보물 제2010호)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경주 얼굴무늬 수막새 (보물 제2010호) (신라왕경 / 소품, ID: 13984209340936222090).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 경주 얼굴무늬 수막새 (보물 제2010호)).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "경주 얼굴무늬 수막새",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209340936222090",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209340936222090",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 얼굴무늬 수막새 (보물 제2010호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209340936222090 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 얼굴무늬 수막새 (보물 제2010호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209340936222090 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 356840,
+    "triangles": 713639,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1956,
+        0,
+        -0.39
+      ],
+      "max": [
+        1.1956,
+        2.5517,
+        0.39
+      ],
+      "size": [
+        2.3913,
+        2.5517,
+        0.7799
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 91.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,609,826,427 B (713,639 tris) -> WEB 1,432,764 B (90,000 tris, meshopt) / VR 940,004 B (34,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a73f0cea65dce16cc65a4597138004636f572e09925f648b6d053a6104b580ab",
+  "downloaded_at": "2026-12-26T14:34:22Z",
+  "verified_at": "2026-12-26T14:34:22Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "경주 얼굴무늬 수막새",
+    "13984209340936222090"
+  ],
+  "preview_image": "assets/heritage/khs_13984209340936222090/preview.png",
+  "turntable_image": "assets/heritage/khs_13984209340936222090/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 258180,
+      "vertices": 7138,
+      "triangles": 14272,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b75feb6a9b42a61116dc15791838a1f729ea78117a3fc42b25979f86e22b74f6",
+      "repo_file": "assets/heritage/khs_13984209340936222090/khs_13984209340936222090_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209340936222090/khs_13984209340936222090_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 8066904,
+      "vertices": 150015,
+      "triangles": 299996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "bad2da6811fd5fce3949eb912180e29186773a9c5eebb1c766c9c5088b11cfb3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 22272504,
+      "vertices": 356840,
+      "triangles": 713639,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b8e68fa7212dc7a9b7d290c75f1f69c9af7989bda5648b39899f8cea62450885"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 1609826427,
+      "vertices": 356840,
+      "triangles": 713639,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "a73f0cea65dce16cc65a4597138004636f572e09925f648b6d053a6104b580ab"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 940004,
+      "vertices": 17500,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c8ad98bbadfae248962cb908be69cbbf62de4feef481142c6c18896af7fe0cb2",
+      "repo_file": "assets/heritage/khs_13984209340936222090/khs_13984209340936222090_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209340936222090/khs_13984209340936222090_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1432764,
+      "vertices": 45007,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "83bf6179409f9b5065ac6830e16e924501f09f843f803e7f3f9c04777434fb6c",
+      "repo_file": "assets/heritage/khs_13984209340936222090/khs_13984209340936222090_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209340936222090/khs_13984209340936222090_web.glb"
+    }
+  }
+}

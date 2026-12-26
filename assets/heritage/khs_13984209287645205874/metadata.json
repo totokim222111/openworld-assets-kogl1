@@ -1,0 +1,152 @@
+{
+  "asset_id": "khs_13984209287645205874",
+  "name": "Gyeongju Inwangdong Temple Site Cruciform Hall (Silla Capital)",
+  "name_ko": "경주 인왕동 사지 십자형건물지 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경주 인왕동 사지 십자형건물지 (신라왕경) (신라왕경 / 건조물, ID: 13984209287645205874).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 건조물 · 경주 인왕동 사지 십자형건물지 (신라왕경)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "경주 인왕동 사지(십자형건물지(V01))",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209287645205874",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209287645205874",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 인왕동 사지 십자형건물지 (신라왕경) (경주 인왕동 사지(십자형건물지(V01)))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209287645205874 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 인왕동 사지 십자형건물지 (신라왕경) (경주 인왕동 사지(십자형건물지(V01)))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209287645205874 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 406305,
+    "triangles": 537358,
+    "materials": 31,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -11.7171,
+        0,
+        -9.1348
+      ],
+      "max": [
+        11.7171,
+        10.1902,
+        9.1348
+      ],
+      "size": [
+        23.4342,
+        10.1902,
+        18.2696
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,425,739,829 B (537,358 tris) -> WEB 14,142,892 B (95,154 tris, meshopt) / VR 5,322,332 B (57,713 tris, 31 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "71503b09f238a72ad9f3ac17a44a94d9816f943b0ba36bd891bab053739f7085",
+  "downloaded_at": "2026-12-26T14:14:59Z",
+  "verified_at": "2026-12-26T14:14:59Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "건조물",
+    "경주 인왕동 사지(십자형건물지(V01))",
+    "13984209287645205874"
+  ],
+  "preview_image": "assets/heritage/khs_13984209287645205874/preview.png",
+  "turntable_image": "assets/heritage/khs_13984209287645205874/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 597160,
+      "vertices": 21232,
+      "triangles": 14399,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9cdd08cd361f38434754d3d7eef6db14ccb26a8cd6d1d6a029341866d7c0a3c8",
+      "repo_file": "assets/heritage/khs_13984209287645205874/khs_13984209287645205874_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209287645205874/khs_13984209287645205874_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 23259472,
+      "vertices": 258198,
+      "triangles": 300329,
+      "draw_calls": 64,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c91363072e0cd2c127d29931c48d9fc3e86d14ec55d0378f00d332c5aaf3d7fc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 227842832,
+      "vertices": 406305,
+      "triangles": 537358,
+      "draw_calls": 64,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d22aa0ac5233cc9b904e7e1da82c8f81579512c8a864970097571e09b3c3c8d4"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 1425739829,
+      "vertices": 406305,
+      "triangles": 537358,
+      "draw_calls": 64,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "71503b09f238a72ad9f3ac17a44a94d9816f943b0ba36bd891bab053739f7085"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 5322332,
+      "vertices": 80098,
+      "triangles": 57713,
+      "draw_calls": 31,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "113cd3288c9f5ed1b186ae6a8e9eafa9f4022ed74e973781bd61bbca74578d69",
+      "repo_file": "assets/heritage/khs_13984209287645205874/khs_13984209287645205874_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209287645205874/khs_13984209287645205874_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 14142892,
+      "vertices": 112131,
+      "triangles": 95154,
+      "draw_calls": 64,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "6ce2250f6ceb2eb56913d09d10f5f68c4b63b803e81f2011d856dde75c8c072e",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13984209287645205874_web.glb"
+    }
+  }
+}

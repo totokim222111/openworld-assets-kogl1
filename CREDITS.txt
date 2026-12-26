@@ -1,5 +1,5 @@
 # CREDITS — OpenWorld 3D Assets — 공공누리 제1유형 (KOGL Type 1)
-# Generated: 2026-12-26T10:33:09Z
+# Generated: 2026-12-26T16:04:58Z
 # License Policy: 대한민국 공공누리 제1유형 (KOGL Type 1: 출처표시). 출처표시·변형 사실 고지·비보증 준수 조건으로 상업적 이용, 가공, 웹·게임·VR 배포 및 재배포 가능.
 # Include the entries below when using these assets in games, videos, or WebXR worlds.
 ========================================================================================
@@ -22,11 +22,65 @@
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736471910000010
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 서라벌 천년왕경 신라금 (신라 가야금)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736471910000010 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[khs_13930736473617000237] Silla Gilt-Bronze Phoenix-Shaped Ornament (금동제 봉황형장식구 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736473617000237
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동제 봉황형장식구 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736473617000237 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930736473625000238] Silla Gilt-Bronze Ceremonial Scissors (금동제 가위 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736473625000238
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동제 가위 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736473625000238 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [khs_13930736473941000285] Silla Carved Granite Stone Lantern (Gyeongju) (신라왕경 석등)
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736473941000285
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 신라왕경 석등'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736473941000285 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930736474002000294] Silla Gilt-Bronze Seated Bodhisattva Votive Plaque (금동보살좌상(판불) (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474002000294
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동보살좌상(판불)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474002000294 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930736474021000296] Silla Gilt-Bronze Amitabha Triad Votive Plaque (금동아미타삼존불(판불) (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474021000296
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동아미타삼존불(판불)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474021000296 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930736474030000297] Silla Gilt-Bronze Standing Buddha Statue I (금동여래입상 1 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474030000297
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동여래입상 1 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474030000297 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930736474042000298] Silla Gilt-Bronze Standing Buddha Statue II (금동여래입상 2 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474042000298
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동여래입상 2 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474042000298 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930736474049000299] Silla Gilt-Bronze Standing Buddha Statue III (금동여래입상 3 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474049000299
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동여래입상 3 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474049000299 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930736474056000300] Silla Gilt-Bronze Standing Buddha Statue IV (금동여래입상 4 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474056000300
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동여래입상 4 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474056000300 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930736474063000301] Silla Gilt-Bronze Seated Buddha Statue (금동제여래좌상 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474063000301
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동제여래좌상'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474063000301 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [khs_13930736474113000306] Silla Canopy Seated Buddha Relief Plaque (신라왕경 천개부 독존화불 좌불상)
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
@@ -34,11 +88,41 @@
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474113000306
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 신라왕경 천개부 독존화불 좌불상'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474113000306 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[khs_13930736474119000307] Silla Gilt-Bronze Bodhisattva Votive Plaque (금동보살판불 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474119000307
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동보살판불 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474119000307 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930736474162000313] Silla Gilt-Bronze Ceremonial Stirrup (금동제 발걸이 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474162000313
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동제 발걸이 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474162000313 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930736474358000339] Silla Gilt-Bronze Royal Dome Helmet (신라 금동제 투구 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474358000339
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 신라 금동제 투구 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474358000339 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930736474466000351] Silla Royal Gold Incense Burner with Lion Legs (신라 금향로 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474466000351
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 신라 금향로 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474466000351 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [khs_13930736474473000352] Silla Horseback Rider Vessel (National Treasure No. 91) (기마인물형토기 (국보 제91호))
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474473000352
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 기마인물형토기 (국보 제91호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474473000352 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930736474740000387] Silla Royal Capital White Porcelain Jar (신라왕경 백자 항아리)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474740000387
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 신라왕경 백자 항아리'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474740000387 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [khs_13930736475148000428] Silla Royal Silver Crown with Gold Spangles (신라 은관 (신라왕경))
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
@@ -46,11 +130,53 @@
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736475148000428
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 신라 은관 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736475148000428 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[khs_13984209356034230361] Silla Bronze Lidded Vessel with Bird Finial (새모양 장식 청동 합 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209356034230361
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 새모양 장식 청동 합 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209356034230361 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [khs_13984209358006231535] Hwangnyongsa Gilt-Bronze Phoenix Padlock (황룡사지 금동봉황장식 자물쇠)
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209358006231535
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 황룡사지 금동봉황장식 자물쇠 (황룡사지 금동봉황장식자물쇠)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209358006231535 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984209366972235975] Gyeongju Wolji Pond Owl-Tail Roof Finial (Chimi) (경주 월지 치미 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209366972235975
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 월지 치미 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209366972235975 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984209371102238335] Silla Gilt-Bronze Horse Harness Pendant (금동 말띠 드리개 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209371102238335
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동 말띠 드리개 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209371102238335 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984209389868248026] Silla Kalavinka Celestial Bird Roof-End Tile (Sumaksae) (가릉빈가무늬 수막새 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209389868248026
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 가릉빈가무늬 수막새 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209389868248026 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984209391735249052] Silla Gilt-Bronze Phoenix-Motif Royal Padlock (금동봉황장식 자물쇠 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209391735249052
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동봉황장식 자물쇠 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209391735249052 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984209392118249238] Silla Gilt-Bronze Temple Wind Chime (Pungtak) (금동제풍탁 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209392118249238
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동제풍탁 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209392118249238 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984209407806257288] Silla Gilt-Bronze Celestial Musician Figurine (Akcheonsang) (금동악천상 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209407806257288
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동악천상'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209407806257288 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [khs_13984209410806258813] Silla Gold-and-Silver Inlaid Bronze Incense Burner (청동금은입사 향로 (신라왕경))
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
@@ -2278,6 +2404,12 @@
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209342670223083
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동반가사유상 (국보 제83호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209342670223083 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[khs_13984209344944224347] Silla Gilt-Bronze Sutra Casket (Gyeonghap) (금동제 경합 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209344944224347
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동제 경합 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209344944224347 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [khs_13984209345328224582] Long-Necked Jar with Clay Figurines (National Treasure No. 195) (토우장식 장경호 (국보 제195호))
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
@@ -2295,6 +2427,12 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209351760227922
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금제여래좌상 (국보 제80호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209351760227922 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984857838619007869] Silla Bronze Guardian Lion Weight Finial (사자 청동추 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857838619007869
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 사자 청동추 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857838619007869 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [khs_13984857839058008066] Gyeongju Bunhwangsa Stone Standing Avalokitesvara (경주 분황사 석조관음보살입상 (신라왕경))
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
@@ -2331,6 +2469,12 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857858487018739
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 선림원지 금동보살입상 (보물)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857858487018739 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984857885691033860] Gyeongju Tomb of King Naemul Stone Incense Table (경주 내물왕릉 향로석 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857885691033860
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 내물왕릉 향로석 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857885691033860 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [kr_culture_00004810] Korea Culture 3D Asset (00004810) - 엘리베이터 안내 (엘리베이터 안내)
   Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
@@ -2565,6 +2709,24 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014713&pageNo=1&category=D01
   Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D Asset (00014713) - 제주목관아-공통-난간-1'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000014713&pageNo=1&category=D01 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930736474010000295] Silla Gilt-Bronze Standing Vairocana Buddha (금동비로자나불입상 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474010000295
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동비로자나불입상'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474010000295 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984209390228248200] Silla Moon & Rabbit Relief Roof-End Tile (Sumaksae) (달과 토끼무늬 수막새 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209390228248200
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 달과 토끼무늬 수막새 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209390228248200 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984209393755250058] Silla Gilt-Bronze Dragon-Head Finial Ornament (금동제 용머리장식 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209393755250058
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동제 용머리장식 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209393755250058 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [kr_culture_00005093] Korea Culture 3D Asset (00005093) - 쓰레기통 2 (쓰레기통 2)
   Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
@@ -3028,6 +3190,12 @@
   Source   : https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104111&pageNo=1&category=0000007656
   Credit   : 본 저작물은 '한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Culture 3D (00104111) - 청춘의 십자로 발굴 당시 질산염 필름 캔'(한국문화정보원 (KCISA) / 문화체육관광부)을(를) 이용하였으며, 원본은 https://www.culture.go.kr/data/rlstdat/rlstdatDtlView.do?clrcsId=DCM00000000000104111&pageNo=1&category=0000007656 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[khs_13984209340936222090] Smile of Silla — Gyeongju Human-Faced Roof-End Tile (Treasure No. 2010) (경주 얼굴무늬 수막새 (보물 제2010호))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209340936222090
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 얼굴무늬 수막새 (보물 제2010호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209340936222090 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [kr_culture_00020990] Korea Culture 3D Asset (00020990) - 김포통진-지게(FrameCarrier) (김포통진-지게(FrameCarrier))
   Provider : 한국문화정보원 / 문화체육관광부 (문화포털 공공누리 제1유형) | Author: 한국문화정보원 (KCISA) / 문화체육관광부
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
@@ -3124,6 +3292,30 @@
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084234100054
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 연경당 마구간'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084234100054 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[khs_13928228084242100055] Changdeokgung Yeongyeongdang Men's Quarters (Sarangchae) (창덕궁 연경당 사랑채)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084242100055
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 연경당 사랑채'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084242100055 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13928228084266100058] Changdeokgung Yeongyeongdang Main Quarters (Anchae) (창덕궁 연경당 안채)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084266100058
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 연경당 안채'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084266100058 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13928228084281100060] Changdeokgung Yeongyeongdang Jangnakmun Gate (창덕궁 연경당 장락문)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084281100060
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 연경당 장락문'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084281100060 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13928228084288100061] Changdeokgung Yeongyeongdang Jangyangmun Gate (창덕궁 연경당 장양문(사랑문))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084288100061
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 연경당 장양문(사랑문)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084288100061 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [khs_13928228084324100066] Seoul Unhyeongung Palace Main Gatehouse (서울 운현궁 대문채)
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
@@ -3135,6 +3327,12 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084331100067
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 서울 운현궁 동행각'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084331100067 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13928228084352100070] Seoul Unhyeongung West Corridor Raised Gate (Soseuldaemun) (서울 운현궁 서행각 중문(솟을대문))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084352100070
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 서울 운현궁 서행각 중문(솟을대문)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084352100070 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [khs_13928228084374100073] Suncheon Naganeupseong L-Shaped Thatched Folk House (Anchae) (순천 낙안읍성 ㄱ자집 안채 (국가민속문화재))
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
@@ -3208,6 +3406,12 @@
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084589100102
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 태안해저유물 마도1호선 (고려 침몰선)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084589100102 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[khs_13928228084762100125] Unhyeongung Royal White Porcelain Lidded Bowl with Gilt Plum Blossoms (운현궁 백자금채이화문유개발)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084762100125
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 운현궁 백자금채이화문유개발 (서울 운현궁)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084762100125 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [khs_13928228086101100306] Gyeongbokgung Geunjeongjeon Ceremonial Royal Fan B (경복궁 근정전 의장 부채B)
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
@@ -3261,6 +3465,30 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930303467158017775
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 천연기념물 소쩍새'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930303467158017775 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930303882283018849] Busan Oryukdo Coastal Islands (Scenic Site No. 24) (부산 오륙도 (명승 제24호))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930303882283018849
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 부산 오륙도 (명승 제24호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930303882283018849 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930736473529000229] Silla Gilt-Bronze Monster-Mask Door Knocker (Gwimyeon) (금동제 귀면 문고리 장식 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736473529000229
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동제 귀면 문고리 장식 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736473529000229 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930736473536000230] Silla Gilt-Bronze Openwork Door-Ring Ornament (금동제 문고리 투조장식 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736473536000230
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동제 문고리 투조장식 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736473536000230 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13930736474086000303] Silla Gilt-Bronze Flame Mandorla Halo (금동광배 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474086000303
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동광배'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474086000303 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [khs_13984206766067011229] Namhansanseong Sueojangdae West Command Post (UNESCO) (남한산성 수어장대 (보물))
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
@@ -3424,6 +3652,12 @@
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206809222034503
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 조선통신사선 (전통 외교선박)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984206809222034503 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[khs_13984207325458058381] Gyeongbokgung Hyangwonjeong Pavilion (Treasure No. 1761) (경복궁 향원정 (보물 제1761호))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207325458058381
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 향원정 (보물 제1761호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207325458058381 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [khs_13984207327164059319] Gyeongbokgung Sinmumun North Fortress Gate (경복궁 신무문 (북문))
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
@@ -3466,11 +3700,23 @@
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207331419062066
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 집옥재 광림문'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207331419062066 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[khs_13984207332199062644] Gyeongbokgung Geonchunmun East Gate (경복궁 건춘문)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207332199062644
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 건춘문'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207332199062644 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [khs_13984207333075063278] Gyeongbokgung Geonchunmun Royal Gate Guardhouse (경복궁 건춘문수문장청)
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207333075063278
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 건춘문수문장청'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207333075063278 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984207333960063885] Gyeongbokgung Yeongchumun Royal Gate Guardhouse (경복궁 영추문수문장청)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207333960063885
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 영추문수문장청'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207333960063885 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [khs_13984207335318064709] Gyeongbokgung South Guard Commander Office (Namsobujangcheong) (경복궁 남소부장청)
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
@@ -3538,6 +3784,12 @@
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207341292069357
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 강녕전 흠경각'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207341292069357 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[khs_13984207341625069603] Gyeongbokgung Gangnyeongjeon Hamwonjeon Hall (경복궁 강녕전 함원전)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207341625069603
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 강녕전 함원전'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207341625069603 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [khs_13984207342002069923] Gyeongbokgung Sujeongjeon Royal Hall (Treasure No. 1760) (경복궁 수정전 (보물))
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
@@ -3549,6 +3801,12 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207342698070613
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 궐내각사 숭양문'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207342698070613 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984207343038070982] Gyeongbokgung Gwollaegaksa Bincheong Cabinet Hall (경복궁 궐내각사 빈청)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207343038070982
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 궐내각사 빈청'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207343038070982 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [khs_13984207343404071214] Gyeongbokgung Gwollaegaksa Seonjeongwancheong Royal Guard Office (경복궁 궐내각사 선전관청)
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
@@ -3580,17 +3838,41 @@
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207346817073945
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 궐내각사 대전장방'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207346817073945 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[khs_13984207347180074259] Gyeongbokgung Gwollaegaksa Naegak Royal Library Office (경복궁 궐내각사 내각)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207347180074259
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 궐내각사 내각'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207347180074259 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984207347984074861] Gyeongbokgung Geoncheonggung Jangandang Residence (경복궁 건청궁 장안당)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207347984074861
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 건청궁 장안당'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207347984074861 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [khs_13984207348410075127] Gyeongbokgung Geoncheonggung Gonnyeonghap Royal Residence (경복궁 건청궁 곤녕합)
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207348410075127
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 건청궁 곤녕합'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207348410075127 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[khs_13984207348857075491] Gyeongbokgung Geoncheonggung Boksudang Hall (경복궁 건청궁 복수당)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207348857075491
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 건청궁 복수당'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207348857075491 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [khs_13984207350656076607] Gyeongbokgung Geoncheonggung Gakgamcheong Pavilion (경복궁 건청궁 각감청)
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207350656076607
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 건청궁 각감청'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207350656076607 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984207351093076980] Gyeongbokgung Heungnyemun Royal Gate (경복궁 흥례문)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207351093076980
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 흥례문'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207351093076980 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [khs_13984207351580077218] Gyeongbokgung Yeongjegyo Royal Granite Arch Bridge (경복궁 흥례문 영제교·어구)
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
@@ -3610,6 +3892,18 @@
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207354370079062
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 광화문 용성문'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207354370079062 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[khs_13984207356214080298] Gyeongbokgung Donggung Jaseondang Crown Prince Hall (경복궁 동궁 자선당)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207356214080298
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 동궁 자선당'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207356214080298 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984207356681080527] Gyeongbokgung Donggung Bihyeongak Royal Study Hall (경복궁 동궁 비현각)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207356681080527
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 동궁 비현각'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207356681080527 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [khs_13984207357168080888] Gyeongbokgung Crown Prince Gyejodang Hall (경복궁 동궁 계조당)
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
@@ -3621,6 +3915,60 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207364156085130
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 자경전 십장생 굴뚝 (보물) (경복궁 자경전 십장생굴뚝)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207364156085130 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984207364798085572] Gyeongbokgung Sojubang Naesojubang Inner Royal Kitchen (경복궁 내소주방)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207364798085572
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 내소주방'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207364798085572 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984207365370085807] Gyeongbokgung Sojubang Oesojubang Outer Royal Kitchen (경복궁 소주방 외소주방)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207365370085807
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 소주방 외소주방'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207365370085807 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984207367699087303] Gyeongbokgung Taewonjeon Royal Shrine Hall (경복궁 태원전)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207367699087303
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 태원전'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207367699087303 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984207369082088275] Gyeongbokgung Taewonjeon Gongmukjae Hall (경복궁 태원전 공묵재)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207369082088275
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 태원전 공묵재'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207369082088275 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984207373310090925] Gyeongbokgung Mangyeongjeon Royal Residence (경복궁 만경전)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207373310090925
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 만경전'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207373310090925 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984207400421106865] Gyeongbokgung Royal Banquet Gayageum Zither (경복궁 연향 가야금)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207400421106865
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경복궁 연향 가야금'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984207400421106865 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984209287645205874] Gyeongju Inwangdong Temple Site Cruciform Hall (Silla Capital) (경주 인왕동 사지 십자형건물지 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209287645205874
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 인왕동 사지 십자형건물지 (신라왕경) (경주 인왕동 사지(십자형건물지(V01)))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209287645205874 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984209297049211380] Gyeongju Woljeonggyo Bridge Stone Pier (Silla Capital) (경주 월정교 교각 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209297049211380
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 월정교 교각 (신라왕경) (경주 춘양교지와 월정교지(월정교 교각))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209297049211380 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984209297452211675] Gyeongju Chunyanggyo Bridge Stone Pier (Silla Capital) (경주 춘양교 교각 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209297452211675
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 춘양교 교각 (신라왕경) (경주 춘양교지와 월정교지(춘양교 교각))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209297452211675 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [khs_13984209361600233126] Gilt-Bronze Octagonal Reliquary Box (Silla Capital) (금동 팔각 사리 합 (신라왕경))
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
@@ -3645,6 +3993,12 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209390957248682
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 신라왕경 불상 불탑무늬 벽돌'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209390957248682 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984209407526257034] Silla Gilt-Bronze Miniature Three-Story Pagoda (금동 삼층 소탑 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209407526257034
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동 삼층 소탑'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209407526257034 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [khs_13984857814638000835] Gyeongju Bunhwangsa First Rebuilt Main Hall (Silla Capital) (경주 분황사지 1차중건 금당 (신라왕경))
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
@@ -3730,6 +4084,12 @@
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891575476001435
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경운궁 양이재 (국가등록문화유산)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891575476001435 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[khs_13999891593883015252] Deoksugung Hamnyeongjeon Hall (Treasure No. 820) (덕수궁 함녕전 (보물 제820호))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891593883015252
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 덕수궁 함녕전 (보물 제820호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891593883015252 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [khs_13999891594273015638] Jeongeup Kim Myeong-gwan Historic House Outer Servants Quarters (정읍 김명관 고택 바깥행랑채)
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
@@ -3789,6 +4149,54 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891602064021815
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창경궁 영춘헌 및 집복헌'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891602064021815 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13999891609744027804] Changgyeonggung Gwancheondae Royal Observatory (Treasure No. 851) (창경궁 관천대 (보물 제851호))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891609744027804
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창경궁 관천대 (보물 제851호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891609744027804 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13999891636756048030] Changdeokgung Donhwamun Eopilchimigak Pavilion (창덕궁 돈화문 어필치미각)
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891636756048030
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 돈화문 어필치미각'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891636756048030 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13999891666075069077] Changdeokgung Geumcheongyo Royal Stone Bridge (Treasure No. 1762) (창덕궁 금천교 (보물 제1762호))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891666075069077
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 금천교 (보물 제1762호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891666075069077 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13999891669884072076] Changdeokgung Daejojeon Mother-of-Pearl Royal Dressing Mirror (Treasure) (창덕궁 대조전 나전체경 (보물))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891669884072076
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 대조전 나전체경 (보물)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891669884072076 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13999891676342076843] Changdeokgung Daejojeon White Cranes Royal Mural (Baekhakdo) (창덕궁 대조전 백학도 (국가등록문화유산))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891676342076843
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 대조전 백학도 (국가등록문화유산)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891676342076843 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13999891676817077229] Changdeokgung Daejojeon Phoenixes Royal Mural (Bonghwangdo) (창덕궁 대조전 봉황도 (국가등록문화유산))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891676817077229
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 대조전 봉황도 (국가등록문화유산)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891676817077229 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13999891677227077692] Changdeokgung Huijeongdang Mount Geumgangsan Royal Mural (창덕궁 희정당 금강산만물초승경도 (국가등록문화유산))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891677227077692
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 희정당 금강산만물초승경도 (국가등록문화유산)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891677227077692 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13999891677635078020] Changdeokgung Huijeongdang Chongseokjeong Pavilion Royal Mural (창덕궁 희정당 총석정절경도 (국가등록문화유산))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891677635078020
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 희정당 총석정절경도 (국가등록문화유산)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891677635078020 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [khs_13999891691364087865] Changdeokgung Yeongyeongdang Royal Scholar Residence (Treasure) (창덕궁 연경당 (보물))
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
@@ -4491,6 +4899,24 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857853353015910
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 황룡사찰주본기 사리갖춤 내함 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857853353015910 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13984857891003036892] Silla Gilt-Bronze Dragon-Head Flagpole Finial (Danggan Yongdu) (금동 당간 용두 (신라왕경))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857891003036892
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동 당간 용두'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857891003036892 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13999891666415069422] Changdeokgung Geumcheongyo Carved Stone Turtle (Treasure) (창덕궁 금천교 거북이 (보물))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891666415069422
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 금천교 거북이 (보물)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891666415069422 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[khs_13999891666835069761] Changdeokgung Geumcheongyo Carved Stone Haetae Guardian (Treasure) (창덕궁 금천교 해태 (보물))
+  Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891666835069761
+  Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 금천교 해태 (보물)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891666835069761 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [khs_gyeongbokgung_chwihyang_bridge] Gyeongbokgung Hyangwonjeong Chwihyanggyo Wooden Bridge (경복궁 향원정 취향교)
   Provider : 대한민국 국가유산청 (Korea Heritage Service) | Author: 국가유산청 (Korea Heritage Service)

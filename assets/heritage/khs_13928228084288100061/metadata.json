@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13928228084288100061",
+  "name": "Changdeokgung Yeongyeongdang Jangyangmun Gate",
+  "name_ko": "창덕궁 연경당 장양문(사랑문)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 창덕궁 연경당 장양문(사랑문) (조선시대 생활문화 / 건조물, ID: 13928228084288100061).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 생활문화 · 건조물 · 창덕궁 연경당 장양문(사랑문)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "창덕궁 연경당",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084288100061",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084288100061",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 연경당 장양문(사랑문)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084288100061 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 연경당 장양문(사랑문)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084288100061 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 18231,
+    "triangles": 16788,
+    "materials": 5,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.8905,
+        0,
+        -2.7199
+      ],
+      "max": [
+        1.8905,
+        4.9846,
+        2.7199
+      ],
+      "size": [
+        3.7811,
+        4.9846,
+        5.4399
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 112,106,657 B (16,788 tris) -> WEB 1,362,256 B (16,788 tris, meshopt) / VR 436,788 B (16,788 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "47217fcd2e3122a9e93eadf9125fe8811c00ff68bbbeb79a9980099d75a196b4",
+  "downloaded_at": "2026-12-26T13:39:58Z",
+  "verified_at": "2026-12-26T13:39:58Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 생활문화",
+    "건조물",
+    "창덕궁 연경당",
+    "13928228084288100061"
+  ],
+  "preview_image": "assets/heritage/khs_13928228084288100061/preview.png",
+  "turntable_image": "assets/heritage/khs_13928228084288100061/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 206408,
+      "vertices": 7532,
+      "triangles": 4070,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4968dcb70191ba4f2d14e45eb6d52ff746706244472acc6bf90c5eed5df03333",
+      "repo_file": "assets/heritage/khs_13928228084288100061/khs_13928228084288100061_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084288100061/khs_13928228084288100061_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1808364,
+      "vertices": 18231,
+      "triangles": 16788,
+      "draw_calls": 5,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e291301db719d6e2a242b79eeb1909640d1a53eee8238b5671c17011b23ede46"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 11444260,
+      "vertices": 18231,
+      "triangles": 16788,
+      "draw_calls": 5,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c4fd682990cd9fbddb59f167214866a4e7bc1a48f986be3d238ce033efe1f879"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 112106657,
+      "vertices": 18231,
+      "triangles": 16788,
+      "draw_calls": 5,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "47217fcd2e3122a9e93eadf9125fe8811c00ff68bbbeb79a9980099d75a196b4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 436788,
+      "vertices": 18231,
+      "triangles": 16788,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "270cc0f06e6512ff70e58f3355c9eb08becfd414a5338671fb5d0d7b62890b8e",
+      "repo_file": "assets/heritage/khs_13928228084288100061/khs_13928228084288100061_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084288100061/khs_13928228084288100061_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1362256,
+      "vertices": 18231,
+      "triangles": 16788,
+      "draw_calls": 5,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "9030c149d7adff59ba2c76617965c1ccde3e2a3cb975ce18d09858e75912cda6",
+      "repo_file": "assets/heritage/khs_13928228084288100061/khs_13928228084288100061_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084288100061/khs_13928228084288100061_web.glb"
+    }
+  }
+}

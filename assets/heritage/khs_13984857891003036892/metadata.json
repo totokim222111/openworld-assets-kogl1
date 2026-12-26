@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984857891003036892",
+  "name": "Silla Gilt-Bronze Dragon-Head Flagpole Finial (Danggan Yongdu)",
+  "name_ko": "금동 당간 용두 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 금동 당간 용두 (신라왕경 / 소품, ID: 13984857891003036892).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 금동 당간 용두).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "금동 당간 용두",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857891003036892",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857891003036892",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동 당간 용두'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857891003036892 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동 당간 용두'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984857891003036892 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 11243,
+    "triangles": 19692,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1341,
+        0,
+        -0.3296
+      ],
+      "max": [
+        0.1341,
+        0.654,
+        0.3296
+      ],
+      "size": [
+        0.2682,
+        0.654,
+        0.6592
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 514,389,356 B (19,692 tris) -> WEB 1,089,044 B (19,692 tris, meshopt) / VR 911,408 B (19,692 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "51276ed6d2fddfda36450a08ab2eb3c64c0c8d7e9bf69050aa0fc6bbb79f2c29",
+  "downloaded_at": "2026-12-26T13:49:18Z",
+  "verified_at": "2026-12-26T13:49:18Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "금동 당간 용두",
+    "13984857891003036892"
+  ],
+  "preview_image": "assets/heritage/khs_13984857891003036892/preview.png",
+  "turntable_image": "assets/heritage/khs_13984857891003036892/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 29568,
+      "vertices": 808,
+      "triangles": 1494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "709f2307f34c5f3d5b6b94495af401ed5193060bfcfb732087142d5792980e86",
+      "repo_file": "assets/heritage/khs_13984857891003036892/khs_13984857891003036892_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857891003036892/khs_13984857891003036892_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1388016,
+      "vertices": 11243,
+      "triangles": 19692,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "45653b1e488f9c03609aa12acb5d888f2b8287390c06742c3c4110157e6764df"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6536736,
+      "vertices": 11243,
+      "triangles": 19692,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f3c89c5d0b379a6965e2a4004898ad263c1a2c12f74d992a26369d3a13c9d916"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 514389356,
+      "vertices": 11243,
+      "triangles": 19692,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "51276ed6d2fddfda36450a08ab2eb3c64c0c8d7e9bf69050aa0fc6bbb79f2c29"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 911408,
+      "vertices": 11243,
+      "triangles": 19692,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ce31aed20e9b0109e6ceacfdd6beeb1c320ab27cad4c7f936688b39b0321c439",
+      "repo_file": "assets/heritage/khs_13984857891003036892/khs_13984857891003036892_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857891003036892/khs_13984857891003036892_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1089044,
+      "vertices": 11243,
+      "triangles": 19692,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0784c579034577fc6c6c16dff910de9306c574181544cb5c2c51431a7b953e16",
+      "repo_file": "assets/heritage/khs_13984857891003036892/khs_13984857891003036892_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984857891003036892/khs_13984857891003036892_web.glb"
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13928228084352100070",
+  "name": "Seoul Unhyeongung West Corridor Raised Gate (Soseuldaemun)",
+  "name_ko": "서울 운현궁 서행각 중문(솟을대문)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 서울 운현궁 서행각 중문(솟을대문) (조선시대 생활문화 / 건조물, ID: 13928228084352100070).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 생활문화 · 건조물 · 서울 운현궁 서행각 중문(솟을대문)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "서울 운현궁",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084352100070",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084352100070",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 서울 운현궁 서행각 중문(솟을대문)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084352100070 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 서울 운현궁 서행각 중문(솟을대문)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084352100070 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 81007,
+    "triangles": 61020,
+    "materials": 7,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.6016,
+        0,
+        -2.4673
+      ],
+      "max": [
+        2.6016,
+        5.5898,
+        2.4673
+      ],
+      "size": [
+        5.2032,
+        5.5898,
+        4.9346
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 175,119,914 B (61,020 tris) -> WEB 3,382,156 B (60,028 tris, meshopt) / VR 1,201,404 B (39,021 tris, 5 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d5bec4a400eff46911e25e7f0e5e09592f51143fb57c556a814a8d67e4641999",
+  "downloaded_at": "2026-12-26T13:41:48Z",
+  "verified_at": "2026-12-26T13:41:48Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 생활문화",
+    "건조물",
+    "서울 운현궁",
+    "13928228084352100070"
+  ],
+  "preview_image": "assets/heritage/khs_13928228084352100070/preview.png",
+  "turntable_image": "assets/heritage/khs_13928228084352100070/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 1597420,
+      "vertices": 58012,
+      "triangles": 33988,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "402a3c89d2b491f886f613df133338490445a18fb263f0de550eb103d0295c39",
+      "repo_file": "assets/heritage/khs_13928228084352100070/khs_13928228084352100070_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084352100070/khs_13928228084352100070_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5545712,
+      "vertices": 78955,
+      "triangles": 60028,
+      "draw_calls": 10,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f15649042760f2cee145c74060636a43e91725708996dad98579a5ba1b07b442"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 29462192,
+      "vertices": 78955,
+      "triangles": 60028,
+      "draw_calls": 10,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a1cc14cf132cd6216fcf5a8a1e1862336150621ec4174f27ddf58fbb683425f5"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 175119914,
+      "vertices": 81007,
+      "triangles": 61020,
+      "draw_calls": 11,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "d5bec4a400eff46911e25e7f0e5e09592f51143fb57c556a814a8d67e4641999"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1201404,
+      "vertices": 64631,
+      "triangles": 39021,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d034a629f3ef452405015990eaa1a1573483e5bad02d900031b56cc6b668b765",
+      "repo_file": "assets/heritage/khs_13928228084352100070/khs_13928228084352100070_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084352100070/khs_13928228084352100070_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3382156,
+      "vertices": 78955,
+      "triangles": 60028,
+      "draw_calls": 10,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "0b4f716229964bf017aff806ae6f3035e6ef8e0784502f9fab908b550b4f815d",
+      "repo_file": "assets/heritage/khs_13928228084352100070/khs_13928228084352100070_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084352100070/khs_13928228084352100070_web.glb"
+    }
+  }
+}

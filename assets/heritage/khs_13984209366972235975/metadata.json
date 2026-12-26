@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984209366972235975",
+  "name": "Gyeongju Wolji Pond Owl-Tail Roof Finial (Chimi)",
+  "name_ko": "경주 월지 치미 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 경주 월지 치미 (신라왕경) (신라왕경 / 소품, ID: 13984209366972235975).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 경주 월지 치미 (신라왕경)).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "경주 월지 치미",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209366972235975",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209366972235975",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 월지 치미 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209366972235975 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 월지 치미 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209366972235975 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 13325,
+    "triangles": 10022,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0842,
+        0,
+        -0.1922
+      ],
+      "max": [
+        0.0842,
+        0.5392,
+        0.1922
+      ],
+      "size": [
+        0.1684,
+        0.5392,
+        0.3845
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 38,988,379 B (10,022 tris) -> WEB 777,812 B (10,022 tris, meshopt) / VR 439,112 B (10,022 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f434e87f521f602cafa49fb4b6cecd750a98aa2b5b1ebfba6e4f42c19484c7cb",
+  "downloaded_at": "2026-12-26T14:17:11Z",
+  "verified_at": "2026-12-26T14:17:11Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "경주 월지 치미",
+    "13984209366972235975"
+  ],
+  "preview_image": "assets/heritage/khs_13984209366972235975/preview.png",
+  "turntable_image": "assets/heritage/khs_13984209366972235975/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 295516,
+      "vertices": 10157,
+      "triangles": 8418,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "260658b06ce549d1a2d00c90c56a7953ad8269452670a3fd0bd98385d43e7e17",
+      "repo_file": "assets/heritage/khs_13984209366972235975/khs_13984209366972235975_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209366972235975/khs_13984209366972235975_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1065480,
+      "vertices": 13325,
+      "triangles": 10022,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c6c1f2238927cbecf73131bac900e12897ad3e6bb109f1820f41e6adc9520bf4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5963576,
+      "vertices": 13325,
+      "triangles": 10022,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "339dc3c8a67606bc4ecede3d2e17c314100de567787a6cc199e776e0c729c710"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 38988379,
+      "vertices": 13325,
+      "triangles": 10022,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f434e87f521f602cafa49fb4b6cecd750a98aa2b5b1ebfba6e4f42c19484c7cb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 439112,
+      "vertices": 13325,
+      "triangles": 10022,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1eab935ff73a492c5e45ac219e5acc06abb6c16b65f96195407765ee5e3c39b5",
+      "repo_file": "assets/heritage/khs_13984209366972235975/khs_13984209366972235975_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209366972235975/khs_13984209366972235975_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 777812,
+      "vertices": 13325,
+      "triangles": 10022,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "7cdbfec7ef0efa6982036ad7f99cc7a473b001c1de6fa4797b1d96144625cacd",
+      "repo_file": "assets/heritage/khs_13984209366972235975/khs_13984209366972235975_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209366972235975/khs_13984209366972235975_web.glb"
+    }
+  }
+}

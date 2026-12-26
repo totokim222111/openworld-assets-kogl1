@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984209407806257288",
+  "name": "Silla Gilt-Bronze Celestial Musician Figurine (Akcheonsang)",
+  "name_ko": "금동악천상 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 금동악천상 (신라왕경 / 소품, ID: 13984209407806257288).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 금동악천상).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "금동악천상",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209407806257288",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209407806257288",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동악천상'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209407806257288 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동악천상'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209407806257288 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 367750,
+    "triangles": 720000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0296,
+        0,
+        -0.0264
+      ],
+      "max": [
+        0.0296,
+        0.0936,
+        0.0264
+      ],
+      "size": [
+        0.0592,
+        0.0936,
+        0.0529
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 241,553,526 B (720,000 tris) -> WEB 2,709,632 B (90,000 tris, meshopt) / VR 814,912 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "670dd4e9574822a908431c12ddf8e8bb2872ae282a9b37f31842f46abdd95639",
+  "downloaded_at": "2026-12-26T13:44:03Z",
+  "verified_at": "2026-12-26T13:44:03Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "금동악천상",
+    "13984209407806257288"
+  ],
+  "preview_image": "assets/heritage/khs_13984209407806257288/preview.png",
+  "turntable_image": "assets/heritage/khs_13984209407806257288/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 259832,
+      "vertices": 7178,
+      "triangles": 14400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "423c78a863eb1c6225b60bcd42f6362af12f4d41db64aa2c1154fa796306fa8a",
+      "repo_file": "assets/heritage/khs_13984209407806257288/khs_13984209407806257288_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209407806257288/khs_13984209407806257288_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10572656,
+      "vertices": 156853,
+      "triangles": 300000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "cac581dd3e5834d9b4628ffaaa8f8d4aefbbdc09e130ed7ff385532020722ab3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 36835764,
+      "vertices": 367750,
+      "triangles": 720000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f162c828d9ba8e55220fae2dd7cc25c46c0bfad8a520c079c391b87fe852b4e1"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 241553526,
+      "vertices": 367750,
+      "triangles": 720000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "670dd4e9574822a908431c12ddf8e8bb2872ae282a9b37f31842f46abdd95639"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 814912,
+      "vertices": 20207,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c5cd421f91437b7928d5453c268f9c2ac9d35c349cd46df4e5f59f14270214fa",
+      "repo_file": "assets/heritage/khs_13984209407806257288/khs_13984209407806257288_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209407806257288/khs_13984209407806257288_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2709632,
+      "vertices": 49849,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "b2ddedf5741f9a8a6a6f92622a5166c33cd715a4129610a097089c0a9ef9d975",
+      "repo_file": "assets/heritage/khs_13984209407806257288/khs_13984209407806257288_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209407806257288/khs_13984209407806257288_web.glb"
+    }
+  }
+}

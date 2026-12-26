@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13984209392118249238",
+  "name": "Silla Gilt-Bronze Temple Wind Chime (Pungtak)",
+  "name_ko": "금동제풍탁 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 금동제풍탁 (신라왕경) (신라왕경 / 소품, ID: 13984209392118249238).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 금동제풍탁 (신라왕경)).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "금동제풍탁",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209392118249238",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209392118249238",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동제풍탁 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209392118249238 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동제풍탁 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209392118249238 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 360289,
+    "triangles": 719276,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0293,
+        0,
+        -0.0124
+      ],
+      "max": [
+        0.0293,
+        0.0585,
+        0.0124
+      ],
+      "size": [
+        0.0586,
+        0.0585,
+        0.0248
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 164,931,958 B (719,276 tris) -> WEB 941,392 B (89,998 tris, meshopt) / VR 350,220 B (34,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "52be2aa0099e5728dbec5c34646562304bb55cee508a822e627486e34b10592b",
+  "downloaded_at": "2026-12-26T14:25:00Z",
+  "verified_at": "2026-12-26T14:25:00Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "금동제풍탁",
+    "13984209392118249238"
+  ],
+  "preview_image": "assets/heritage/khs_13984209392118249238/preview.png",
+  "turntable_image": "assets/heritage/khs_13984209392118249238/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 260840,
+      "vertices": 7221,
+      "triangles": 14384,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "306210480f3666162d29d1dbf1d7e418608d2e05e2255375821733e6241fa4bd",
+      "repo_file": "assets/heritage/khs_13984209392118249238/khs_13984209392118249238_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209392118249238/khs_13984209392118249238_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 8728784,
+      "vertices": 150539,
+      "triangles": 299998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "95b65864c30a9b54731f4698a9700669ac7ab9edc4a002de6573f9b96f343e13"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 27327692,
+      "vertices": 360289,
+      "triangles": 719276,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ce60935d62bfde6afab1636d5e92744867d09fa30e403597a9f967f57e0245fa"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 164931958,
+      "vertices": 360289,
+      "triangles": 719276,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "52be2aa0099e5728dbec5c34646562304bb55cee508a822e627486e34b10592b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 350220,
+      "vertices": 17717,
+      "triangles": 34999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0695cecf62b519e83cdc31a71c1e9c45775f9108197686ba818323e170ee3b94",
+      "repo_file": "assets/heritage/khs_13984209392118249238/khs_13984209392118249238_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209392118249238/khs_13984209392118249238_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 941392,
+      "vertices": 45343,
+      "triangles": 89998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "6faaa7558025ab34585d5ea3e57f8e5310e4be04bef8c0b31482e1f52d7a5d42",
+      "repo_file": "assets/heritage/khs_13984209392118249238/khs_13984209392118249238_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13984209392118249238/khs_13984209392118249238_web.glb"
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13999891669884072076",
+  "name": "Changdeokgung Daejojeon Mother-of-Pearl Royal Dressing Mirror (Treasure)",
+  "name_ko": "창덕궁 대조전 나전체경 (보물)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 창덕궁 대조전 나전체경 (보물) (조선시대 궁궐문화 / 소품, ID: 13999891669884072076).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 궁궐문화 · 소품 · 창덕궁 대조전 나전체경 (보물)).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "창덕궁 대조전",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891669884072076",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891669884072076",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 대조전 나전체경 (보물)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891669884072076 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 대조전 나전체경 (보물)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891669884072076 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 28458,
+    "triangles": 19944,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4849,
+        0,
+        -0.3432
+      ],
+      "max": [
+        0.4849,
+        2.1538,
+        0.3432
+      ],
+      "size": [
+        0.9698,
+        2.1538,
+        0.6865
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 37,266,771 B (19,944 tris) -> WEB 692,700 B (19,944 tris, meshopt) / VR 454,836 B (19,944 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a800a8895459884b1cbe83dfbb0d116c7ce3022fc2b308147d8564189e56a3bf",
+  "downloaded_at": "2026-12-26T13:50:12Z",
+  "verified_at": "2026-12-26T13:50:12Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 궁궐문화",
+    "소품",
+    "창덕궁 대조전",
+    "13999891669884072076"
+  ],
+  "preview_image": "assets/heritage/khs_13999891669884072076/preview.png",
+  "turntable_image": "assets/heritage/khs_13999891669884072076/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 706660,
+      "vertices": 25070,
+      "triangles": 17310,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3ba4c037f38b054bc55aacd0e61b8f3f0c741c1febbb2b6c14c4021a826f9f88",
+      "repo_file": "assets/heritage/khs_13999891669884072076/khs_13999891669884072076_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13999891669884072076/khs_13999891669884072076_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2458308,
+      "vertices": 28458,
+      "triangles": 19944,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "4c44e4909660234ad0e8ae53c89232509a2be37507220350a79f92e1c21f93f3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 23153728,
+      "vertices": 28458,
+      "triangles": 19944,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "e46a9dd8f54cdfc326222e9fa2200ced71cc0a685ae0f61eb034bb5de301b7e7"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 37266771,
+      "vertices": 28458,
+      "triangles": 19944,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "a800a8895459884b1cbe83dfbb0d116c7ce3022fc2b308147d8564189e56a3bf"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 454836,
+      "vertices": 28458,
+      "triangles": 19944,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "52dae4685a56274d220909df7a76f5e5dc904caefb2f9dca42b68b0ea15a2d3b",
+      "repo_file": "assets/heritage/khs_13999891669884072076/khs_13999891669884072076_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13999891669884072076/khs_13999891669884072076_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 692700,
+      "vertices": 28458,
+      "triangles": 19944,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "fbb137de663d2720567fb2e3bbf1d84e6ee752677323056138d469b82368bef2",
+      "repo_file": "assets/heritage/khs_13999891669884072076/khs_13999891669884072076_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13999891669884072076/khs_13999891669884072076_web.glb"
+    }
+  }
+}

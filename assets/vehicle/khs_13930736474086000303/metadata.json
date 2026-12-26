@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13930736474086000303",
+  "name": "Silla Gilt-Bronze Flame Mandorla Halo",
+  "name_ko": "금동광배 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 금동광배 (신라왕경 / 소품, ID: 13930736474086000303).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 금동광배).",
+  "category": "vehicle",
+  "subcategory": "소품",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474086000303",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474086000303",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동광배'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474086000303 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 금동광배'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474086000303 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 53517,
+    "triangles": 84874,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0697,
+        0,
+        -0.0027
+      ],
+      "max": [
+        0.0697,
+        0.3003,
+        0.0027
+      ],
+      "size": [
+        0.1395,
+        0.3003,
+        0.0055
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 77,674,973 B (84,874 tris) -> WEB 1,509,692 B (45,000 tris, meshopt) / VR 476,280 B (18,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "26012fd384979d795a83dd8cfbd7536f2b37310339d118aa171586a798b1e9ad",
+  "downloaded_at": "2026-12-26T13:39:34Z",
+  "verified_at": "2026-12-26T13:39:34Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "korea",
+    "13930736474086000303"
+  ],
+  "preview_image": "assets/vehicle/khs_13930736474086000303/preview.png",
+  "turntable_image": "assets/vehicle/khs_13930736474086000303/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31736,
+      "vertices": 860,
+      "triangles": 1650,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d30c5b58acaaf8ac0351ccda3c1df5dcef6bf60660daaf4be1b22a169062ed1b",
+      "repo_file": "assets/vehicle/khs_13930736474086000303/khs_13930736474086000303_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/khs_13930736474086000303/khs_13930736474086000303_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5831992,
+      "vertices": 53517,
+      "triangles": 84874,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "db5a2677c7d3b4c37fb96a754406c5e9dc3a0d75f85e70e675fc6ecd179cde58"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 32363612,
+      "vertices": 53517,
+      "triangles": 84874,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "3ffbd91cf8a7f592049946b41d89832c6e77bc07d74172e89e5108b6140d75bd"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 77674973,
+      "vertices": 53517,
+      "triangles": 84874,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "26012fd384979d795a83dd8cfbd7536f2b37310339d118aa171586a798b1e9ad"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 476280,
+      "vertices": 13174,
+      "triangles": 18000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f83983ce3d1b0e096dddab5c4e0c57e9f4a9bebf78bfe3f6591719d8aba236cb",
+      "repo_file": "assets/vehicle/khs_13930736474086000303/khs_13930736474086000303_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/khs_13930736474086000303/khs_13930736474086000303_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1509692,
+      "vertices": 30985,
+      "triangles": 45000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "3019cc44307408b8ab1039ee8f2d8530b1ccc909446e6ed7ca6ebae6282715cc",
+      "repo_file": "assets/vehicle/khs_13930736474086000303/khs_13930736474086000303_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/vehicle/khs_13930736474086000303/khs_13930736474086000303_web.glb"
+    }
+  }
+}

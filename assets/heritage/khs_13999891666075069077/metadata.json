@@ -1,0 +1,152 @@
+{
+  "asset_id": "khs_13999891666075069077",
+  "name": "Changdeokgung Geumcheongyo Royal Stone Bridge (Treasure No. 1762)",
+  "name_ko": "창덕궁 금천교 (보물 제1762호)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 창덕궁 금천교 (보물 제1762호) (조선시대 궁궐문화 / 건조물, ID: 13999891666075069077).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 궁궐문화 · 건조물 · 창덕궁 금천교 (보물 제1762호)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "창덕궁 금천교",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891666075069077",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891666075069077",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 금천교 (보물 제1762호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891666075069077 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 창덕궁 금천교 (보물 제1762호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891666075069077 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 48944,
+    "triangles": 65728,
+    "materials": 12,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -7.6871,
+        0,
+        -7.719
+      ],
+      "max": [
+        7.6871,
+        4.0514,
+        7.719
+      ],
+      "size": [
+        15.3743,
+        4.0514,
+        15.438
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 70.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 312,228,716 B (65,728 tris) -> WEB 24,164,640 B (65,728 tris, meshopt) / VR 7,137,180 B (35,145 tris, 12 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7c160e697667c3b6676ebdd004d5b0c4aeeadd98074d86ddaeadb7378116280b",
+  "downloaded_at": "2026-12-26T13:54:13Z",
+  "verified_at": "2026-12-26T13:54:13Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 궁궐문화",
+    "건조물",
+    "창덕궁 금천교",
+    "13999891666075069077"
+  ],
+  "preview_image": "assets/heritage/khs_13999891666075069077/preview.png",
+  "turntable_image": "assets/heritage/khs_13999891666075069077/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 145696,
+      "vertices": 5071,
+      "triangles": 3796,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "84d8b9d4b3f433df2ed7d3d3dcd8d07c30af6e59aef243ff55b8ee639d9f8324",
+      "repo_file": "assets/heritage/khs_13999891666075069077/khs_13999891666075069077_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13999891666075069077/khs_13999891666075069077_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 25456924,
+      "vertices": 48944,
+      "triangles": 65728,
+      "draw_calls": 12,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "23db98ce0231da9ab708330d9a6c2ab00dd9212a1c47e827c293334ca9c35c2d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 141991984,
+      "vertices": 48944,
+      "triangles": 65728,
+      "draw_calls": 12,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "de3310415fa918595de72f84eceb49b79e40a624c61ee5367dcb53a5d8bceba2"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 312228716,
+      "vertices": 48944,
+      "triangles": 65728,
+      "draw_calls": 12,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "7c160e697667c3b6676ebdd004d5b0c4aeeadd98074d86ddaeadb7378116280b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7137180,
+      "vertices": 27933,
+      "triangles": 35145,
+      "draw_calls": 12,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "218b45951fef07365c5005320547baa362b25e93a53e0d0012b578596f35b4ea",
+      "repo_file": "assets/heritage/khs_13999891666075069077/khs_13999891666075069077_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13999891666075069077/khs_13999891666075069077_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 24164640,
+      "vertices": 48944,
+      "triangles": 65728,
+      "draw_calls": 12,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "b71649430d029ad1e58d77e69efa8fe4a82692ccb83cebd7d431538aad7149a4",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13999891666075069077_web.glb"
+    }
+  }
+}

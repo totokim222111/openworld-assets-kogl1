@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13928228084762100125",
+  "name": "Unhyeongung Royal White Porcelain Lidded Bowl with Gilt Plum Blossoms",
+  "name_ko": "운현궁 백자금채이화문유개발",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 운현궁 백자금채이화문유개발 (조선시대 생활문화 / 소품, ID: 13928228084762100125).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 생활문화 · 소품 · 운현궁 백자금채이화문유개발).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "서울 운현궁",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084762100125",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084762100125",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 운현궁 백자금채이화문유개발 (서울 운현궁)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084762100125 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 운현궁 백자금채이화문유개발 (서울 운현궁)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13928228084762100125 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 2571,
+    "triangles": 4222,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0584,
+        0,
+        -0.0584
+      ],
+      "max": [
+        0.0584,
+        0.0473,
+        0.0584
+      ],
+      "size": [
+        0.1167,
+        0.0473,
+        0.1167
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,165,743 B (4,222 tris) -> WEB 329,456 B (4,222 tris, meshopt) / VR 83,200 B (4,222 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "359e00881809aba2e577add1af5535778b2723fa4f714b14e823e4f93ce3ec14",
+  "downloaded_at": "2026-12-26T14:00:26Z",
+  "verified_at": "2026-12-26T14:00:26Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 생활문화",
+    "소품",
+    "서울 운현궁",
+    "13928228084762100125"
+  ],
+  "preview_image": "assets/heritage/khs_13928228084762100125/preview.png",
+  "turntable_image": "assets/heritage/khs_13928228084762100125/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28256,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "577750927b5f328746fecde56e94e464e28415188d5485140343f80f1ab54943",
+      "repo_file": "assets/heritage/khs_13928228084762100125/khs_13928228084762100125_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084762100125/khs_13928228084762100125_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 391700,
+      "vertices": 2571,
+      "triangles": 4222,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d0a86e3d62c5a865e7fa88394d78df6ef74547e916cd5a4f4d6ffe554f212805"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3592180,
+      "vertices": 2571,
+      "triangles": 4222,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8bb3998c21522c3e1fc4d26a999d6c540f2ac53544cf161d76bb2f324e0f58fd"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6165743,
+      "vertices": 2571,
+      "triangles": 4222,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "359e00881809aba2e577add1af5535778b2723fa4f714b14e823e4f93ce3ec14"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 83200,
+      "vertices": 2571,
+      "triangles": 4222,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "30e73d4ac4c7757e38e1ea67c109dd5915ae80bac6161e7688cbd4826e937730",
+      "repo_file": "assets/heritage/khs_13928228084762100125/khs_13928228084762100125_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084762100125/khs_13928228084762100125_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 329456,
+      "vertices": 2571,
+      "triangles": 4222,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "7345c91c83644e9eaba983e5743cf3937153810294c66a0b30f7b5ca55254560",
+      "repo_file": "assets/heritage/khs_13928228084762100125/khs_13928228084762100125_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13928228084762100125/khs_13928228084762100125_web.glb"
+    }
+  }
+}

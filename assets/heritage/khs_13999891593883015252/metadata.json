@@ -1,0 +1,151 @@
+{
+  "asset_id": "khs_13999891593883015252",
+  "name": "Deoksugung Hamnyeongjeon Hall (Treasure No. 820)",
+  "name_ko": "덕수궁 함녕전 (보물 제820호)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 덕수궁 함녕전 (보물 제820호) (조선시대 궁궐문화 / 건조물, ID: 13999891593883015252).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (조선시대 궁궐문화 · 건조물 · 덕수궁 함녕전 (보물 제820호)).",
+  "category": "heritage",
+  "subcategory": "건조물",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "덕수궁 함녕전",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891593883015252",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891593883015252",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 덕수궁 함녕전 (보물 제820호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891593883015252 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 덕수궁 함녕전 (보물 제820호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13999891593883015252 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 801008,
+    "triangles": 607229,
+    "materials": 35,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -16.876,
+        0,
+        -11.5943
+      ],
+      "max": [
+        16.876,
+        12.9224,
+        11.5943
+      ],
+      "size": [
+        33.7519,
+        12.9224,
+        23.1887
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 60.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 384,130,752 B (607,229 tris) -> WEB 23,206,256 B (149,358 tris, meshopt) / VR 11,875,572 B (114,293 tris, 30 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e7ec4a02f21ae71a642d535982852ff2d6b01a1742ae1a6e2eb6a590e6130c3b",
+  "downloaded_at": "2026-12-26T13:46:37Z",
+  "verified_at": "2026-12-26T13:46:37Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "조선시대 궁궐문화",
+    "건조물",
+    "덕수궁 함녕전",
+    "13999891593883015252"
+  ],
+  "preview_image": "assets/heritage/khs_13999891593883015252/preview.png",
+  "turntable_image": "assets/heritage/khs_13999891593883015252/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 2715236,
+      "vertices": 87915,
+      "triangles": 50342,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cbf7ead1bff39ff7b4e5240f4d3d30de54a39668deffa2345a4abab3f8512adf",
+      "repo_file": "assets/heritage/khs_13999891593883015252/khs_13999891593883015252_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13999891593883015252/khs_13999891593883015252_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 37360420,
+      "vertices": 492107,
+      "triangles": 307375,
+      "draw_calls": 35,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5da42c0536b1559f0072cee3f15a71492225a701a53c33d7d64adab27baaed50"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 210486304,
+      "vertices": 801008,
+      "triangles": 607229,
+      "draw_calls": 35,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "231ab88a64a1634cbfb3d2d3a46ed08c90fe563d2ef7755efc08437a00194870"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 384130752,
+      "vertices": 801008,
+      "triangles": 607229,
+      "draw_calls": 35,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e7ec4a02f21ae71a642d535982852ff2d6b01a1742ae1a6e2eb6a590e6130c3b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 11875572,
+      "vertices": 232858,
+      "triangles": 114293,
+      "draw_calls": 30,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3730c40acd7d6ec12c11dee71958592775e13d58fa5df23ab8966f5992ffeb8d",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13999891593883015252_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 23206256,
+      "vertices": 300845,
+      "triangles": 149358,
+      "draw_calls": 35,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "96c329cb74248186d771a407035f59997d7a5d73f4fbe8a0b8e661382aa7ad12",
+      "download_url": "https://github.com/totokim222111/openworld-assets-kogl1/releases/download/assets-kogl1-v1/khs_13999891593883015252_web.glb"
+    }
+  }
+}

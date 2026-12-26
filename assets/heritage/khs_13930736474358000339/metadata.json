@@ -1,0 +1,153 @@
+{
+  "asset_id": "khs_13930736474358000339",
+  "name": "Silla Gilt-Bronze Royal Dome Helmet",
+  "name_ko": "신라 금동제 투구 (신라왕경)",
+  "description": "Official Korea Heritage Service (digital.khs.go.kr) KOGL Type 1 3D asset: 신라 금동제 투구 (신라왕경) (신라왕경 / 소품, ID: 13930736474358000339).",
+  "description_ko": "국가유산청 국가유산 디지털서비스 공식 개방 공공누리 제1유형 3D 실측 에셋 (신라왕경 · 소품 · 신라 금동제 투구 (신라왕경)).",
+  "category": "heritage",
+  "subcategory": "소품",
+  "asset_tier": "A",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)",
+  "author": "국가유산청 (Korea Heritage Service)",
+  "source_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474358000339",
+  "original_download_url": "https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474358000339",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 신라 금동제 투구 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474358000339 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 신라 금동제 투구 (신라왕경)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930736474358000339 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 10419,
+    "triangles": 19200,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0772,
+        0,
+        -0.079
+      ],
+      "max": [
+        0.0772,
+        0.1523,
+        0.079
+      ],
+      "size": [
+        0.1543,
+        0.1523,
+        0.158
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 30,620,031 B (19,200 tris) -> WEB 354,500 B (19,200 tris, meshopt) / VR 227,168 B (19,200 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e604953ffc7787a6801dba70de1809644e70a04db25c9f5cbd098357d8587506",
+  "downloaded_at": "2026-12-26T13:49:34Z",
+  "verified_at": "2026-12-26T13:49:34Z",
+  "tags": [
+    "korea",
+    "khs",
+    "kogl1",
+    "heritage",
+    "공공누리",
+    "국가유산청",
+    "신라왕경",
+    "소품",
+    "korea",
+    "13930736474358000339"
+  ],
+  "preview_image": "assets/heritage/khs_13930736474358000339/preview.png",
+  "turntable_image": "assets/heritage/khs_13930736474358000339/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31492,
+      "vertices": 891,
+      "triangles": 1474,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e3080f15eac159f507dcd651a0e48695cefef58f1a2f355cc77ec13afb1b6b58",
+      "repo_file": "assets/heritage/khs_13930736474358000339/khs_13930736474358000339_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13930736474358000339/khs_13930736474358000339_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 646464,
+      "vertices": 10419,
+      "triangles": 19200,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ef3b75e0c70fa6b4dac7674d57afc202c612173876e1a8d62061574c871be2e8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5285380,
+      "vertices": 10419,
+      "triangles": 19200,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "589605de38e716b525aa30d1c272269a5ed9a60567621fc45748aaeeef9b6806"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 30620031,
+      "vertices": 10419,
+      "triangles": 19200,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e604953ffc7787a6801dba70de1809644e70a04db25c9f5cbd098357d8587506"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 227168,
+      "vertices": 10419,
+      "triangles": 19200,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "36d19f0ade47d8dfa780fcbfca485f6890f670ef75528bfe897f5946e29bbd2e",
+      "repo_file": "assets/heritage/khs_13930736474358000339/khs_13930736474358000339_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13930736474358000339/khs_13930736474358000339_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 354500,
+      "vertices": 10419,
+      "triangles": 19200,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "ce4377db3c5ef2a09a963d62a3425126e4ac1a646ff346bbc693764755de57e7",
+      "repo_file": "assets/heritage/khs_13930736474358000339/khs_13930736474358000339_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/heritage/khs_13930736474358000339/khs_13930736474358000339_web.glb"
+    }
+  }
+}
