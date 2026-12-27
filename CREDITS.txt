@@ -1,5 +1,5 @@
 # CREDITS — OpenWorld 3D Assets — 공공누리 제1유형 (KOGL Type 1)
-# Generated: 2026-12-26T16:04:58Z
+# Generated: 2026-12-27T08:41:26Z
 # License Policy: 대한민국 공공누리 제1유형 (KOGL Type 1: 출처표시). 출처표시·변형 사실 고지·비보증 준수 조건으로 상업적 이용, 가공, 웹·게임·VR 배포 및 재배포 가능.
 # Include the entries below when using these assets in games, videos, or WebXR worlds.
 ========================================================================================
