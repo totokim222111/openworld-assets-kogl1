@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `kr_dgk_15144078`
-- **Asset Name**: Korea Heritage 15144078 (15144078) (국립공원공단_국립공원 시설물 3D 모델링 데이터)
+- **Asset Name**: Korea National Park Service Facility 3D Model (국립공원공단 국립공원 시설물 3D 모델)
 - **Original Author / Creator**: 국립공원공단
 - **Provider / Institution**: 국립공원공단 / 공공데이터포털 (data.go.kr)
 - **Original Source URL**: https://www.data.go.kr/data/15144078/fileData.do

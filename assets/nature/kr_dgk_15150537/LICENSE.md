@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `kr_dgk_15150537`
-- **Asset Name**: Korea Heritage 15150537 (15150537) (국가유산청_경주 불국사 다보탑 3D 모델링)
+- **Asset Name**: Gyeongju Bulguksa Dabotap Pagoda (National Treasure No. 20) (경주 불국사 다보탑 (국보 제20호))
 - **Original Author / Creator**: 국가유산청
 - **Provider / Institution**: 국가유산청 / 공공데이터포털 (data.go.kr)
 - **Original Source URL**: https://www.data.go.kr/data/15150537/fileData.do

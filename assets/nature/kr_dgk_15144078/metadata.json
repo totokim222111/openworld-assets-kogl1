@@ -1,9 +1,9 @@
 {
   "asset_id": "kr_dgk_15144078",
-  "name": "Korea Heritage 15144078 (15144078)",
-  "name_ko": "국립공원공단_국립공원 시설물 3D 모델링 데이터",
-  "description": "Official Republic of Korea public 3D measured scan from 국립공원공단 via data.go.kr (ID 15144078). Original title: 국립공원공단_국립공원 시설물 3D 모델링 데이터.",
-  "description_ko": "국립공원공단 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국립공원공단_국립공원 시설물 3D 모델링 데이터, ID: 15144078).",
+  "name": "Korea National Park Service Facility 3D Model",
+  "name_ko": "국립공원공단 국립공원 시설물 3D 모델",
+  "description": "Official Korea National Park Service 3D park facility signage and structure model (data.go.kr ID 15144078, KOGL Type 1).",
+  "description_ko": "국립공원공단 공공데이터포털 개방 국립공원 시설물 3D 모델링 데이터 (공공누리 제1유형).",
   "category": "nature",
   "subcategory": "korean_landscape",
   "asset_tier": "S",

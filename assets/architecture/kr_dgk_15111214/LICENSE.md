@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `kr_dgk_15111214`
-- **Asset Name**: Korea Heritage 15111214 (15111214) (인천광역시_인천지하철1호선 역사 내 시설물(POI) 3D 심볼 데이터)
+- **Asset Name**: Incheon Subway Line 1 Station Interior & POI 3D Model (인천지하철 1호선 역사 내 시설물 3D 모델)
 - **Original Author / Creator**: 인천광역시
 - **Provider / Institution**: 인천광역시 / 공공데이터포털 (data.go.kr)
 - **Original Source URL**: https://www.data.go.kr/data/15111214/fileData.do

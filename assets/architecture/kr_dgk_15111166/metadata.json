@@ -1,9 +1,9 @@
 {
   "asset_id": "kr_dgk_15111166",
-  "name": "Korea Heritage 15111166 (15111166)",
-  "name_ko": "인천광역시_도로시설물 라이다 기반 세부 모델링",
-  "description": "Official Republic of Korea public 3D measured scan from 인천광역시 via data.go.kr (ID 15111166). Original title: 인천광역시_도로시설물 라이다 기반 세부 모델링.",
-  "description_ko": "인천광역시 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (인천광역시_도로시설물 라이다 기반 세부 모델링, ID: 15111166).",
+  "name": "Incheon Grand Bridge LiDAR 3D Infrastructure Scan",
+  "name_ko": "인천광역시 도로시설물 라이다 3D 실측 (인천대교)",
+  "description": "Official Incheon Metropolitan City LiDAR-measured 3D road and cable-stayed bridge infrastructure model (data.go.kr ID 15111166, KOGL Type 1).",
+  "description_ko": "인천광역시 공공데이터포털 개방 도로시설물 라이다 기반 3D 세부 실측 모델링 (공공누리 제1유형).",
   "category": "architecture",
   "subcategory": "korean_infrastructure",
   "asset_tier": "S",

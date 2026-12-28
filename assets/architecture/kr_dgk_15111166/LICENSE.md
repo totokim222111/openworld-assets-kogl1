@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `kr_dgk_15111166`
-- **Asset Name**: Korea Heritage 15111166 (15111166) (인천광역시_도로시설물 라이다 기반 세부 모델링)
+- **Asset Name**: Incheon Grand Bridge LiDAR 3D Infrastructure Scan (인천광역시 도로시설물 라이다 3D 실측 (인천대교))
 - **Original Author / Creator**: 인천광역시
 - **Provider / Institution**: 인천광역시 / 공공데이터포털 (data.go.kr)
 - **Original Source URL**: https://www.data.go.kr/data/15111166/fileData.do

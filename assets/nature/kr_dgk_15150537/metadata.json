@@ -1,9 +1,9 @@
 {
   "asset_id": "kr_dgk_15150537",
-  "name": "Korea Heritage 15150537 (15150537)",
-  "name_ko": "국가유산청_경주 불국사 다보탑 3D 모델링",
-  "description": "Official Republic of Korea public 3D measured scan from 국가유산청 via data.go.kr (ID 15150537). Original title: 국가유산청_경주 불국사 다보탑 3D 모델링.",
-  "description_ko": "국가유산청 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (국가유산청_경주 불국사 다보탑 3D 모델링, ID: 15150537).",
+  "name": "Gyeongju Bulguksa Dabotap Pagoda (National Treasure No. 20)",
+  "name_ko": "경주 불국사 다보탑 (국보 제20호)",
+  "description": "Official Republic of Korea Heritage Service 3D measured photogrammetry scan of Dabotap Pagoda at Bulguksa Temple, Gyeongju (National Treasure No. 20, KOGL Type 1).",
+  "description_ko": "국가유산청 공공데이터포털 개방 경주 불국사 다보탑(국보 제20호) 3D 실측 모델링 (공공누리 제1유형).",
   "category": "nature",
   "subcategory": "korean_landscape",
   "asset_tier": "S",
