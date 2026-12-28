@@ -1,5 +1,5 @@
 # CREDITS — OpenWorld 3D Assets — 공공누리 제1유형 (KOGL Type 1)
-# Generated: 2026-12-27T19:00:47Z
+# Generated: 2026-12-28T08:52:55Z
 # License Policy: 대한민국 공공누리 제1유형 (KOGL Type 1: 출처표시). 출처표시·변형 사실 고지·비보증 준수 조건으로 상업적 이용, 가공, 웹·게임·VR 배포 및 재배포 가능.
 # Include the entries below when using these assets in games, videos, or WebXR worlds.
 ========================================================================================
@@ -5638,6 +5638,12 @@
   Source   : https://www.data.go.kr/data/15115250/fileData.do
   Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage Sajikdan 15115250 (15115250)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15115250/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[kr_dgk_15144078] Korea Heritage 15144078 (15144078) (국립공원공단_국립공원 시설물 3D 모델링 데이터)
+  Provider : 국립공원공단 / 공공데이터포털 (data.go.kr) | Author: 국립공원공단
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15144078/fileData.do
+  Credit   : 본 저작물은 '국립공원공단 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15144078 (15144078)'(국립공원공단)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15144078/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [khs_13984209343227223422] Sacred Bell of Great King Seongdeok (National Treasure No. 29) (성덕대왕신종 (국보 제29호))
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
@@ -5650,6 +5656,12 @@
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209344404224015
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 경주 인왕동사지 삼층석탑 동탑 (신라왕경) (인왕동사지 삼층 석탑 (동탑))'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13984209344404224015 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
+[kr_dgk_15111214] Korea Heritage 15111214 (15111214) (인천광역시_인천지하철1호선 역사 내 시설물(POI) 3D 심볼 데이터)
+  Provider : 인천광역시 / 공공데이터포털 (data.go.kr) | Author: 인천광역시
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15111214/fileData.do
+  Credit   : 본 저작물은 '인천광역시 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15111214 (15111214)'(인천광역시)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15111214/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
 [khs_13930303702249018265] Jeju Seogwipo Sanbangsan Volcanic Lava Dome (Scenic Site) (제주 서귀포 산방산 (명승))
   Provider : 국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형) | Author: 국가유산청 (Korea Heritage Service)
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
@@ -5661,6 +5673,12 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930304035303019075
   Credit   : 본 저작물은 '국가유산청 (국가유산 디지털서비스 · 공공누리 제1유형)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea National Heritage 3D — 남해 가천마을 다랑이 논 (명승 제15호)'(국가유산청 (Korea Heritage Service))을(를) 이용하였으며, 원본은 https://digital.khs.go.kr/record/recordDetail3D.do?ichDataUid=13930304035303019075 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15150537] Korea Heritage 15150537 (15150537) (국가유산청_경주 불국사 다보탑 3D 모델링)
+  Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15150537/fileData.do
+  Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15150537 (15150537)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15150537/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
 
 [kr_dgk_gyeongbokgung_15115265] Korea Heritage Gyeongbokgung 15115265 (15115265) (국가유산청_경복궁 건춘문 실측모델링)
   Provider : 국가유산청 / 공공데이터포털 (data.go.kr) | Author: 국가유산청
@@ -6135,3 +6153,9 @@
   License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
   Source   : https://www.data.go.kr/data/15028100/fileData.do
   Credit   : 본 저작물은 '국가유산청 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15028100 (15028100)'(국가유산청)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15028100/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)
+
+[kr_dgk_15111166] Korea Heritage 15111166 (15111166) (인천광역시_도로시설물 라이다 기반 세부 모델링)
+  Provider : 인천광역시 / 공공데이터포털 (data.go.kr) | Author: 인천광역시
+  License  : 공공누리 제1유형 (KOGL Type 1: 출처표시) (https://www.kogl.or.kr/info/licenseType1.do)
+  Source   : https://www.data.go.kr/data/15111166/fileData.do
+  Credit   : 본 저작물은 '인천광역시 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15111166 (15111166)'(인천광역시)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15111166/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)

@@ -1,0 +1,153 @@
+{
+  "asset_id": "kr_dgk_15111166",
+  "name": "Korea Heritage 15111166 (15111166)",
+  "name_ko": "인천광역시_도로시설물 라이다 기반 세부 모델링",
+  "description": "Official Republic of Korea public 3D measured scan from 인천광역시 via data.go.kr (ID 15111166). Original title: 인천광역시_도로시설물 라이다 기반 세부 모델링.",
+  "description_ko": "인천광역시 공공데이터포털 개방 공공누리 제1유형 3D 실측 데이터 (인천광역시_도로시설물 라이다 기반 세부 모델링, ID: 15111166).",
+  "category": "architecture",
+  "subcategory": "korean_infrastructure",
+  "asset_tier": "S",
+  "country": "KR",
+  "region": "Asia",
+  "location": "Republic of Korea",
+  "provider": "인천광역시 / 공공데이터포털 (data.go.kr)",
+  "author": "인천광역시",
+  "source_url": "https://www.data.go.kr/data/15111166/fileData.do",
+  "original_download_url": "https://www.data.go.kr/data/15111166/fileData.do",
+  "license": "공공누리 제1유형 (KOGL Type 1: 출처표시)",
+  "license_bucket": "kogl1",
+  "license_grade": "GREEN",
+  "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+  "copyright_notice": "본 저작물은 '인천광역시 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15111166 (15111166)'(인천광역시)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15111166/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "attribution": "본 저작물은 '인천광역시 / 공공데이터포털 (data.go.kr)'에서 작성하여 공공누리 제1유형으로 개방한 'Korea Heritage 15111166 (15111166)'(인천광역시)을(를) 이용하였으며, 원본은 https://www.data.go.kr/data/15111166/fileData.do 에서 무료로 다운받으실 수 있습니다. (Converted to glTF/GLB and optimized for Desktop/Web/VR tiers. 원 제공기관의 후원 또는 보증을 의미하지 않습니다.)",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "allowed",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "3DS",
+    "vertices": 107631,
+    "triangles": 67544,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -6095.2544,
+        0,
+        -3846.4917
+      ],
+      "max": [
+        6095.2544,
+        244.9289,
+        3846.4917
+      ],
+      "size": [
+        12190.5088,
+        244.9289,
+        7692.9834
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 64.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,584,402 B (67,544 tris) -> WEB 1,138,224 B (67,544 tris, meshopt) / VR 697,836 B (66,926 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8cfd54352c4ba2513c070454b24779d41ae5cc655d5f21667473b87b9a2f3449",
+  "downloaded_at": "2026-12-28T04:20:01Z",
+  "verified_at": "2026-12-28T04:20:01Z",
+  "tags": [
+    "korean_infrastructure",
+    "korea",
+    "15111166",
+    "heritage",
+    "국가유산",
+    "data-go-kr",
+    "대한민국",
+    "공공누리",
+    "architecture",
+    "kogl1"
+  ],
+  "preview_image": "assets/architecture/kr_dgk_15111166/preview.png",
+  "turntable_image": "assets/architecture/kr_dgk_15111166/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 42596,
+      "vertices": 1656,
+      "triangles": 3627,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "51bd89b75ca55501361c026603de549c55b17fdfaccf4b967828f201e84e8d87",
+      "repo_file": "assets/architecture/kr_dgk_15111166/kr_dgk_15111166_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_dgk_15111166/kr_dgk_15111166_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5013032,
+      "vertices": 202632,
+      "triangles": 67544,
+      "draw_calls": 294,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b5d43ead4e4a9ffbd64361aa98444ac0ee931f8faef4057678cb7fa40052b38e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5013032,
+      "vertices": 202632,
+      "triangles": 67544,
+      "draw_calls": 294,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b5d43ead4e4a9ffbd64361aa98444ac0ee931f8faef4057678cb7fa40052b38e"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7584402,
+      "vertices": 107631,
+      "triangles": 67544,
+      "draw_calls": 294,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "8cfd54352c4ba2513c070454b24779d41ae5cc655d5f21667473b87b9a2f3449"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 697836,
+      "vertices": 144172,
+      "triangles": 66926,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "d667c764f1fe5b43d48ace7bee79b596e7ec3d53c753321666006b08f24e52eb",
+      "repo_file": "assets/architecture/kr_dgk_15111166/kr_dgk_15111166_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_dgk_15111166/kr_dgk_15111166_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1138224,
+      "vertices": 202632,
+      "triangles": 67544,
+      "draw_calls": 294,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "27917f6be8210c31629064062245002c285bcf884b6944b27747c6a889a5e38f",
+      "repo_file": "assets/architecture/kr_dgk_15111166/kr_dgk_15111166_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-kogl1/main/assets/architecture/kr_dgk_15111166/kr_dgk_15111166_web.glb"
+    }
+  }
+}
